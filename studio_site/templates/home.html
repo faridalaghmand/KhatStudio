@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% from 'media.html' import photo %}
+{% block page_styles %}<link rel="stylesheet" href="{{ url_for('static', filename='home-projects.css') }}">{% endblock %}
+{% block content %}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-stage">
+    <div class="hero-photograph" id="hero-slides">
+      <div class="hero-frame is-active">
+        {{ photo(featured.image, 'نشیمن خانه آبی، با قوس رو به حیاط و جداره مشبک چوبی', true, '100vw') }}
+      </div>
+      <div class="hero-frame courtyard-frame" aria-hidden="true">
+        {% set modern_courtyard = url_for('static', filename='gallery/hero-modern-courtyard-1080.webp') %}
+        <img src="{{ modern_courtyard }}"
+             srcset="{{ url_for('static', filename='gallery/hero-modern-courtyard-640.webp') }} 640w, {{ modern_courtyard }} 1080w" sizes="100vw"
+             alt="{{ 'حیاطی معاصر با درهای بلند چوبی و آب‌نما'|tr }}" width="1080" height="602" loading="lazy" decoding="async">
+      </div>
+      <div class="hero-frame courtyard-photo-frame" aria-hidden="true">
+        {% set courtyard_wide = url_for('static', filename='gallery/material-courtyard-wide.webp') %}
+        <img src="{{ courtyard_wide }}"
+             srcset="{{ url_for('static', filename='gallery/material-courtyard.webp') }} 640w, {{ courtyard_wide }} 1080w" sizes="100vw"
+             alt="{{ 'حیاطی با سایهٔ درخت، قوس روشن و دیوار کاشی لاجوردی'|tr }}" width="1080" height="608" loading="lazy" decoding="async">
+      </div>
+      {% include 'hero_lights.html' %}
+    </div>
+    {% include 'hero_social.html' %}
+    <button class="hero-motion" type="button" aria-controls="hero-slides" aria-label="{{ 'توقف حرکت تصاویر'|tr }}"
+            data-pause-label="{{ 'توقف حرکت تصاویر'|tr }}" data-play-label="{{ 'ادامه حرکت تصاویر'|tr }}" hidden>
+      <span class="hero-motion-icon" aria-hidden="true"></span>
+    </button>
+    <div class="page-width hero-content">
+      <div class="hero-copy">
+        <h1 id="hero-title"><span>{{ "معماری،"|tr }}</span> <span>{{ "فراتر از فرم"|tr }}</span></h1>
+        <p class="hero-subtitle">{{ "تجربه‌ای از فضا و زندگی"|tr }}</p>
+        <p class="hero-deck">
+          <span>{{ "در دفتر معماری خط، با نگاهی معاصر به معماری"|tr }}</span>
+          <strong>{{ "فضاهای متناسب با نیازِ انسان و ویژگی‌های محیط"|tr }}</strong>
+          <span>{{ "خلق می‌کنیم"|tr }}</span>
+        </p>
+        <div class="hero-actions">
+          <a class="button hero-cta" href="#studio-projects">{{ "مشاهده پروژه‌ها"|tr }} <span class="hero-cta-arrow" aria-hidden="true">↓</span></a>
+          <a class="button hero-consultation" href="{{ url_for('preview_consultation') }}">{{ "شروع همکاری"|tr }} <span aria-hidden="true">{{ '↖' if direction == 'rtl' else '↗' }}</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include 'services_cards.html' %}
+{% include 'portfolio_feature.html' %}
+{% include 'landing_sections.html' %}
+
+<section class="end-block" id="home-enquiry" aria-labelledby="home-enquiry-title">
+  <div class="page-width end-inner">
+    <div>
+      <h2 id="home-enquiry-title">{{ "همین الان وقتشه که تماس بگیری"|tr }}</h2>
+      <p>{{ "کمی از فضا و آنچه برایتان مهم است بگویید."|tr }}</p>
+    </div>
+    <a class="button button-blue" href="{{ url_for('preview_consultation') }}">{{ "درخواست مشاوره"|tr }} <span aria-hidden="true">{{ '↖' if direction == 'rtl' else '↗' }}</span></a>
+  </div>
+</section>
+{% endblock %}

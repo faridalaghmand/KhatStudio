@@ -1,0 +1,48 @@
+{% set field_prefix = field_prefix|default('') %}
+{% macro error_attributes(name) -%}
+{% if errors.get(name) %} aria-invalid="true" aria-describedby="{{ field_prefix }}{{ name }}-error"{% endif %}
+{%- endmacro %}
+{% macro field_error(name) -%}
+<small class="field-error" id="{{ field_prefix }}{{ name }}-error"{% if not errors.get(name) %} hidden{% endif %}>{{ errors.get(name, '') }}</small>
+{%- endmacro %}
+{% macro privacy_notice() -%}
+<p class="form-intro">{{ "استودیو اطلاعات تماس و خلاصه پروژه را برای پیگیری درخواست شما ذخیره می‌کند."|tr }} <a href="{{ url_for('privacy') }}">{{ 'حریم خصوصی'|tr }}</a></p>
+{%- endmacro %}
+<form class="enquiry" method="post" action="{{ url_for('preview_consultation' if dedicated_enquiry else 'preview_contact', _anchor=None if in_dialog else 'contact-form') }}"{% if in_dialog %} data-consultation-form data-submission-error="{{ 'ارسال درخواست انجام نشد. لطفاً دوباره تلاش کنید.'|tr }}"{% elif dedicated_enquiry %} aria-labelledby="consultation-page-title"{% endif %}>
+  {% if not in_dialog and not dedicated_enquiry %}<h2 id="enquiry-title">{{ "درخواست مشاوره"|tr }}</h2>{% endif %}
+  {% if in_dialog %}{{ privacy_notice() }}{% endif %}
+  <p class="form-alert" role="alert"{% if not errors %} hidden{% endif %}>{{ "لطفاً موارد مشخص‌شده را اصلاح کنید."|tr }}</p>
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <input type="hidden" name="submission" value="{{ submission }}">
+  <div class="field-pair">
+    <label for="{{ field_prefix }}name">{{ "نام و نام خانوادگی"|tr }}
+      <input id="{{ field_prefix }}name" name="name" autocomplete="name" value="{{ values.get('name', '') }}" maxlength="100" required{{ error_attributes('name') }}>
+      {{ field_error('name') }}
+    </label>
+    <label for="{{ field_prefix }}contact">{{ "شماره همراه یا ایمیل"|tr }}
+      <input id="{{ field_prefix }}contact" name="contact" dir="auto" value="{{ values.get('contact', '') }}" maxlength="160" required{{ error_attributes('contact') }}>
+      {{ field_error('contact') }}
+    </label>
+  </div>
+  {% set chosen_service = values.get('service') %}
+  {% set service_options = project_category_names if in_dialog else studio_service_names %}
+  {% set has_selection = chosen_service in service_options or (not in_dialog and chosen_service in service_names) %}
+  <label for="{{ field_prefix }}service">{{ "خدمت مورد نیاز"|tr }}
+    <select id="{{ field_prefix }}service" name="service" required{{ error_attributes('service') }}>
+      <option value="" aria-label="{{ "خدمتی انتخاب نشده"|tr }}" disabled{% if not has_selection %} selected{% endif %}>{% if not in_dialog %}{{ "انتخاب خدمت"|tr }}{% endif %}</option>
+      {% for slug,name in service_options.items() %}<option value="{{ slug }}"{% if chosen_service == slug %} selected{% endif %}>{{ name|tr }}</option>{% endfor %}
+      {% if has_selection and chosen_service not in service_options %}
+      <option value="{{ chosen_service }}" selected>{{ service_names[chosen_service]|tr }}</option>
+      {% endif %}
+    </select>
+    {{ field_error('service') }}
+  </label>
+  <label for="{{ field_prefix }}message">{{ "از پروژتون برامون بگید، چه فضایی دارید و چه تغییری میخواید ایجاد کنید؟"|tr }}
+    <textarea id="{{ field_prefix }}message" name="message" rows="4" minlength="10" maxlength="1000"{% if dedicated_enquiry %} placeholder="{{ 'شهر یا محله، نوع فضا و تغییری که در نظر دارید'|tr }}"{% endif %} required{{ error_attributes('message') }}>{{ values.get('message', '') }}</textarea>
+    {{ field_error('message') }}
+  </label>
+  <div class="form-actions">
+    <button class="button button-blue" type="submit">{{ "ارسال درخواست"|tr }} <span aria-hidden="true">{{ '↖' if direction == 'rtl' or in_dialog else '↗' }}</span></button>
+  </div>
+  {% if not in_dialog %}{{ privacy_notice() }}{% endif %}
+</form>

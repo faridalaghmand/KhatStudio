@@ -1,0 +1,36 @@
+{% extends 'admin/base.html' %}
+{% macro faq_fields(record, error='') %}
+<div class="section-field">
+  <label>گروه پرسش
+    <select name="category">
+      {% for group, title in titles.items() %}
+      <option value="{{ group }}"{% if group == record.group %} selected{% endif %}>{{ title }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  {% if error %}<p class="notice error">{{ error }}</p>{% endif %}
+  {% for code, title in languages.items() %}
+    {% set pair = record.texts.get(code, ['', '']) %}
+    <details{% if code == 'fa' or error %} open{% endif %}>
+      <summary><strong lang="{{ code }}">{{ title }}</strong>{% if code != 'fa' and pair[0] %} · ترجمه دارد{% endif %}</summary>
+      <label>پرسش <input name="question_{{ code }}" lang="{{ code }}" dir="{{ 'rtl' if code == 'fa' else 'ltr' }}" value="{{ pair[0] }}" maxlength="300"></label>
+      <label>پاسخ <textarea name="answer_{{ code }}" lang="{{ code }}" dir="{{ 'rtl' if code == 'fa' else 'ltr' }}" rows="3" maxlength="4000">{{ pair[1] }}</textarea></label>
+    </details>
+  {% endfor %}
+  <button class="secondary" type="button" data-remove-faq>حذف پرسش</button>
+</div>
+{% endmacro %}
+{% block content %}
+<h1>پرسش‌های رایج</h1>
+<p class="lead">پرسش و پاسخ فارسی را وارد کنید. تا زمانی که ترجمه‌ای اضافه کنید، متن فارسی در آن زبان نمایش داده می‌شود. پس از ذخیره، تغییرات در صفحه سایت دیده می‌شوند.</p>
+<p><a href="{{ url_for('faq') }}" target="_blank" rel="noopener">دیدن صفحه پرسش‌های رایج ↗</a></p>
+<form class="panel editor-form" method="post">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <div id="faq-fields">
+    {% for record in records %}{{ faq_fields(record, errors.get(loop.index0)) }}{% endfor %}
+  </div>
+  <template id="faq-template">{{ faq_fields({'group': 'getting-started', 'texts': {}}) }}</template>
+  <button class="secondary" type="button" id="add-faq">افزودن پرسش</button>
+  <div class="save-bar"><button class="primary" type="submit">ذخیره پرسش‌ها</button></div>
+</form>
+{% endblock %}

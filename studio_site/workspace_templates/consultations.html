@@ -1,0 +1,25 @@
+{% extends 'admin/base.html' %}
+{% block title %}درخواست‌های مشاوره | {{ site.brand }}{% endblock %}
+{% block content %}
+<section>
+  <div class="page-heading-admin">
+    <h1>درخواست‌های مشاوره</h1>
+    <a class="secondary" href="{{ url_for('admin.consultation_settings') }}">ویرایش متن پیگیری</a>
+  </div>
+  {% for item in rows %}
+  <article>
+    <h2>{{ item.name }}</h2>
+    <p><bdi>{{ item.contact }}</bdi> · {{ service_names.get(item.service, item.service) }}</p>
+    <p>{{ item.message }}</p>
+    <p><small><bdi>{{ item.reference }}</bdi> · <time datetime="{{ item.created }}"><bdi>{{ item.created[:16]|replace('T', ' ') }} UTC</bdi></time></small></p>
+  </article>
+  <hr>
+  {% else %}
+  <p>درخواستی برای نمایش وجود ندارد.</p>
+  {% endfor %}
+  <nav aria-label="صفحه‌های درخواست‌ها">
+    {% if page_number > 1 %}<a href="{{ url_for('admin.consultations', page=page_number - 1) }}">صفحه قبل</a>{% endif %}
+    {% if rows|length == 100 %}<a href="{{ url_for('admin.consultations', page=page_number + 1) }}">صفحه بعد</a>{% endif %}
+  </nav>
+</section>
+{% endblock %}

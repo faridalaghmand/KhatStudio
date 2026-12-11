@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% from 'journal_media.html' import journal_photo as project_photo %}
+{% macro project_entry(project, featured=false) -%}
+  {% set companion = (project.gallery|selectattr('portrait')|rejectattr('file', 'equalto', project.cover.file)|first|default(none)) if project.cover.portrait else none %}
+  {% if companion %}
+    {% set image_sizes = '(max-width: 760px) 36vw, (max-width: 1420px) 18vw, 230px' %}
+  {% elif featured %}
+    {% set image_sizes = '(max-width: 760px) 94vw, (max-width: 1420px) 55vw, 760px' %}
+  {% else %}
+    {% set image_sizes = '(max-width: 760px) 94vw, (max-width: 1420px) 44vw, 600px' %}
+  {% endif %}
+  <article class="project-index-entry{% if featured %} project-index-feature{% endif %}">
+    <a class="project-index-link" href="{{ url_for('preview_portfolio_project', slug=project.slug) }}" aria-labelledby="project-index-{{ project.slug }}">
+      <figure class="project-index-media{% if companion %} project-index-diptych{% elif project.cover.portrait %} project-index-portrait{% endif %}">
+        {{ project_photo(project.cover, image_sizes, featured) }}
+        {% if companion %}{{ project_photo(companion, image_sizes) }}{% endif %}
+      </figure>
+      <div class="project-index-copy">
+        <p class="project-index-location">{{ project.location|tr }}</p>
+        {% if featured %}<h2 id="project-index-{{ project.slug }}">{{ project.name|tr }}</h2>
+        {% else %}<h3 id="project-index-{{ project.slug }}">{{ project.name|tr }}</h3>{% endif %}
+        <p class="project-index-summary">{{ project.summary|tr }}</p>
+        <p class="project-index-meta"><span>{{ project.area|tr }}</span><span>{{ project.date|tr }}</span></p>
+        <span class="project-index-action">{{ "مشاهده پروژه"|tr }} <span aria-hidden="true">↗</span></span>
+      </div>
+    </a>
+  </article>
+{%- endmacro %}
+{% block title %}{{ "پروژه‌ها"|tr }} | {{ brand }}{% endblock %}
+{% block content %}
+{% set projects = studio_projects|list %}
+<section class="section page-width portfolio-index" aria-labelledby="portfolio-title">
+  <header class="portfolio-page-heading">
+    <h1 id="portfolio-title">{{ "پروژه‌های استودیو"|tr }}</h1>
+    <p>{{ "طراحی نماهای مسکونی در تهرانپارس، دارآباد و پردیس."|tr }}</p>
+  </header>
+  {% if projects %}{{ project_entry(projects[0], featured=true) }}{% endif %}
+  {% if projects|length > 1 %}
+  <section class="project-index-collection" aria-labelledby="project-index-collection-title">
+    <h2 id="project-index-collection-title">{{ "پروژه‌های دیگر"|tr }}</h2>
+    <div class="project-index-grid">
+      {% for project in projects[1:] %}{{ project_entry(project) }}{% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</section>
+{% endblock %}

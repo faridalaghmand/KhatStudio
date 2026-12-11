@@ -1,0 +1,95 @@
+{% extends 'base.html' %}
+{% from 'journal_media.html' import journal_photo %}
+{% block title %}{{ article.title|tr }} | {{ brand }}{% endblock %}
+{% block metadata %}
+  <meta name="description" content="{{ (article.seo_description or article.summary)|tr }}">
+  <link rel="canonical" href="{{ url_for('preview_article', slug=article.slug, lang=None if locale == 'fa' else locale, _external=true) }}">
+  {% for code in languages %}
+  <link rel="alternate" hreflang="{{ code }}" href="{{ url_for('preview_article', slug=article.slug, lang=None if code == 'fa' else code, _external=true) }}">
+  {% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ url_for('preview_article', slug=article.slug, lang=None, _external=true) }}">
+{% endblock %}
+{% block content %}
+{% set sections = article.sections | rejectattr('id', 'equalto', 'references') | list %}
+<article class="journal-article" aria-labelledby="article-title">
+  <header class="page-width journal-article-heading">
+    <nav class="journal-breadcrumb" aria-label="{{ "مسیر صفحه"|tr }}">
+      <a href="{{ url_for('preview_journal') }}">{{ "مجله"|tr }}</a><span aria-hidden="true">/</span><a href="{{ url_for('preview_journal', category=article.category) }}">{{ article.category|tr }}</a>
+    </nav>
+    <h1 id="article-title">{{ article.title|tr }}</h1>
+    <p class="journal-deck">{{ article.subtitle|tr }}</p>
+    <p class="journal-meta"><span>{{ article.author|tr }}</span><span>{{ article.read|tr }}</span></p>
+    {% if locale != 'fa' %}
+    <p class="journal-translation">{{ 'ترجمه ماشینی.'|tr }} <a href="{{ language_url('fa') }}">{{ 'متن اصلی فارسی'|tr }}</a></p>
+    {% endif %}
+    <figure class="journal-cover">{{ journal_photo(article.cover, '(max-width: 700px) 95vw, 88vw', true) }}</figure>
+  </header>
+  <div class="page-width journal-reading">
+    <aside class="journal-sidebar">
+      <details class="journal-toc" data-journal-toc open>
+        <summary>{{ "در این مطلب"|tr }}</summary>
+        <nav aria-label="{{ "فهرست مطالب"|tr }}">
+          {% for part in sections %}
+          <a href="#{{ part.id }}">{{ part.label|tr }}</a>
+          {% endfor %}
+        </nav>
+      </details>
+    </aside>
+    <div class="journal-prose">
+      {% for part in sections %}
+      <section class="journal-part" id="{{ part.id }}" aria-labelledby="{{ part.id }}-title">
+        <h2 id="{{ part.id }}-title">{{ part.heading|tr }}</h2>
+        {% for block in part.blocks %}
+        {% if block.type == 'paragraph' %}
+        <p>{{ block.text|tr }}</p>
+        {% elif block.type == 'heading' %}
+          {% if block.level == 4 %}<h4>{{ block.text|tr }}</h4>{% else %}<h3>{{ block.text|tr }}</h3>{% endif %}
+        {% elif block.type == 'list' %}
+          {% if block.ordered %}<ol>{% else %}<ul>{% endif %}
+            {% for item in block['items'] %}<li>{{ item|tr }}</li>{% endfor %}
+          {% if block.ordered %}</ol>{% else %}</ul>{% endif %}
+        {% elif block.type == 'image' %}
+        <figure class="journal-figure">
+          {{ journal_photo(block, '(max-width: 860px) 95vw, 750px') }}
+          <figcaption>{{ block.alt|tr }}</figcaption>
+        </figure>
+        {% elif block.type == 'table' %}
+        <div class="journal-table-wrap" tabindex="0" role="region" aria-label="{{ block.caption|tr }}">
+          <table>
+            <caption>{{ block.caption|tr }}</caption>
+            <thead><tr>{% for cell in block.rows[0] %}<th scope="col">{{ cell|tr }}</th>{% endfor %}</tr></thead>
+            <tbody>{% for row in block.rows[1:] %}<tr>
+              {% for cell in row %}{% if loop.first %}<th scope="row">{{ cell|tr }}</th>{% else %}<td>{{ cell|tr }}</td>{% endif %}{% endfor %}
+            </tr>{% endfor %}</tbody>
+          </table>
+        </div>
+        {% endif %}
+        {% endfor %}
+      </section>
+      {% endfor %}
+      <nav class="journal-related" aria-label="{{ "مطالعه بیشتر"|tr }}">
+        <a href="{{ url_for('preview_portfolio_project', slug=project.slug) }}">
+          <span><small>{{ "مطالعه طراحی مرتبط"|tr }}</small><strong>{{ project.title|tr }}</strong></span><span aria-hidden="true">↖</span>
+        </a>
+        {% for item in related %}
+        <a href="{{ url_for('preview_article', slug=item.slug) }}">
+          <span><small>{{ "مقاله مرتبط"|tr }}</small><strong>{{ item.title|tr }}</strong></span><span aria-hidden="true">↖</span>
+        </a>
+        {% endfor %}
+        {% if article.service %}
+        <a href="{{ url_for('preview_consultation', service=article.service) }}">
+          <span><small>{{ 'درخواست مشاوره'|tr }}</small><strong>{{ studio_service_names[article.service]|tr }}</strong></span><span aria-hidden="true">↖</span>
+        </a>
+        {% endif %}
+      </nav>
+      <div class="journal-article-actions">
+        <a class="text-action" href="{{ url_for('preview_journal') }}">{{ "بازگشت به مجله"|tr }} <span aria-hidden="true">←</span></a>
+        <button class="journal-copy-link" type="button" data-journal-copy
+                data-copied="{{ 'پیوند کپی شد.'|tr }}"
+                data-copy-error="{{ 'کپی انجام نشد. پیوند را از نوار نشانی بردارید.'|tr }}" hidden>{{ "کپی پیوند مقاله"|tr }}</button>
+        <span class="journal-copy-status" role="status" data-journal-copy-status></span>
+      </div>
+    </div>
+  </div>
+</article>
+{% endblock %}

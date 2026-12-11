@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+{% from 'media.html' import office_map, photo %}
+{% block title %}{{ 'تماس با استودیو'|tr }} | {{ brand }}{% endblock %}
+{% block content %}
+<div class="page-width studio-inner-page studio-contact-page">
+  <header class="studio-contact-heading">
+    <h1>{{ 'درباره پروژه‌تان صحبت کنیم.'|tr }}</h1>
+    <p>{{ 'برای شروع، با ما تماس بگیرید یا چند خط درباره فضایی که در نظر دارید بنویسید.'|tr }}</p>
+  </header>
+  {% set office_tel, office_number = office_phones[0] %}
+  <ul class="contact-actions" role="list">
+    <li>
+      <a class="contact-action contact-action-primary" href="#contact-form">
+        <span class="contact-action-icon contact-action-icon-form" aria-hidden="true"></span>
+        <span class="contact-action-title">{{ 'درخواست مشاوره'|tr }}</span>
+        <span class="contact-action-note">{{ 'فرم آنلاین'|tr }}</span>
+      </a>
+    </li>
+    <li>
+      <a class="contact-action" href="tel:{{ office_tel }}">
+        <span class="contact-action-icon contact-action-icon-phone" aria-hidden="true"></span>
+        <span class="contact-action-title">{{ 'تماس با دفتر'|tr }}</span>
+        <bdi class="contact-action-note" dir="ltr">{{ office_number|tr }}</bdi>
+      </a>
+    </li>
+    <li>
+      <a class="contact-action" href="{{ office_location }}&amp;hl={{ locale }}" target="_blank" rel="noopener noreferrer">
+        <span class="contact-action-icon contact-action-icon-map" aria-hidden="true"></span>
+        <span class="contact-action-title">{{ 'مسیر دفتر'|tr }}</span>
+        <span class="contact-action-note">{{ 'نمایش در گوگل مپ'|tr }}</span>
+      </a>
+    </li>
+  </ul>
+  <figure class="studio-contact-photo">
+    {{ photo('studio', 'میز کار معماری با ماکت، نقشه و نمونه مصالح', true, '(max-width: 1250px) 90vw, 1120px') }}
+  </figure>
+  <div class="studio-contact-grid">
+    <section class="studio-contact-form" id="contact-form" aria-labelledby="enquiry-title" tabindex="-1">
+      {% include 'enquiry_form.html' %}
+    </section>
+    <section class="studio-contact-office" aria-labelledby="office-title">
+      <h2 id="office-title">{{ 'دفتر تهران'|tr }}</h2>
+      <address>{{ office_address|tr }}</address>
+      <dl class="office-phone-list">
+        <div>
+          <dt>{{ 'مشاوره'|tr }} · {{ studio_contact.name|tr }}</dt>
+          <dd><a href="tel:{{ studio_contact.tel }}"><bdi dir="ltr">{{ studio_contact.number|tr }}</bdi></a></dd>
+        </div>
+        <div>
+          <dt>{{ 'تلفن دفتر'|tr }}</dt>
+          <dd>
+            {% for tel, number in office_phones %}
+            <a href="tel:{{ tel }}"><bdi dir="ltr">{{ number|tr }}</bdi></a>
+            {% endfor %}
+          </dd>
+        </div>
+      </dl>
+      <details class="studio-location-map" id="studio-location" open>
+        <summary>
+          <span>{{ 'نقشه و مسیر'|tr }}</span>
+          <span class="studio-location-chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="studio-location-map-content">
+          {{ office_map(office_location, locale, 480, 228) }}
+          <a class="office-location-link" href="{{ office_location }}&amp;hl={{ locale }}" target="_blank" rel="noopener noreferrer">
+            {{ 'نمایش در گوگل مپ'|tr }} <span class="outbound-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </details>
+    </section>
+  </div>
+</div>
+{% endblock %}

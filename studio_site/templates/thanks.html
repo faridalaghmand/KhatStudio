@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block title %}{{ "درخواست ثبت شد"|tr }} | {{ brand }}{% endblock %}
+{% block content %}
+<div class="confirmation-shell">
+  <section class="page-width confirmation" aria-labelledby="confirmation-title">
+    <header class="confirmation-header">
+      <div class="confirmation-status">
+        <span class="confirmation-mark" aria-hidden="true"></span>
+        <h1 id="confirmation-title">{{ "درخواست ثبت شد."|tr }}</h1>
+      </div>
+      <p class="confirmation-reference"><span>{{ "کد پیگیری"|tr }}</span><bdi dir="ltr">{{ reference }}</bdi></p>
+    </header>
+    <section class="confirmation-next" id="consultation-next" aria-labelledby="confirmation-next-title">
+      <div class="confirmation-followup">
+        <h2 id="confirmation-next-title">{{ 'گام بعدی'|tr }}</h2>
+        <p>{{ followup.next_step }}</p>
+        <dl class="confirmation-contact">
+          <div><dt>{{ 'پاسخ‌دهنده'|tr }}</dt><dd>{{ followup.reply_from }}</dd></div>
+          {% if followup.reply_window %}
+          <div><dt>{{ 'زمان پاسخ‌گویی'|tr }}</dt><dd>{{ followup.reply_window }}</dd></div>
+          {% endif %}
+        </dl>
+      </div>
+      <div class="confirmation-preparation">
+        <h3>{{ 'آمادگی برای گفت‌وگوی اول'|tr }}</h3>
+        <p>{{ followup.preparation }}</p>
+        <a class="confirmation-checklist" href="{{ url_for('preview_article', slug='architectural-consultation-checklist') }}">{{ 'دیدن چک‌لیست'|tr }} <span aria-hidden="true">{{ '←' if direction == 'rtl' else '→' }}</span></a>
+      </div>
+    </section>
+  </section>
+</div>
+{% endblock %}

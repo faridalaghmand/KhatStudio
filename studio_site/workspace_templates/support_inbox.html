@@ -1,0 +1,36 @@
+{% extends 'admin/base.html' %}
+{% block title %}گفت‌وگوهای پشتیبانی | {{ site.brand }}{% endblock %}
+{% block content %}
+<div class="page-heading-admin support-admin">
+  <div><h1>گفت‌وگوهای پشتیبانی</h1><p>پیام‌های بازدیدکنندگان و پاسخ‌های تیم استودیو</p></div>
+  <a class="secondary" href="{{ url_for('admin.consultations') }}">درخواست‌های مشاوره</a>
+</div>
+<section class="panel support-admin">
+  <div class="support-inbox-controls">
+    <nav aria-label="وضعیت گفت‌وگو">
+      <a href="{{ url_for('admin.support_inbox', status='open') }}"{% if selected == 'open' %} aria-current="page"{% endif %}>باز</a>
+      <a href="{{ url_for('admin.support_inbox', status='closed') }}"{% if selected == 'closed' %} aria-current="page"{% endif %}>بسته</a>
+    </nav>
+    <a href="{{ request.path }}?status={{ selected }}">به‌روزرسانی</a>
+  </div>
+  <ul class="support-inbox-list">
+    {% for chat in chats %}
+    <li>
+      <a href="{{ url_for('admin.support_thread', conversation_id=chat.id) }}">
+        <div><strong>{{ chat.name }}</strong><span>{{ topics[chat.topic] }}</span>{% if chat.unread %}<b>خوانده‌نشده</b>{% endif %}</div>
+        <p dir="auto">{{ chat.latest|truncate(100) }}</p>
+        <time datetime="{{ timestamp(chat.updated) }}">{{ local_time(timestamp(chat.updated))|fa }}</time>
+      </a>
+    </li>
+    {% else %}
+    <li class="support-inbox-empty">گفت‌وگویی برای نمایش وجود ندارد.</li>
+    {% endfor %}
+  </ul>
+  {% if page > 1 or has_next %}
+  <nav class="support-inbox-pages" aria-label="صفحه‌های صندوق پشتیبانی">
+    {% if page > 1 %}<a href="{{ url_for('admin.support_inbox', status=selected, page=page - 1) }}">صفحه قبل</a>{% endif %}
+    {% if has_next %}<a href="{{ url_for('admin.support_inbox', status=selected, page=page + 1) }}">صفحه بعد</a>{% endif %}
+  </nav>
+  {% endif %}
+</section>
+{% endblock %}

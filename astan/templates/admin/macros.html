@@ -1,0 +1,1 @@
+{% macro image_select(name,value,images) %}<select name="{{ name }}" data-image-select>{% for stem,title in images %}<option value="{{ stem }}" data-preview="{{ image_url(stem,640) }}" {% if stem==value %}selected{% endif %}>{{ title }}</option>{% endfor %}</select><img class="image-preview" src="{{ image_url(value,640) }}" alt="پیش‌نمایش تصویر انتخابی">{% endmacro %}

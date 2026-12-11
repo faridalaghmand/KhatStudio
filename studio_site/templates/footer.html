@@ -1,0 +1,54 @@
+{% from 'media.html' import office_map %}
+<footer class="foot" id="site-footer">
+  <div class="page-width foot-inner">
+    <div class="foot-grid" data-work-motion>
+      <div class="foot-brand">
+        {{ wordmark() }}
+        <p>{{ 'طراحی خانه، ویلا و فضای کار با توجه به نور، مصالح و شیوه زندگی.'|tr }}</p>
+        {% include 'social_icons.html' %}
+      </div>
+      <nav class="foot-nav" aria-labelledby="footer-links-title">
+        <h2 id="footer-links-title">{{ 'دسترسی سریع'|tr }}</h2>
+        <a href="{{ url_for('preview_home') }}">{{ 'خانه'|tr }}</a>
+        <a href="{{ url_for('preview_portfolio') }}">{{ 'پروژه‌ها'|tr }}</a>
+        <a href="{{ '#studio-services' if current == 'home' else url_for('preview_home', _anchor='studio-services') }}">{{ 'خدمات'|tr }}</a>
+        <a href="{{ url_for('preview_journal') }}">{{ 'مجله'|tr }}</a>
+        <a href="{{ url_for('studio_about') }}"{% if current == 'about' %} aria-current="page"{% endif %}>{{ 'درباره ما'|tr }}</a>
+        <a href="{{ url_for('studio_faq') }}"{% if current == 'faq' %} aria-current="page"{% endif %}>{{ 'پرسش‌های رایج'|tr }}</a>
+        <a href="{{ url_for('preview_contact') }}">{{ 'تماس'|tr }}</a>
+      </nav>
+      <nav class="foot-nav" aria-labelledby="footer-projects-title">
+        <h2 id="footer-projects-title">{{ 'پروژه‌های استودیو'|tr }}</h2>
+        {% for project in studio_projects %}
+        <a href="{{ url_for('preview_portfolio_project', slug=project.slug) }}">{{ project.name|tr }}</a>
+        {% endfor %}
+      </nav>
+      <section class="foot-contact" aria-labelledby="footer-contact-title">
+        <h2 id="footer-contact-title">{{ 'تماس و مشاوره'|tr }}</h2>
+        <a class="foot-phone" href="tel:{{ studio_contact.tel }}">
+          {{ phone_icon() }}
+          <bdi dir="ltr">{{ studio_contact.number|tr }}</bdi>
+        </a>
+        {{ consultation_action('foot-consultation', 'درخواست مشاوره'|tr) }}
+      </section>
+    </div>
+    <section class="foot-office" aria-labelledby="footer-office-title" data-work-motion>
+      <div class="foot-office-details">
+        <h2 id="footer-office-title">{{ 'دفتر تهران'|tr }}</h2>
+        <address>
+          <span>{{ office_address|tr }}</span>
+          <div class="foot-office-numbers">
+            <span class="foot-office-label">{{ 'تلفن دفتر'|tr }}</span>
+            {% for tel, number in office_phones %}
+            <a href="tel:{{ tel }}"><bdi dir="ltr">{{ number|tr }}</bdi></a>
+            {% endfor %}
+          </div>
+        </address>
+        <a class="foot-office-map" href="{{ office_location }}&amp;hl={{ locale }}" target="_blank" rel="noopener noreferrer">
+          {{ 'نقشه و مسیر'|tr }} <span aria-hidden="true">{{ '↖' if direction == 'rtl' else '↗' }}</span>
+        </a>
+      </div>
+      {{ office_map(office_location, locale, 600, 180) }}
+    </section>
+  </div>
+</footer>

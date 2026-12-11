@@ -1,0 +1,38 @@
+{% from 'service_card_art.html' import card_art %}
+<section class="studio-services studio-services--cards" id="studio-services" aria-labelledby="studio-services-title">
+  <div class="page-width">
+    {% include 'services_heading.html' %}
+    <div class="service-card-grid">
+      {% for service in studio_services %}
+      <details class="service-card service-card--{{ service.slug }}" name="studio-service-cards">
+        <summary class="service-card-summary">
+          <span class="service-card-title">{{ service.title|tr }}</span>
+          {{ card_art(service.slug) }}
+          <span class="service-card-control">
+            <span class="service-card-expand">{{ 'جزئیات'|tr }}</span>
+            <span class="service-card-collapse">{{ 'بستن'|tr }}</span>
+            <span class="service-card-symbol" aria-hidden="true">+</span>
+          </span>
+        </summary>
+        <div class="service-card-copy">
+          <p>{{ service.description|tr }}</p>
+          <a href="{{ url_for('preview_contact', service=service.slug) }}">
+            {{ 'گفت‌وگو درباره این خدمت'|tr }} <span aria-hidden="true">←</span>
+          </a>
+        </div>
+      </details>
+      {% endfor %}
+      <a class="service-card service-card--portfolio" href="{{ url_for('preview_portfolio') }}">
+        <span class="service-card-summary">
+          <span class="service-card-title">{{ 'پروژه‌های استودیو'|tr }}</span>
+          {{ card_art('portfolio') }}
+          <span class="service-card-control">
+            <span>{{ 'دیدن نمونه‌کارها'|tr }}</span>
+            <span class="service-card-symbol" aria-hidden="true">←</span>
+          </span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+<script type="module" src="{{ url_for('static', filename='service-drawings.js') }}"></script>

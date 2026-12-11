@@ -1,0 +1,6 @@
+<div class="consultation-success" data-consultation-success hidden>
+  <h3 tabindex="-1">{{ "درخواست ثبت شد."|tr }}</h3>
+  <p class="consultation-receipt">{{ "کد پیگیری"|tr }} <b dir="ltr" data-consultation-reference></b></p>
+  <a class="text-action" href="{{ url_for('consultation_thanks', _anchor='consultation-next') }}">{{ 'بعد از ثبت درخواست چه می‌شود؟'|tr }}</a>
+  <button class="fill-example" type="button" data-consultation-reset>{{ "ثبت درخواست دیگر"|tr }}</button>
+</div>

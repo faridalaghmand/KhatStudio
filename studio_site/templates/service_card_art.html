@@ -1,0 +1,12 @@
+{% macro card_art(drawing, thumbnail=true) -%}
+<span class="service-card-art{% if thumbnail %} service-card-art--with-thumbnail{% endif %}" data-service-art aria-hidden="true">
+  <canvas width="440" height="280" data-service-drawing="{{ drawing }}"></canvas>
+  {% if thumbnail %}
+  {% set image = 'service-thumbnails/' ~ drawing %}
+  <img class="service-card-thumbnail" src="{{ url_for('static', filename=image ~ '-56.webp') }}"
+       srcset="{{ url_for('static', filename=image ~ '-56.webp') }} 56w, {{ url_for('static', filename=image ~ '-112.webp') }} 112w"
+       sizes="(max-width: 510px) clamp(44px, 12vw, 52px), clamp(50px, 5.5vw, 76px)"
+       alt="" width="56" height="56" loading="lazy" decoding="async" fetchpriority="low">
+  {% endif %}
+</span>
+{%- endmacro %}

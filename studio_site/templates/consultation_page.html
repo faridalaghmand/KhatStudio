@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}{{ 'درخواست مشاوره'|tr }} | {{ brand }}{% endblock %}
+{% block metadata %}<meta name="description" content="{{ 'درخواست مشاوره'|tr }}. {{ 'از فضایی که در نظر دارید و تغییری که می‌خواهید شروع کنید.'|tr }}">{% endblock %}
+{% block content %}
+<section class="consultation-page" aria-labelledby="consultation-page-title">
+  <div class="page-width studio-contact-page consultation-page-layout">
+    <header class="consultation-page-intro">
+      <h1 id="consultation-page-title">{{ 'درباره پروژه‌تان صحبت کنیم.'|tr }}</h1>
+      <p>{{ 'از فضایی که در نظر دارید و تغییری که می‌خواهید شروع کنید.'|tr }}</p>
+      <a class="consultation-page-phone" href="tel:{{ studio_contact.tel }}">
+        <span class="consultation-phone-arrow" aria-hidden="true">{{ '↖' if direction == 'rtl' else '↗' }}</span>
+        <span>{{ 'تماس تلفنی'|tr }}</span><bdi>{{ studio_contact.number|tr }}</bdi>
+      </a>
+    </header>
+    <div class="studio-contact-form consultation-page-form" id="contact-form" tabindex="-1">
+      {% with dedicated_enquiry=true %}{% include 'enquiry_form.html' %}{% endwith %}
+    </div>
+    <img class="consultation-page-image" src="{{ url_for('studio_asset', filename='images/courtyard-640.webp') }}"
+         width="640" height="360" loading="lazy" decoding="async" alt="">
+  </div>
+</section>
+{% endblock %}

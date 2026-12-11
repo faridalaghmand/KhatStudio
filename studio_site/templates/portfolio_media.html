@@ -1,0 +1,16 @@
+{% from 'journal_media.html' import journal_photo as project_photo %}
+{% macro portfolio_card(project, heading=2) -%}
+<article class="portfolio-card">
+  <a href="{{ url_for('preview_portfolio_project', slug=project.slug) }}">
+    <div class="portfolio-image{% if project.cover.portrait %} portfolio-image--portrait{% endif %}">
+      {{ project_photo(project.cover, '(max-width: 700px) 94vw, 34vw') }}
+    </div>
+    <div class="portfolio-card-copy">
+      <p class="section-label">{{ project.location|tr }}</p>
+      {% if heading == 2 %}<h2>{{ project.title|tr }}</h2>{% else %}<h3>{{ project.title|tr }}</h3>{% endif %}
+      <p>{{ project.area|tr }} <span aria-hidden="true">·</span> {{ project.date|tr }}</p>
+      <span class="portfolio-card-arrow" aria-hidden="true">↖</span>
+    </div>
+  </a>
+</article>
+{%- endmacro %}

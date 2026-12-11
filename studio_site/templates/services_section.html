@@ -1,0 +1,51 @@
+{% from 'media.html' import photo %}
+{% from 'journal_media.html' import journal_photo %}
+<section class="studio-services" id="studio-services" aria-labelledby="studio-services-title" data-services-switcher>
+  <div class="page-width">
+    {% include 'services_heading.html' %}
+    <div class="services-layout">
+      <div class="services-tabs" role="tablist" aria-label="{{ 'انتخاب خدمت'|tr }}" hidden>
+        {% for service in studio_services %}
+        <button type="button" role="tab" id="service-tab-{{ service.slug }}"
+                aria-selected="{{ 'true' if loop.first else 'false' }}"
+                aria-controls="service-panel-{{ service.slug }}" tabindex="{{ '0' if loop.first else '-1' }}">
+          <span>{{ service.title|tr }}</span><span class="services-tab-arrow" aria-hidden="true">←</span>
+        </button>
+        {% endfor %}
+      </div>
+      <div class="services-panels" data-work-motion>
+        {% for service in studio_services %}
+        <article class="service-panel" id="service-panel-{{ service.slug }}" role="tabpanel"
+                 aria-labelledby="service-tab-{{ service.slug }}">
+          <figure class="service-figure service-figure--{{ service.slug }}">
+            {% if service.project %}
+              {{ journal_photo(studio_projects_by_slug[service.project].cover, '(max-width: 760px) 94vw, 63vw') }}
+            {% elif service.asset %}
+              <img src="{{ url_for('static', filename=service.asset) }}" width="640" height="410"
+                   alt="{{ service.alt|tr }}" loading="lazy" decoding="async">
+            {% else %}
+              {{ photo(service.image, service.alt, sizes='(max-width: 760px) 94vw, 63vw') }}
+            {% endif %}
+            <span class="service-sketch" data-service-art aria-hidden="true" hidden>
+              <canvas width="440" height="280" data-service-drawing="{{ service.slug }}"></canvas>
+            </span>
+            {% if service.slug in ('renewal', 'interiors', 'villa', 'landscape') %}
+            <figcaption>{{ 'تصویر مطالعه مفهومی'|tr }}</figcaption>
+            {% endif %}
+          </figure>
+          <div class="service-caption">
+            <div>
+              <h3>{{ service.title|tr }}</h3>
+              <p>{{ service.description|tr }}</p>
+            </div>
+            <a class="service-consult" href="{{ url_for('preview_contact', service=service.slug) }}">
+              {{ 'گفت‌وگو درباره این خدمت'|tr }} <span aria-hidden="true">←</span>
+            </a>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+<script type="module" src="{{ url_for('static', filename='service-drawings.js') }}"></script>

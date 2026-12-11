@@ -1,0 +1,128 @@
+[
+  {
+    "group": "getting-started",
+    "texts": {
+      "fa": ["برای گفت‌وگوی اول چه چیزهایی آماده کنیم؟", "چند عکس از فضا، نقشه در صورت دسترسی و یک یادداشت کوتاه از نیازها کافی است. لازم نیست پیش از گفت‌وگو همه پاسخ‌ها روشن باشند؛ پرسش‌های شما هم بخشی از شروع طراحی‌اند."],
+      "en": ["What should we prepare for the first meeting?", "A few photos, a plan if you have one, and a short note about what you need are enough. It's fine to arrive with questions. They help us understand where to begin."],
+      "fr": ["Que préparer pour le premier rendez-vous ?", "Quelques photos, un plan si vous en avez un et quelques mots sur vos besoins suffisent. Vos questions nous aideront aussi à savoir par où commencer."],
+      "it": ["Cosa preparare per il primo incontro?", "Bastano qualche foto, una pianta se disponibile e una breve nota sulle vostre esigenze. Anche le vostre domande ci aiutano a capire da dove partire."]
+    }
+  },
+  {
+    "group": "getting-started",
+    "texts": {
+      "fa": ["اگر هنوز زمین یا خانه مشخصی نداشته باشیم، می‌توانیم شروع کنیم؟", "می‌توان ابتدا درباره معیارهای انتخاب و شیوه زندگی گفت‌وگو کرد. طراحی متناسب با یک ملک مشخص، به اطلاعات و بررسی اختصاصی همان زمینه نیاز دارد."],
+      "en": ["Can we start before choosing a property?", "We can discuss how you want to live and what to look for in a property. Designing for a particular site starts once we can review its conditions and constraints."],
+      "fr": ["Peut-on commencer avant d’avoir choisi un bien ?", "Nous pouvons échanger sur votre façon de vivre et les critères de recherche. Concevoir pour un lieu précis demande ensuite d’en étudier le contexte et les contraintes."],
+      "it": ["Possiamo iniziare prima di scegliere un immobile?", "Possiamo parlare delle vostre abitudini e dei criteri di scelta. Per progettare su un sito preciso servirà poi valutarne il contesto e i vincoli."]
+    }
+  },
+  {
+    "group": "getting-started",
+    "texts": {
+      "fa": ["می‌توانیم فقط برای مشاوره تماس بگیریم؟", "بله. در مشاوره، عکس‌ها، نقشه‌های موجود و پرسش‌های پروژه را مرور می‌کنیم تا اولویت‌ها و قدم بعدی روشن شود."],
+      "en": ["Can we request just a consultation?", "Yes. During the consultation, we review any photos and plans you have and discuss your questions to clarify your priorities and next steps."],
+      "fr": ["Peut-on demander une consultation seule ?", "Oui. Pendant la consultation, nous examinons les photos et les plans dont vous disposez et répondons à vos questions pour clarifier vos priorités et la suite du projet."],
+      "it": ["Possiamo richiedere soltanto una consulenza?", "Sì. Durante la consulenza esaminiamo le foto e le planimetrie disponibili e parliamo delle vostre domande per chiarire le priorità e i prossimi passi."]
+    }
+  },
+  {
+    "group": "getting-started",
+    "texts": {
+      "fa": ["اگر بودجه دقیق را ندانیم، چه بگوییم؟", "اگر بازه‌ای در نظر دارید، همان را بگویید. اولویت‌ها، محدودیت‌های مالی و هر تاریخ قطعی مثل زمان اسباب‌کشی هم به مشخص‌کردن دامنه پروژه کمک می‌کند."],
+      "en": ["What if we don’t know our exact budget yet?", "Share a rough range if you have one. Your priorities, spending limits, and fixed dates such as a move-in date help define the scope of the project."],
+      "fr": ["Que faire si notre budget exact est encore incertain ?", "Indiquez une fourchette si vous en avez une. Vos priorités, votre plafond de dépenses et vos échéances fixes, comme une date d’emménagement, aident à définir le périmètre du projet."],
+      "it": ["E se non conosciamo ancora il budget esatto?", "Se avete una fascia di spesa indicativa, comunicatela. Le vostre priorità, i limiti di spesa e le scadenze fisse, come la data del trasloco, aiutano a definire l’ambito del progetto."]
+    }
+  },
+  {
+    "group": "services",
+    "texts": {
+      "fa": ["چه خدماتی برای بازسازی یا طراحی یک فضای جدید ارائه می‌دهید؟", "بسته به نیاز پروژه، می‌توانیم در بازسازی و نوسازی، طراحی نما، طراحی داخلی، طراحی پلان، طراحی ویلا و طراحی فضای سبز همراهتان باشیم. مشاوره کمک می‌کند دامنه مناسب کار را مشخص کنیم."],
+      "en": ["What can you help with when renovating or designing a new space?", "Our services include renovation, facade design, interiors, floor plans, villa design, and landscape design. A consultation helps define the scope that fits your project."],
+      "fr": ["Quels services proposez-vous pour rénover ou concevoir un espace ?", "Nous intervenons en rénovation, conception de façades, aménagement intérieur, plans, conception de villas et aménagement paysager. Un rendez-vous permet de définir le périmètre adapté au projet."],
+      "it": ["Quali servizi offrite per ristrutturare o progettare uno spazio?", "Ci occupiamo di ristrutturazioni, facciate, interni, planimetrie, ville e progettazione del verde. Una consulenza aiuta a definire l’ambito più adatto al progetto."]
+    }
+  },
+  {
+    "group": "services",
+    "texts": {
+      "fa": ["می‌توانیم فقط یک بخش از خانه را بازسازی کنیم؟", "برای پروژه‌هایی مثل بازسازی یک آشپزخانه یا نشیمن، می‌توان گفت‌وگو را از همان فضا شروع کرد. ارتباط آن فضا با بخش‌های دیگر و وضعیت تأسیسات کمک می‌کند محدوده کار روشن شود."],
+      "en": ["Can we renovate just one part of our home?", "For a project such as a kitchen or living room renovation, we can start the conversation with that room. Its connection to nearby spaces and the condition of existing utilities help determine the scope."],
+      "fr": ["Peut-on rénover une seule partie du logement ?", "Pour rénover une cuisine ou un séjour, nous pouvons commencer par cette pièce. Ses liens avec les espaces voisins et l’état des installations existantes aident à définir le périmètre des travaux."],
+      "it": ["Possiamo ristrutturare soltanto una parte della casa?", "Per rinnovare una cucina o un soggiorno, possiamo partire da quell’ambiente. Il rapporto con gli spazi adiacenti e lo stato degli impianti esistenti aiutano a definire l’ambito dei lavori."]
+    }
+  },
+  {
+    "group": "services",
+    "texts": {
+      "fa": ["طراحی پلان با طراحی داخلی چه تفاوتی دارد؟", "در طراحی پلان، جای فضاها، ارتباط اتاق‌ها، مسیر حرکت و نورگیری بررسی می‌شود. طراحی داخلی به چیدمان، نورپردازی، مصالح و مبلمان می‌پردازد. بسته به پروژه، می‌توان هر دو را در کنار هم بررسی کرد."],
+      "en": ["How is floor-plan design different from interior design?", "Floor-plan design looks at where spaces sit, how rooms connect, how people move through them, and where daylight reaches. Interior design addresses furniture layout, lighting, materials, and furnishings. The two can be considered together when the project calls for it."],
+      "fr": ["Quelle différence entre la conception du plan et l’aménagement intérieur ?", "La conception du plan porte sur la répartition des espaces, leurs liaisons, les circulations et la lumière naturelle. L’aménagement intérieur traite de la disposition du mobilier, de l’éclairage et des matériaux. Les deux approches peuvent être combinées selon le projet."],
+      "it": ["Qual è la differenza tra progettazione della pianta e design d’interni?", "La progettazione della pianta riguarda la distribuzione degli ambienti, i collegamenti, i percorsi e la luce naturale. Il design d’interni si occupa della disposizione degli arredi, dell’illuminazione e dei materiali. I due aspetti si possono studiare insieme in base al progetto."]
+    }
+  },
+  {
+    "group": "process",
+    "texts": {
+      "fa": ["روند طراحی چگونه پیش می‌رود؟", "از شنیدن نیازها و شناخت زمینه آغاز می‌شود؛ سپس ایده‌ها مقایسه می‌شوند و مسیر منتخب توسعه می‌یابد. دامنه و تحویل‌دادنی‌های هر مرحله باید از ابتدا روشن باشند."],
+      "en": ["How does the design process work?", "We start by listening and understanding the site. Then we compare ideas and develop the chosen direction. We agree on the scope and deliverables for each stage at the outset."],
+      "fr": ["Comment se déroule la conception ?", "Nous commençons par vous écouter et comprendre le lieu. Nous comparons ensuite plusieurs pistes, puis développons celle qui est retenue. Le périmètre et les livrables de chaque étape sont définis dès le départ."],
+      "it": ["Come si svolge la progettazione?", "Iniziamo ascoltando le vostre esigenze e studiando il luogo. Poi confrontiamo le idee e sviluppiamo quella scelta. Ambito ed elaborati di ogni fase vengono concordati all’inizio."]
+    }
+  },
+  {
+    "group": "process",
+    "texts": {
+      "fa": ["زمان و هزینه طراحی چطور مشخص می‌شود؟", "مقیاس پروژه، خدمات مورد نیاز و اطلاعاتی که از قبل در دسترس است بر زمان‌بندی و هزینه اثر می‌گذارند. پس از شناخت پروژه می‌توان درباره دامنه کار و برآورد اولیه صحبت کرد."],
+      "en": ["How are timing and fees determined?", "The scale, services required, and information already available all affect timing and fees. Once we understand the project, we can discuss the scope and an initial estimate."],
+      "fr": ["Comment sont fixés les délais et les honoraires ?", "L’ampleur du projet, les services nécessaires et les informations existantes influent sur les délais et les honoraires. Une fois le projet compris, nous pouvons discuter du périmètre et d’une première estimation."],
+      "it": ["Come vengono stabiliti tempi e costi?", "Le dimensioni del progetto, i servizi richiesti e le informazioni già disponibili incidono su tempi e costi. Dopo aver capito il progetto possiamo discutere l’ambito e una prima stima."]
+    }
+  },
+  {
+    "group": "process",
+    "texts": {
+      "fa": ["چطور بین گزینه‌های طراحی انتخاب می‌کنیم؟", "با کمک نقشه‌ها، تصویرها یا نمونه مصالح، گزینه‌ها را بر اساس اولویت‌های پروژه مقایسه می‌کنیم. معیارها می‌تواند نورگیری، راحتی رفت‌وآمد، نگهداری یا هزینه اجرا باشد."],
+      "en": ["How do we choose between design options?", "We use plans, images, or material samples to compare options against your priorities. Those might include daylight, ease of movement, maintenance, or construction cost."],
+      "fr": ["Comment choisir entre plusieurs propositions de conception ?", "Nous comparons les options à l’aide de plans, d’images ou d’échantillons, en fonction de vos priorités. Les critères peuvent être la lumière naturelle, la circulation, l’entretien ou le coût des travaux."],
+      "it": ["Come scegliamo tra più proposte progettuali?", "Confrontiamo le opzioni con l’aiuto di planimetrie, immagini o campioni di materiali, in base alle vostre priorità. Tra i criteri possono esserci la luce naturale, la facilità di movimento, la manutenzione o il costo dei lavori."]
+    }
+  },
+  {
+    "group": "process",
+    "texts": {
+      "fa": ["در پایان طراحی چه مدارکی تحویل می‌گیریم؟", "مدارک به خدمت و مرحله‌ای که توافق کرده‌ایم بستگی دارد. برای نمونه، ممکن است شامل گزینه‌های پلان، تصویرهای طرح یا پیشنهاد مصالح باشد. پیش از شروع، فهرست مدارک هر مرحله را مشخص می‌کنیم."],
+      "en": ["What will we receive at the end of the design phase?", "The deliverables depend on the service and the phase we’ve agreed on. They might include floor-plan options, design illustrations, or material proposals. We confirm what each phase includes before starting."],
+      "fr": ["Que recevons-nous à la fin de la phase de conception ?", "Les documents dépendent du service et de la phase convenus. Il peut s’agir de variantes de plan, de visuels du projet ou de propositions de matériaux. Nous précisons les livrables de chaque phase avant de commencer."],
+      "it": ["Che cosa riceveremo al termine della fase di progettazione?", "Gli elaborati dipendono dal servizio e dalla fase concordati. Possono includere alternative di pianta, immagini del progetto o proposte di materiali. Prima di iniziare definiamo quali elaborati sono previsti per ogni fase."]
+    }
+  },
+  {
+    "group": "process",
+    "texts": {
+      "fa": ["اگر در میانه طراحی اولویت‌هایمان عوض شود چه می‌شود؟", "تغییر را هرچه زودتر مطرح کنید تا ببینیم کدام بخش‌های طرح تحت تأثیر قرار می‌گیرد. اگر تغییر بر دامنه کار، زمان یا هزینه اثر بگذارد، قبل از ادامه درباره آن گفت‌وگو می‌کنیم."],
+      "en": ["What if our priorities change during design?", "Raise the change as early as you can so we can review which parts of the design it affects. If it changes the scope, timeline, or fees, we discuss that before proceeding."],
+      "fr": ["Que se passe-t-il si nos priorités changent en cours de conception ?", "Signalez le changement dès que possible pour que nous puissions examiner ses effets sur le projet. S’il modifie le périmètre, le calendrier ou les honoraires, nous en parlons avant de poursuivre."],
+      "it": ["Che cosa succede se cambiano le priorità durante la progettazione?", "Segnalate il cambiamento appena possibile per capire quali parti del progetto ne risentono. Se cambiano l’ambito, le tempistiche o i compensi, ne parliamo prima di proseguire."]
+    }
+  },
+  {
+    "group": "privacy",
+    "texts": {
+      "fa": ["پس از ارسال فرم مشاوره چه اتفاقی می‌افتد؟", "اطلاعات تماس و خلاصه پروژه برای پیگیری در اختیار استودیو قرار می‌گیرد. پس از ثبت موفق، یک شماره پیگیری روی سایت نمایش داده می‌شود."],
+      "en": ["What happens after I submit the consultation form?", "The studio receives your contact details and project summary for follow-up. The site shows a reference number after a successful submission."],
+      "fr": ["Que se passe-t-il après l’envoi du formulaire ?", "Le studio reçoit vos coordonnées et le résumé du projet pour assurer le suivi. Un numéro de référence s’affiche lorsque l’envoi a réussi."],
+      "it": ["Cosa succede dopo l’invio del modulo di consulenza?", "Lo studio riceve i recapiti e il riepilogo del progetto per ricontattarvi. Dopo l’invio viene mostrato un numero di riferimento."]
+    }
+  },
+  {
+    "group": "privacy",
+    "texts": {
+      "fa": ["اگر شماره تماس را اشتباه وارد کرده باشیم، چه کار کنیم؟", "از طریق صفحه تماس با استودیو در ارتباط باشید و اطلاعات درست را اعلام کنید. اگر شماره پیگیری را دارید، آن را هم بگویید تا پیدا کردن درخواست آسان‌تر شود."],
+      "en": ["What if we entered the wrong phone number?", "Use the contact page to get in touch with the studio and provide the correct details. If you have a reference number, share it so we can find your request more easily."],
+      "fr": ["Que faire si nous avons saisi un mauvais numéro de téléphone ?", "Contactez le studio depuis la page de contact et communiquez les bonnes coordonnées. Si vous avez un numéro de référence, indiquez-le pour faciliter la recherche de votre demande."],
+      "it": ["Che cosa facciamo se abbiamo inserito un numero di telefono sbagliato?", "Contattate lo studio dalla pagina dei contatti e comunicate i recapiti corretti. Se avete un numero di riferimento, indicatelo per aiutarci a trovare la richiesta."]
+    }
+  }
+]

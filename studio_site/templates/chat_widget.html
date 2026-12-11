@@ -1,0 +1,91 @@
+<aside class="support-widget" dir="{{ direction|default('rtl') }}" data-support-widget hidden
+       data-api="{{ request.script_root }}/support-chat"
+       data-error="{{ 'ارتباط برقرار نشد. دوباره تلاش کنید.'|tr }}"
+       data-details-error="{{ 'نام و شماره همراه یا ایمیل معتبر وارد کنید.'|tr }}"
+       data-rate-error="{{ 'تعداد پیام‌ها زیاد است. کمی صبر کنید و دوباره تلاش کنید.'|tr }}"
+       data-visitor-label="{{ 'شما'|tr }}" data-studio-label="{{ 'تیم آتلیه'|tr }}">
+  <a class="support-launch" href="{{ request.script_root }}/contact/"
+     aria-label="{{ 'گفت‌وگو با آتلیه'|tr }}" data-support-launch>
+    <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+      <path d="M23.5 13.2a9.5 9.5 0 0 1-9.5 9.5H6.1l1.5-4A9.5 9.5 0 1 1 23.5 13.2Z"/>
+      <path d="M9.5 13.2h.1m4.35 0h.1m4.35 0h.1" stroke-width="2.3" stroke-linecap="round"/>
+    </svg>
+    <span class="support-indicator" data-support-indicator hidden></span>
+  </a>
+  <dialog class="support-panel" id="support-panel" aria-labelledby="support-title">
+    <header class="support-header">
+      <span class="support-mark" aria-hidden="true">
+        <svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.15">
+          <path d="M4 18 17 6l13 12M7 21v4m5-10v12m5-15v20m5-26v22m5-7v4"/>
+        </svg>
+      </span>
+      <div class="support-heading">
+        <h2 id="support-title">{{ 'پشتیبانی آتلیه خط'|tr }}</h2>
+        <p>{{ 'راهنمای پروژه و ارتباط با تیم آتلیه'|tr }}</p>
+        <p class="support-consultation">
+          {{ 'برای مشاوره با'|tr }}
+          <a href="tel:{{ studio_contact.tel }}"><bdi dir="ltr">{{ studio_contact.number|tr }}</bdi></a>{% if locale == 'fa' %} تماس بگیرید.{% else %}.{% endif %}
+        </p>
+      </div>
+      <button class="support-close" type="button" aria-label="{{ 'بستن گفت‌وگو'|tr }}" data-support-close>×</button>
+    </header>
+    <div class="support-scroll" data-support-scroll>
+      <div class="support-bubble support-bot">
+        <strong>{{ 'راهنمای آتلیه'|tr }}</strong>
+        <p>{{ 'سلام! برای چه موضوعی می‌توانیم کمکتان کنیم؟'|tr }}</p>
+      </div>
+      <div data-support-history hidden>
+        <div class="support-bubble support-bot">{{ 'پیامتان به صندوق پشتیبانی رسید. برای دیدن پاسخ می‌توانید با همین مرورگر برگردید.'|tr }}</div>
+        <div class="support-messages" role="log" aria-label="{{ 'پیام‌های گفت‌وگو'|tr }}" data-support-log></div>
+        <p class="support-closed-note" data-support-closed hidden>{{ 'این گفت‌وگو بسته شده است. با فرستادن پیام می‌توانید آن را دوباره باز کنید.'|tr }}</p>
+      </div>
+      <div data-support-onboarding hidden>
+        <div class="support-topics" role="group" aria-label="{{ 'موضوع گفت‌وگو'|tr }}">
+          <button type="button" aria-pressed="false" data-topic="project">{{ 'مشاوره پروژه'|tr }}</button>
+          <button type="button" aria-pressed="false" data-topic="services">{{ 'خدمات طراحی'|tr }}</button>
+          <button type="button" aria-pressed="false" data-topic="other">{{ 'پرسش دیگر'|tr }}</button>
+        </div>
+        <div class="support-bubble support-bot" data-support-guidance="project" hidden>
+          <p>{{ 'برای شروع، شهر، نوع فضا و هدف پروژه را در چند خط بگویید.'|tr }}</p>
+        </div>
+        <div class="support-bubble support-bot" data-support-guidance="services" hidden>
+          <p>{{ 'آتلیه در طراحی معماری، طراحی داخلی و بازآفرینی فضا همراه شماست. بگویید برای چه فضایی راهنمایی می‌خواهید.'|tr }}</p>
+        </div>
+        <div class="support-bubble support-bot" data-support-guidance="other" hidden>
+          <p>{{ 'پرسشتان را بنویسید تا تیم آتلیه بتواند پاسخ دهد.'|tr }}</p>
+        </div>
+        <form class="support-start" data-support-start hidden>
+          <input type="hidden" name="topic">
+          <label>{{ 'نام و نام خانوادگی'|tr }}
+            <input name="name" minlength="2" maxlength="100" autocomplete="name" required>
+          </label>
+          <label>{{ 'شماره همراه یا ایمیل'|tr }}
+            <input name="contact" maxlength="160" dir="auto" required>
+          </label>
+          <label>{{ 'پیام شما'|tr }}
+            <textarea name="message" maxlength="1000" rows="2" dir="auto" required></textarea>
+          </label>
+          <p>{{ 'تیم آتلیه از اطلاعات تماس شما برای پیگیری گفت‌وگو استفاده می‌کند.'|tr }}
+            <a href="{{ request.script_root }}/privacy/{% if locale|default('fa') != 'fa' %}?lang={{ locale }}{% endif %}">{{ 'حریم خصوصی'|tr }}</a>
+          </p>
+          <button class="support-primary" type="submit">{{ 'شروع گفت‌وگو'|tr }}</button>
+        </form>
+      </div>
+      <p data-support-loading role="status" hidden>{{ 'در حال دریافت گفت‌وگو…'|tr }}</p>
+    </div>
+    <div class="support-compose">
+      <p class="support-error" role="alert" data-support-error-box hidden></p>
+      <button class="support-retry" type="button" data-support-retry hidden>{{ 'تلاش دوباره'|tr }}</button>
+      <form class="support-reply" data-support-reply hidden>
+        <label class="support-visually-hidden" for="support-message">{{ 'پیام شما'|tr }}</label>
+        <textarea id="support-message" name="message" maxlength="1000" rows="1" dir="auto"
+                  placeholder="{{ 'پیامی بنویسید…'|tr }}" required></textarea>
+        <button class="support-primary" type="submit" aria-label="{{ 'ارسال پیام'|tr }}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+            <path d="M3 11.4 20.5 4l-4.3 16-4.7-5.4L3 11.4Zm8.5 3.2L20.5 4"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </dialog>
+</aside>

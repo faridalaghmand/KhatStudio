@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+{% from 'journal_media.html' import journal_photo as project_photo %}
+{% from 'portfolio_media.html' import portfolio_card %}
+{% block title %}{{ project.title|tr }} | {{ brand }}{% endblock %}
+{% block content %}
+<article class="page-width portfolio-detail" aria-labelledby="portfolio-project-title">
+  <nav class="journal-breadcrumb" aria-label="{{ "مسیر صفحه"|tr }}"><a href="{{ url_for('preview_portfolio') }}">{{ "پروژه‌ها"|tr }}</a><span aria-hidden="true">/</span><span>{{ project.name|tr }}</span></nav>
+  <header class="project-detail-heading">
+    <h1 id="portfolio-project-title">{{ project.title|tr }}</h1>
+    {% if photos %}
+    <a class="project-photos-all" href="#project-gallery" data-project-photo="0">
+      {{ ('دیدن همهٔ %(count)s تصویر'|tr) % {'count': photo_count} }} <span aria-hidden="true">↗</span>
+    </a>
+    {% endif %}
+  </header>
+  {% if photos %}
+  <div class="project-photos{% if photos[0].portrait %} project-photos--portrait{% endif %}" role="group" aria-label="{{ 'تصاویر پروژه'|tr }}">
+    {% for photo in photos %}
+    <a class="project-photo{% if photo.portrait %} project-photo--portrait{% endif %}{% if loop.index > 3 %} project-photo--extra{% endif %}"
+       href="#project-photo-{{ loop.index }}" data-project-photo="{{ loop.index0 }}">
+      {{ project_photo(photo, '(max-width: 760px) 90vw, 43vw' if loop.first else '(max-width: 760px) 90vw, 24vw', loop.first) }}
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+  <dl class="portfolio-facts">
+    <div><dt>{{ "موقعیت پروژه"|tr }}</dt><dd>{{ project.location|tr }}</dd></div>
+    <div><dt>{{ "مساحت"|tr }}</dt><dd>{{ project.area|tr }}</dd></div>
+    <div><dt>{{ "تاریخ"|tr }}</dt><dd>{{ project.date|tr }}</dd></div>
+    <div><dt>{{ "مصالح غالب"|tr }}</dt><dd>{{ project.materials|tr }}</dd></div>
+  </dl>
+  <section class="section portfolio-narrative" aria-labelledby="project-story">
+    <div class="portfolio-narrative-copy">
+      <h2 id="project-story">{{ "ایده طراحی"|tr }}</h2>
+      <p class="portfolio-narrative-lead">{{ project.summary|tr }}</p>
+      {% for paragraph in project.intro %}<p>{{ paragraph|tr }}</p>{% endfor %}
+      {% for paragraph in project.approach %}<p>{{ paragraph|tr }}</p>{% endfor %}
+      {% if project.material_notes %}
+      <h3>{{ "مصالح و جزئیات نما"|tr }}</h3>
+      <ul>{% for item in project.material_notes %}<li>{{ item|tr }}</li>{% endfor %}</ul>
+      {% endif %}
+    </div>
+    {% if detail %}
+    <figure class="portfolio-story-detail{% if detail.portrait %} portfolio-story-detail--portrait{% endif %}">
+      {{ project_photo(detail, '(max-width: 760px) 94vw, 38vw') }}
+      <figcaption>{{ detail.design_caption|tr }}</figcaption>
+    </figure>
+    {% endif %}
+  </section>
+  <dl class="portfolio-credits">
+    <div><dt>{{ "کاربری"|tr }}</dt><dd>{{ project.use|tr }}</dd></div>
+    <div><dt>{{ "معمار"|tr }}</dt><dd>{{ project.architect|tr }}</dd></div>
+    <div><dt>{{ "طراحی و اجرا"|tr }}</dt><dd>{{ project.studio|tr }}</dd></div>
+  </dl>
+  {% if photos %}
+  <section id="project-gallery" class="portfolio-gallery" aria-labelledby="project-gallery-title">
+    <h2 id="project-gallery-title">{{ "تصاویر پروژه"|tr }}</h2>
+    <div class="portfolio-gallery-grid">
+      {% for photo in photos %}
+      <figure id="project-photo-{{ loop.index }}">
+        <a href="{{ url_for('static', filename=photo.file) }}" target="_blank" rel="noopener">
+          {{ project_photo(photo, '(max-width: 700px) 94vw, 46vw') }}
+        </a>
+        <figcaption>{{ (photo.design_caption or photo.alt)|tr }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+  <dialog class="project-gallery-dialog" aria-labelledby="project-gallery-dialog-title">
+    <header class="project-gallery-toolbar">
+      <h2 id="project-gallery-dialog-title">{{ 'تصاویر پروژه'|tr }}</h2>
+      <form method="dialog"><button type="submit" aria-label="{{ 'بستن'|tr }}" autofocus>×</button></form>
+    </header>
+    <div class="project-gallery-stage"><img alt=""></div>
+    <div class="project-gallery-controls">
+      <button type="button" data-gallery-step="-1" aria-label="{{ 'تصویر قبلی'|tr }}"><span aria-hidden="true">←</span></button>
+      <div class="project-gallery-status" aria-live="polite" aria-atomic="true" role="status">
+        <bdi data-project-gallery-count></bdi>
+        <p data-project-gallery-caption></p>
+      </div>
+      <button type="button" data-gallery-step="1" aria-label="{{ 'تصویر بعدی'|tr }}"><span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+  {% endif %}
+  <section class="section portfolio-related" aria-labelledby="related-projects-title">
+    <h2 id="related-projects-title">{{ "پروژه‌های دیگر"|tr }}</h2>
+    <div class="portfolio-grid">{% for item in related %}{{ portfolio_card(item, heading=3) }}{% endfor %}</div>
+  </section>
+</article>
+{% endblock %}

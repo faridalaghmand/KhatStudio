@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}{{ 'حریم خصوصی'|tr }} | {{ brand }}{% endblock %}
+{% block content %}
+<section class="contact-shell page-width">
+  <div class="contact-body">
+    <h1>{{ 'حریم خصوصی'|tr }}</h1>
+    <p>{{ 'استودیو اطلاعات تماس و خلاصه پروژه را برای پیگیری درخواست شما ذخیره می‌کند.'|tr }}</p>
+    <p>{{ 'در گفت‌وگوی پشتیبانی، نام، راه تماس و پیام‌ها را نگه می‌داریم تا تیم استودیو بتواند پاسخ دهد.'|tr }}</p>
+    <p>{{ 'برای پیگیری درخواست یا پرسش درباره اطلاعاتتان با استودیو تماس بگیرید.'|tr }}</p>
+    <p><a href="tel:{{ studio_contact.tel }}"><bdi>{{ studio_contact.number|tr }}</bdi></a></p>
+  </div>
+</section>
+{% endblock %}

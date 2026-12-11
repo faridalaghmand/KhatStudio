@@ -1,0 +1,49 @@
+{% from 'media.html' import photo %}
+{% from 'journal_media.html' import article_card %}
+<section class="journal-teaser section" aria-labelledby="journal-teaser-title">
+  <div class="page-width">
+    <header class="journal-section-heading">
+      <h2 id="journal-teaser-title">{{ "مجله معماری"|tr }}</h2>
+      <a class="text-action" href="{{ url_for('preview_journal') }}">{{ "همه مقاله‌ها"|tr }} <span aria-hidden="true">↖</span></a>
+    </header>
+    <div class="journal-grid">
+      {% for article in articles %}{{ article_card(article) }}{% endfor %}
+    </div>
+  </div>
+</section>
+
+{% include 'moving_gallery.html' %}
+
+{% if config.get('SHOW_LANDING_PALETTE') %}
+{% set materials = [
+  ('lapis', 'لاجورد', 'material', 'کاشی لاجوردی در کنار سنگ روشن و گردو',
+   'عمق در یک سطح روشن', 'کنار سنگ روشن و گردو، لاجورد امتداد دید را مشخص می‌کند.'),
+  ('brick', 'آجر', 'courtyard', 'آجر و سایه در رواق حیاط انار',
+   'ریتم آجر و سایه', 'قوس‌های آجری و سایهٔ درخت در طول روز، چهرهٔ حیاط را تغییر می‌دهند.'),
+  ('wood', 'چوب', 'blue-house', 'نور عبوری از جداره مشبک چوبی در خانه آبی',
+   'نور از میان مشبک', 'جدارهٔ چوبی نور را فیلتر می‌کند و دید به حیاط را باز نگه می‌دارد.')
+] %}
+<section class="landing-palette" aria-labelledby="landing-palette-title">
+  <div class="page-width palette-layout">
+    <div class="palette-copy">
+      <p class="section-label">{{ "نور و مصالح"|tr }}</p>
+      <h2 id="landing-palette-title">{{ "نور روی هر سطح"|tr }}<br>{{ "جور دیگری می‌نشیند."|tr }}</h2>
+      <div class="palette-choices" role="group" aria-label="{{ "انتخاب مصالح"|tr }}">
+        {% for key, label, image, alt, caption, note in materials %}
+        <button class="palette-choice" type="button" data-material="{{ key }}" aria-controls="material-{{ key }}" aria-pressed="{{ 'true' if loop.first else 'false' }}"><span class="swatch swatch-{{ key }}" aria-hidden="true"></span>{{ label|tr }}</button>
+        {% endfor %}
+      </div>
+      <p class="palette-description" aria-live="polite">{% for key, label, image, alt, caption, note in materials %}<span data-material-note="{{ key }}"{% if not loop.first %} hidden{% endif %}>{{ note|tr }}</span>{% endfor %}</p>
+    </div>
+    <div class="palette-visual">
+      {% for key, label, image, alt, caption, note in materials %}
+      <figure class="palette-view{% if loop.first %} is-active{% endif %}" data-material-view="{{ key }}" id="material-{{ key }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
+        {{ photo(image, alt, sizes='(max-width: 760px) 100vw, 56vw') }}
+        <figcaption>{{ caption|tr }}</figcaption>
+      </figure>
+      {% endfor %}
+      <div class="palette-inlay" aria-hidden="true"><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+{% endif %}

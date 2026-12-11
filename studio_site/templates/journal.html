@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% from 'journal_media.html' import article_card %}
+{% block title %}{{ "مجله"|tr }} | {{ brand }}{% endblock %}
+{% block metadata %}
+  <meta name="description" content="{{ 'راهنماهای استودیو خط درباره طراحی داخلی، بازسازی، طراحی نما و ویلا، پلان و فضای سبز.'|tr }}">
+  <link rel="canonical" href="{{ url_for('preview_journal', _external=true) }}">
+{% endblock %}
+{% block content %}
+<section class="journal-index section page-width" aria-labelledby="journal-title">
+  <header class="journal-intro">
+    <h1 id="journal-title">{{ "مجله استودیو"|tr }}</h1>
+    <p>{{ 'راهنماهای استودیو خط درباره طراحی داخلی، بازسازی، طراحی نما و ویلا، پلان و فضای سبز.'|tr }}</p>
+  </header>
+  <nav class="journal-filters" aria-label="{{ 'دسته‌بندی مجله'|tr }}">
+    <a href="{{ url_for('preview_journal') }}"{% if not category %} aria-current="true"{% endif %}>{{ 'همه مقاله‌ها'|tr }}</a>
+    {% for name in categories %}
+    <a href="{{ url_for('preview_journal', category=name) }}"{% if name == category %} aria-current="true"{% endif %}>{{ name|tr }}</a>
+    {% endfor %}
+  </nav>
+  <div class="journal-grid journal-index-grid{% if not category %} journal-index-featured{% endif %}">
+    {% for article in articles %}
+      {{ article_card(article, heading_level=2, compact=(category or loop.index > 2)) }}
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

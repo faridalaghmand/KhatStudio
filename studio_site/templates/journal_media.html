@@ -1,0 +1,22 @@
+{% macro journal_photo(photo, sizes, eager=false) -%}
+{% set endpoint = 'studio_asset' if photo.shared else 'static' %}
+{% set source = photo.url or url_for(endpoint, filename=photo.file) %}
+<img src="{{ source }}"
+     {% if photo.small or photo.small_url %}srcset="{{ photo.small_url or url_for(endpoint, filename=photo.small) }} {{ photo.small_width }}w, {{ source }} {{ photo.width }}w" sizes="{{ sizes }}"{% endif %}
+     width="{{ photo.width }}" height="{{ photo.height }}" alt="{{ photo.alt|tr }}"
+     {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+{%- endmacro %}
+
+{% macro article_card(article, heading_level=3, compact=false) -%}
+<article class="journal-card"{% if article.persian_only %} lang="fa" dir="rtl"{% endif %}>
+  <a href="{{ url_for('preview_article', slug=article.slug) }}">
+    <div class="journal-card-photo">{{ journal_photo(article.cover, '(max-width: 700px) 95vw, (max-width: 1020px) 46vw, 30vw' if compact else '(max-width: 700px) 95vw, 46vw') }}</div>
+    <div class="journal-card-copy">
+      <p class="journal-meta"><span>{{ article.category if article.persian_only else article.category|tr }}</span><span>{{ article.read if article.persian_only else article.read|tr }}</span></p>
+      {% if heading_level == 2 %}<h2>{{ article.title|tr }}</h2>{% else %}<h3>{{ article.title|tr }}</h3>{% endif %}
+      <p>{{ article.summary|tr }}</p>
+      <span class="journal-read">{{ 'خواندن مقاله' if article.persian_only else 'خواندن مقاله'|tr }} <span aria-hidden="true">↖</span></span>
+    </div>
+  </a>
+</article>
+{%- endmacro %}

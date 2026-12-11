@@ -1,0 +1,13 @@
+{% macro photo(stem, alt, eager=false, sizes='(max-width: 720px) 100vw, 70vw') -%}
+<img src="{{ url_for('studio_asset', filename='images/' ~ stem ~ '-1600.webp') }}"
+     srcset="{{ url_for('studio_asset', filename='images/' ~ stem ~ '-640.webp') }} 640w, {{ url_for('studio_asset', filename='images/' ~ stem ~ '-1600.webp') }} 1600w"
+     sizes="{{ sizes }}" alt="{{ alt|tr }}" width="1600" height="900"
+     {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+{%- endmacro %}
+
+{% macro office_map(location, locale, width, height) -%}
+<iframe src="{{ location }}&amp;hl={{ locale }}&amp;output=embed"
+        title="{{ 'موقعیت دفتر آتلیه معماری خط روی نقشه'|tr }}"
+        width="{{ width }}" height="{{ height }}" loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+{%- endmacro %}

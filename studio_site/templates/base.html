@@ -1,0 +1,98 @@
+{% set show_support_chat = config.get('SUPPORT_CHAT_ENABLED') and current != 'home' %}
+{% macro wordmark(calligraphic=false) -%}
+<a class="wordmark" href="{{ url_for('preview_home') }}" aria-label="{{ brand }}{{ '، ' if locale == 'fa' else ', ' }}{{ "خانه"|tr }}">
+  <span class="office-logo"><img src="{{ url_for('static', filename='khat-office-logo.png') }}" alt="" width="2362" height="2362"></span>
+  {% if calligraphic and locale == 'fa' %}
+  {% set prefix, separator, name = brand.rpartition(' ') %}
+  <span>{{ prefix }}{{ separator }}<span class="wordmark-script">{{ name }}</span></span>
+  {% else %}
+  <span>{{ brand }}</span>
+  {% endif %}
+</a>
+{%- endmacro %}
+{% macro language_choices() -%}
+<details class="language-switch" name="masthead-disclosure">
+  <summary aria-label="{{ 'زبان سایت'|tr }}, {{ languages[locale] }}">
+    <bdi aria-hidden="true">{{ 'فا' if locale == 'fa' else locale|upper }}</bdi>
+  </summary>
+  <ul class="language-options">
+    {% for code, label in languages.items() %}
+    <li><a data-language-link href="{{ language_url(code) }}" hreflang="{{ code }}" lang="{{ code }}"{% if code == locale %} aria-current="true"{% endif %}><bdi>{{ label }}</bdi></a></li>
+    {% endfor %}
+  </ul>
+</details>
+{%- endmacro %}
+{% macro consultation_action(class_name, label) -%}
+<button class="{{ class_name }}" type="button" data-consultation-open aria-haspopup="dialog" aria-controls="consultation" hidden>{{ label }}</button>
+<a class="{{ class_name }}" href="{{ url_for('preview_contact') }}" data-consultation-fallback>{{ label }}</a>
+{%- endmacro %}
+{% macro phone_icon() -%}
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7.1 3H4.5C3.7 3 3 3.7 3 4.5A16.5 16.5 0 0 0 19.5 21c.8 0 1.5-.7 1.5-1.5v-2.6c0-.6-.4-1.1-.9-1.3l-3.7-1.2c-.6-.2-1.2 0-1.6.5l-1 1.3a12 12 0 0 1-6-6l1.3-1c.5-.4.7-1 .5-1.6L8.4 3.9C8.2 3.4 7.7 3 7.1 3Z"/>
+</svg>
+{%- endmacro %}
+<!doctype html>
+<html lang="{{ locale }}" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ brand }}{% endblock %}</title>
+  {% block metadata %}{% endblock %}
+  <link rel="preload" href="{{ url_for('studio_asset', filename='fonts/peyda-vf.woff2') }}" as="font" type="font/woff2" crossorigin>
+  {% if locale == 'fa' %}<link rel="preload" href="{{ url_for('studio_asset', filename='fonts/Vazir-Regular.woff2') }}" as="font" type="font/woff2" crossorigin>{% endif %}
+  <link rel="stylesheet" href="{{ url_for('studio_asset', filename='fonts/vazir.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='studio.css') }}">
+  {% block page_styles %}{% endblock %}
+  {% if menu_preview %}<link rel="stylesheet" href="{{ url_for('static', filename='menu-previews.css') }}">{% endif %}
+  <script type="module" src="{{ url_for('static', filename='studio.js') }}"></script>
+  {% if show_support_chat %}
+  <link rel="stylesheet" href="{{ request.script_root }}/studio-static/support.css">
+  <script type="module" src="{{ request.script_root }}/studio-static/support.js?v=2"></script>
+  {% endif %}
+</head>
+<body class="page-{{ current }}"{% if menu_preview %} data-menu-preview="{{ menu_preview }}"{% endif %}>
+<div class="site-shell" id="top" dir="{{ direction }}">
+  <a class="skip-link" href="#main">{{ "رفتن به محتوای اصلی"|tr }}</a>
+  <header class="masthead">
+    <div class="page-width masthead-inner">
+      {{ wordmark(calligraphic=true) }}
+      <nav class="main-nav" aria-label="{{ "منوی اصلی"|tr }}">
+        <a href="{{ url_for('preview_home') }}" {% if current == 'home' %}aria-current="page"{% endif %}>{{ "خانه"|tr }}</a>
+        <a href="{{ url_for('preview_portfolio') }}"{% if current == 'portfolio' %} aria-current="page"{% endif %}>{{ "پروژه‌ها"|tr }}</a>
+        <a href="{{ '#studio-services' if current == 'home' else url_for('preview_home', _anchor='studio-services') }}">{{ 'خدمات'|tr }}</a>
+        <a href="{{ url_for('preview_journal') }}"{% if current == 'journal' %} aria-current="page"{% endif %}>{{ "مجله معماری"|tr }}</a>
+        <a href="{{ url_for('studio_about') }}"{% if current == 'about' %} aria-current="page"{% endif %}>{{ 'درباره ما'|tr }}</a>
+        <a href="{{ url_for('studio_faq') }}"{% if current == 'faq' %} aria-current="page"{% endif %}>{{ 'پرسش‌ها'|tr }}</a>
+        <a href="{{ url_for('preview_contact') }}" {% if current == 'contact' %}aria-current="page"{% endif %}>{{ "تماس"|tr }}</a>
+      </nav>
+      <div class="masthead-actions">
+        <div class="masthead-consultation">
+          {{ consultation_action('masthead-action', 'درخواست مشاوره'|tr) }}
+          <a class="masthead-phone" href="tel:{{ studio_contact.tel }}" aria-label="{{ 'تماس تلفنی'|tr }} {{ studio_contact.number|tr }}">
+            {{ phone_icon() }}
+            <bdi dir="ltr">{{ studio_contact.number|tr }}</bdi>
+          </a>
+        </div>
+        {{ language_choices() }}
+      </div>
+      <details class="mobile-nav" name="masthead-disclosure">
+        <summary aria-label="{{ "منوی اصلی"|tr }}"><span></span><span></span></summary>
+        <nav aria-label="{{ "منوی موبایل"|tr }}">
+          <a href="{{ url_for('preview_home') }}" {% if current == 'home' %}aria-current="page"{% endif %}>{{ "خانه"|tr }}</a>
+          <a href="{{ url_for('preview_portfolio') }}"{% if current == 'portfolio' %} aria-current="page"{% endif %}>{{ "پروژه‌ها"|tr }}</a>
+          <a href="{{ '#studio-services' if current == 'home' else url_for('preview_home', _anchor='studio-services') }}">{{ 'خدمات'|tr }}</a>
+          <a href="{{ url_for('preview_journal') }}"{% if current == 'journal' %} aria-current="page"{% endif %}>{{ "مجله معماری"|tr }}</a>
+          <a href="{{ url_for('studio_about') }}"{% if current == 'about' %} aria-current="page"{% endif %}>{{ 'درباره ما'|tr }}</a>
+          <a href="{{ url_for('studio_faq') }}"{% if current == 'faq' %} aria-current="page"{% endif %}>{{ 'پرسش‌های رایج'|tr }}</a>
+          <a href="{{ url_for('preview_contact') }}" {% if current == 'contact' %}aria-current="page"{% endif %}>{{ "تماس و مشاوره"|tr }}</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main id="main">{% block content %}{% endblock %}</main>
+  {% include 'footer.html' %}
+  {% include 'consultation.html' %}
+</div>
+{% if show_support_chat %}{% include 'chat_widget.html' %}{% endif %}
+</body>
+</html>

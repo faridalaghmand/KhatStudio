@@ -1,0 +1,1816 @@
+{
+  "درباره ما": ["About", "À propos", "Chi siamo"],
+  "پرسش‌ها": ["FAQ", "FAQ", "FAQ"],
+  "پرسش‌های رایج": ["Frequently asked questions", "Questions fréquentes", "Domande frequenti"],
+  "برای شروع، با ما تماس بگیرید یا چند خط درباره فضایی که در نظر دارید بنویسید.": ["To get started, call us or tell us a little about the space you have in mind.", "Pour commencer, appelez-nous ou décrivez en quelques mots l’espace que vous imaginez.", "Per iniziare, chiamateci o raccontateci in poche righe lo spazio che avete in mente."],
+  "دفتر تهران": ["Tehran office", "Bureau de Téhéran", "Studio di Teheran"],
+  "نشانی": ["Address", "Adresse", "Indirizzo"],
+  "تهران، خیابان پاسداران، بین دشتستان پنجم و ششم، پلاک ۵۶": ["No. 56, Pasdaran Street, between 5th and 6th Dashtestan, Tehran", "56, rue Pasdaran, entre les 5e et 6e rues Dashtestan, Téhéran", "Via Pasdaran 56, tra la 5ª e la 6ª via Dashtestan, Teheran"],
+  "تلفن دفتر": ["Office phones", "Téléphones du bureau", "Telefoni dello studio"],
+  "تماس با دفتر": ["Call the office", "Appeler le bureau", "Chiama lo studio"],
+  "فرم آنلاین": ["Online form", "Formulaire en ligne", "Modulo online"],
+  "نقشه و مسیر": ["Map and directions", "Carte et itinéraire", "Mappa e indicazioni"],
+  "مسیر دفتر": ["Find the studio", "Venir au studio", "Come raggiungerci"],
+  "نمایش در گوگل مپ": ["Open in Google Maps", "Ouvrir dans Google Maps", "Apri in Google Maps"],
+  "موقعیت دفتر آتلیه معماری خط روی نقشه": ["Map showing Khat Studio’s office", "Carte du bureau de Khat Studio", "Mappa dello studio Khat"],
+  "از نخستین گفت‌وگو تا روند طراحی، پاسخ پرسش‌هایی را بخوانید که پیش از شروع پروژه پیش می‌آیند.": ["Answers to common questions about your first meeting and what to expect as your project takes shape.", "Retrouvez les réponses aux questions qui se posent avant un premier rendez-vous et au fil de la conception.", "Le risposte alle domande più comuni, dal primo incontro alle fasi di progettazione."],
+  "موضوع‌های پرسش": ["Topics", "Thèmes", "Argomenti"],
+  "پرسش دیگری دارید؟": ["Have another question?", "Une autre question ?", "Avete un’altra domanda?"],
+  "طرح معماری حیاطی با آب‌نمای آبی به شکل علامت سؤال": ["Architectural illustration of a courtyard with a blue water feature shaped like a question mark", "Illustration architecturale d’une cour avec un bassin bleu en forme de point d’interrogation", "Illustrazione architettonica di un cortile con una vasca d’acqua blu a forma di punto interrogativo"],
+  "پرسشی برای نمایش وجود ندارد.": ["There are no questions to display.", "Aucune question à afficher.", "Nessuna domanda da visualizzare."],
+  "شروع همکاری": ["Getting started", "Premiers échanges", "Come iniziare"],
+  "فرایند طراحی": ["Design process", "Processus de conception", "Processo di progettazione"],
+  "موقعیت پروژه": ["Location", "Localisation", "Località"],
+  "دیدن همهٔ %(count)s تصویر": ["View all %(count)s photos", "Voir les %(count)s photos", "Vedi tutte le %(count)s foto"],
+  "تصویر قبلی": ["Previous photo", "Photo précédente", "Foto precedente"],
+  "تصویر بعدی": ["Next photo", "Photo suivante", "Foto successiva"],
+  "قاب‌های تیره، مرز پنجره‌ها را مشخص می‌کنند و آجر روشن، خطوط عمودی نما را از طبقه‌ای به طبقه دیگر پیوند می‌دهد.": ["Dark frames define the window openings, while light brick carries the façade’s vertical lines from one floor to the next.", "Les cadres sombres délimitent les fenêtres, tandis que la brique claire prolonge les lignes verticales de la façade d’un étage à l’autre.", "I telai scuri definiscono le finestre, mentre il mattone chiaro prolunga le linee verticali della facciata da un piano all’altro."],
+  "قاب روشن، پنجره‌های بلند را در یک حجم عمودی کنار هم می‌نشاند. سطح تیره ورودی، طبقه همکف را از نمای بالایی جدا می‌کند.": ["The light frame groups the tall windows into one vertical volume. The darker entrance sets the ground floor apart from the façade above.", "Le cadre clair réunit les hautes fenêtres en un seul volume vertical. L’entrée sombre distingue le rez-de-chaussée de la façade supérieure.", "La cornice chiara riunisce le finestre alte in un unico volume verticale. L’ingresso scuro distingue il piano terra dalla facciata soprastante."],
+  "قاب‌های پیش‌آمده، دور بالکن‌ها سایه می‌اندازند. نرده‌های شیشه‌ای اجازه می‌دهند عمق بالکن‌ها از خیابان دیده شود.": ["Projecting frames cast shadows around the balconies. Glass railings make their depth visible from the street.", "Les cadres en saillie dessinent des ombres autour des balcons. Les garde-corps en verre rendent leur profondeur perceptible depuis la rue.", "Le cornici aggettanti proiettano ombre intorno ai balconi. I parapetti in vetro rendono visibile dalla strada la loro profondità."],
+  "معماری از زندگی شروع می‌شود.": ["Architecture starts with the way we live.", "L’architecture commence par nos façons de vivre.", "L’architettura parte dal nostro modo di vivere."],
+  "در آتلیه معماری خط، طراحی را با شناخت آدم‌ها و شیوه زندگی‌شان شروع می‌کنیم. از خانه و ویلا تا فضای کار، به نور، مصالح و جزئیاتی توجه می‌کنیم که هر روز تجربه می‌شوند.": ["At Khat Studio, design begins with understanding people and how they live. In homes, villas and workplaces, we pay attention to the light, materials and details people experience every day.", "Chez Khat Studio, nous commençons par comprendre les personnes et leurs modes de vie. Dans les maisons, les villas et les lieux de travail, nous soignons la lumière, les matières et les détails du quotidien.", "Da Khat Studio iniziamo conoscendo le persone e il loro modo di vivere. Nelle case, nelle ville e negli spazi di lavoro curiamo la luce, i materiali e i dettagli che si vivono ogni giorno."],
+  "چطور طراحی می‌کنیم؟": ["How we design", "Comment nous concevons", "Come progettiamo"],
+  "از گفت‌وگو شروع می‌کنیم": ["We start by listening", "Nous commençons par écouter", "Iniziamo ascoltando"],
+  "پیش از ترسیم، درباره نیازها، عادت‌ها و آنچه در فضای فعلی کار می‌کند یا نمی‌کند صحبت می‌کنیم.": ["Before drawing, we talk about your needs, routines, and what you would like to keep or change about the existing space.", "Avant de dessiner, nous parlons de vos besoins, de vos habitudes et de ce que vous souhaitez garder ou changer dans l’espace existant.", "Prima di disegnare, parliamo delle vostre esigenze, delle abitudini e di ciò che vorreste conservare o cambiare nello spazio attuale."],
+  "به زمینه توجه می‌کنیم": ["We work with the setting", "Nous travaillons avec le lieu", "Lavoriamo con il contesto"],
+  "نور و سایه، جنس مصالح و نسبت فضاها به هم، تصمیم‌های طراحی را شکل می‌دهند. حیاط و ایوان ایرانی هم راه‌هایی برای فکر کردن به زندگی امروز پیش رویمان می‌گذارند.": ["Light, shade, materials and the relationship between rooms guide design decisions. The Iranian courtyard and iwan also offer ways to think about how we live today.", "La lumière, l’ombre, les matériaux et les rapports entre les espaces orientent nos choix. La cour et l’iwan iraniens offrent aussi des pistes pour penser les usages d’aujourd’hui.", "Luce, ombra, materiali e rapporti tra gli ambienti guidano le nostre scelte. Anche il cortile e l’iwan iraniani offrono spunti per ripensare il modo di abitare oggi."],
+  "ایده‌ها را قابل‌مقایسه می‌کنیم": ["We make ideas easier to compare", "Nous rendons les idées comparables", "Rendiamo le idee confrontabili"],
+  "از نقشه، تصویر و نمونه مصالح کمک می‌گیریم تا گزینه‌ها روشن باشند و بتوانیم درباره مسیر پروژه با هم تصمیم بگیریم.": ["We use plans, images and material samples to make the options clear and choose a direction together.", "Les plans, les images et les échantillons rendent les options concrètes et nous aident à choisir une direction ensemble.", "Usiamo piante, immagini e campioni di materiali per chiarire le opzioni e scegliere insieme una direzione."],
+  "سایه و آجر در یک حیاط معاصر ایرانی": ["Shade and brickwork in a contemporary Iranian courtyard", "Ombre et briques dans une cour iranienne contemporaine", "Ombra e mattoni in un cortile iraniano contemporaneo"],
+  "میز کار معماری با ماکت، نقشه و نمونه مصالح": ["Architect’s worktable with a model, drawings and material samples", "Table de travail avec maquette, plans et échantillons de matériaux", "Tavolo di lavoro con plastico, disegni e campioni di materiali"],
+  "کاشی لاجوردی در کنار سنگ روشن و گردو": ["Lapis-blue tile alongside pale stone and walnut", "Carreau bleu lapis à côté de pierre claire et de noyer", "Piastrella blu lapislazzuli accanto a pietra chiara e noce"],
+  "نشیمن خانه آبی با قوس سنگی و جداره مشبک رو به حیاط": ["Living room at the Blue House with a stone arch and a lattice screen facing the courtyard", "Séjour de la Maison bleue avec un arc en pierre et un claustra donnant sur la cour", "Soggiorno della Casa blu con arco in pietra e schermatura a graticcio verso il cortile"],
+  "حیاطی با سایهٔ درخت، قوس روشن و دیوار کاشی لاجوردی": ["Courtyard with a tree’s shadow, a pale arch and a lapis-blue tiled wall", "Cour avec l’ombre d’un arbre, un arc clair et un mur carrelé bleu lapis", "Cortile con l’ombra di un albero, un arco chiaro e una parete di piastrelle blu lapislazzuli"],
+  "حیاطی معاصر با درهای بلند چوبی و آب‌نما": ["Contemporary courtyard with tall timber doors and a reflecting pool", "Cour contemporaine avec de hautes portes en bois et un bassin miroir", "Cortile contemporaneo con alte porte in legno e una vasca riflettente"],
+  "دسترسی سریع": [
+    "Quick links",
+    "Accès rapides",
+    "Link rapidi"
+  ],
+  "بازگشت به بالا": [
+    "Back to top",
+    "Retour en haut",
+    "Torna in alto"
+  ],
+  "شبکه‌های اجتماعی": [
+    "Social media",
+    "Réseaux sociaux",
+    "Social media"
+  ],
+  "آتلیه معماری خط": [
+    "Khat Architecture Studio",
+    "Studio d’architecture Khat",
+    "Studio di architettura Khat"
+  ],
+  "دفتر معماری خط": [
+    "Khat Architecture Studio",
+    "Studio d’architecture Khat",
+    "Studio di architettura Khat"
+  ],
+  "زبان سایت": [
+    "Site language",
+    "Langue du site",
+    "Lingua del sito"
+  ],
+  "خانه": [
+    "Home",
+    "Accueil",
+    "Home"
+  ],
+  "پروژه‌ها": [
+    "Projects",
+    "Projets",
+    "Progetti"
+  ],
+  "مجله": [
+    "Journal",
+    "Journal",
+    "Rivista"
+  ],
+  "مجله معماری": [
+    "Journal",
+    "Journal",
+    "Rivista"
+  ],
+  "تماس": [
+    "Contact",
+    "Contact",
+    "Contatti"
+  ],
+  "تماس با استودیو": [
+    "Contact the studio",
+    "Contacter le studio",
+    "Contatta lo studio"
+  ],
+  "تماس و مشاوره": [
+    "Contact and consultations",
+    "Contact et consultation",
+    "Contatti e consulenza"
+  ],
+  "مشاوره": [
+    "Consultation",
+    "Consultation",
+    "Consulenza"
+  ],
+  "درخواست مشاوره": [
+    "Request a consultation",
+    "Demander une consultation",
+    "Richiedi una consulenza"
+  ],
+  "پیوندهای پایانی": [
+    "Footer links",
+    "Liens de pied de page",
+    "Link a piè di pagina"
+  ],
+  "رفتن به محتوای اصلی": [
+    "Skip to main content",
+    "Aller au contenu principal",
+    "Vai al contenuto principale"
+  ],
+  "منوی اصلی": [
+    "Main navigation",
+    "Navigation principale",
+    "Navigazione principale"
+  ],
+  "منوی موبایل": [
+    "Mobile navigation",
+    "Navigation mobile",
+    "Navigazione mobile"
+  ],
+  "ما را دنبال کنید": [
+    "Follow us",
+    "Suivez-nous",
+    "Seguici"
+  ],
+  "لینکدین": [
+    "LinkedIn",
+    "LinkedIn",
+    "LinkedIn"
+  ],
+  "اینستاگرام": [
+    "Instagram",
+    "Instagram",
+    "Instagram"
+  ],
+  "واتس‌اپ": [
+    "WhatsApp",
+    "WhatsApp",
+    "WhatsApp"
+  ],
+  "معماری،": [
+    "Architecture,",
+    "L’architecture,",
+    "L’architettura,"
+  ],
+  "فراتر از فرم": [
+    "beyond form",
+    "au-delà de la forme",
+    "oltre la forma"
+  ],
+  "تجربه‌ای از فضا و زندگی": [
+    "An experience of space and life",
+    "Une expérience de l’espace et de la vie",
+    "Un’esperienza di spazio e vita"
+  ],
+  "طراحی داخلی": [
+    "interior design",
+    "design d’intérieur",
+    "design d’interni"
+  ],
+  "طراحی خانه، ویلا و فضای کار با توجه به نور، مصالح و شیوه زندگی.": [
+    "We design homes, villas and workplaces around light, materials and everyday life.",
+    "Nous concevons des logements, des villas et des espaces de travail en tenant compte de la lumière, des matériaux et des usages.",
+    "Progettiamo case, ville e spazi di lavoro pensando alla luce, ai materiali e alla vita quotidiana."
+  ],
+  "در دفتر معماری خط، با نگاهی معاصر به معماری": [
+    "At Khat Architecture Studio,",
+    "Au studio d’architecture Khat,",
+    "Nello studio di architettura Khat"
+  ],
+  "فضاهای متناسب با نیازِ انسان و ویژگی‌های محیط": [
+    "we create spaces shaped by people’s needs and their surroundings",
+    "nous créons des espaces adaptés aux besoins humains et aux particularités du lieu",
+    "creiamo spazi pensati per le esigenze delle persone e le caratteristiche del luogo"
+  ],
+  "خلق می‌کنیم": [
+    "with a contemporary approach to architecture.",
+    "avec une approche contemporaine de l’architecture.",
+    "con uno sguardo contemporaneo sull’architettura."
+  ],
+  "مشاهده پروژه‌ها": [
+    "Explore the projects",
+    "Découvrir les projets",
+    "Scopri i progetti"
+  ],
+  "همه پروژه‌ها": [
+    "All projects",
+    "Tous les projets",
+    "Tutti i progetti"
+  ],
+  "پروژه‌های استودیو": [
+    "Studio projects",
+    "Projets du studio",
+    "Progetti dello studio"
+  ],
+  "پروژه‌های دیگر": [
+    "More projects",
+    "Autres projets",
+    "Altri progetti"
+  ],
+  "پروژه‌های منتخب": [
+    "Selected projects",
+    "Projets sélectionnés",
+    "Progetti selezionati"
+  ],
+  "مشاهده پروژه": [
+    "View project",
+    "Voir le projet",
+    "Vedi il progetto"
+  ],
+  "تصاویر پروژه": [
+    "Project images",
+    "Images du projet",
+    "Immagini del progetto"
+  ],
+  "دیدن تصاویر پروژه": [
+    "View project images",
+    "Voir les images du projet",
+    "Vedi le immagini del progetto"
+  ],
+  "ترسیم نما": ["Façade drawing", "Dessin de façade", "Disegno della facciata"],
+  "دیدن عکس": ["View photo", "Voir la photo", "Vedi la foto"],
+  "دیدن ترسیم": ["View drawing", "Voir le dessin", "Vedi il disegno"],
+  "نمایش عکس پروژه": ["Show project photo", "Afficher la photo du projet", "Mostra la foto del progetto"],
+  "طراحی نماهای مسکونی در تهرانپارس، دارآباد و پردیس.": [
+    "Residential façades in Tehranpars, Darabad and Pardis.",
+    "Façades résidentielles à Tehranpars, Darabad et Pardis.",
+    "Facciate residenziali a Tehranpars, Darabad e Pardis."
+  ],
+  "انتخاب پروژه": [
+    "Choose a project",
+    "Choisir un projet",
+    "Scegli un progetto"
+  ],
+  "کاربری": [
+    "Use",
+    "Usage",
+    "Destinazione d’uso"
+  ],
+  "مساحت": [
+    "Area",
+    "Surface",
+    "Superficie"
+  ],
+  "مساحت فرضی": [
+    "Proposed area",
+    "Surface proposée",
+    "Superficie proposta"
+  ],
+  "مترمربع": [
+    "m²",
+    "m²",
+    "m²"
+  ],
+  "تاریخ": [
+    "Date",
+    "Date",
+    "Data"
+  ],
+  "معمار": [
+    "Architect",
+    "Architecte",
+    "Architetto"
+  ],
+  "طراحی و اجرا": [
+    "Design and construction",
+    "Conception et réalisation",
+    "Progettazione e realizzazione"
+  ],
+  "مصالح غالب": [
+    "Main materials",
+    "Matériaux principaux",
+    "Materiali principali"
+  ],
+  "مصالح و جزئیات نما": [
+    "Façade materials and details",
+    "Matériaux et détails de façade",
+    "Materiali e dettagli della facciata"
+  ],
+  "مصالح پیشنهادی": [
+    "Proposed materials",
+    "Matériaux proposés",
+    "Materiali proposti"
+  ],
+  "ایده طراحی": [
+    "Design concept",
+    "Intention architecturale",
+    "Idea progettuale"
+  ],
+  "پرسش پروژه": [
+    "Design question",
+    "Question de départ",
+    "Domanda di progetto"
+  ],
+  "ایده و روایت پروژه": [
+    "The idea behind the project",
+    "L’idée derrière le projet",
+    "L’idea alla base del progetto"
+  ],
+  "چطور با هم باشیم و خلوت هم داشته باشیم؟": [
+    "How can a home make room for both company and privacy?",
+    "Comment une maison peut-elle concilier vie commune et intimité ?",
+    "Come può una casa conciliare vita in comune e intimità?"
+  ],
+  "مسیر صفحه": [
+    "Page path",
+    "Fil d’Ariane",
+    "Percorso della pagina"
+  ],
+  "موقعیت پیشنهادی": [
+    "Proposed location",
+    "Localisation proposée",
+    "Ubicazione proposta"
+  ],
+  "مطالعات مفهومی": [
+    "Concept studies",
+    "Études conceptuelles",
+    "Studi concettuali"
+  ],
+  "مطالعه مفهومی": [
+    "Concept study",
+    "Étude conceptuelle",
+    "Studio concettuale"
+  ],
+  "تصویر مطالعه مفهومی": [
+    "Concept study image",
+    "Image d’étude conceptuelle",
+    "Immagine di studio concettuale"
+  ],
+  "نمای مطالعه مفهومی": [
+    "Concept study view of",
+    "Vue de l’étude conceptuelle de",
+    "Vista dello studio concettuale di"
+  ],
+  "زمان مطالعه": [
+    "Study year",
+    "Année de l’étude",
+    "Anno dello studio"
+  ],
+  "خواندن ایده طراحی": [
+    "Read the design concept",
+    "Lire l’intention architecturale",
+    "Leggi l’idea progettuale"
+  ],
+  "خانه‌ای برای مکث در میانه شهر": [
+    "A home for a quiet pause in the city",
+    "Une maison pour faire une pause au cœur de la ville",
+    "Una casa dove ritrovare quiete nel cuore della città"
+  ],
+  "خانه‌هایی برای": [
+    "Homes for",
+    "Des lieux où",
+    "Case da"
+  ],
+  "زیستن.": [
+    "living.",
+    "vivre.",
+    "vivere."
+  ],
+  "از خلوت یک نشیمن تا سایهٔ رواق و چشم‌انداز کوه، سه مطالعه دربارهٔ زندگی در فضا.": [
+    "From a quiet living room to a shaded arcade and a mountain view, three studies of how we inhabit space.",
+    "D’un séjour intime à une galerie ombragée et à une vue sur la montagne, trois études sur notre façon d’habiter.",
+    "Da un soggiorno raccolto a un portico ombreggiato e a un panorama montano, tre studi su come abitiamo lo spazio."
+  ],
+  "فضا، در جریان است": [
+    "Spaces in motion",
+    "Espaces en mouvement",
+    "Spazi in movimento"
+  ],
+  "چشم‌اندازهایی که": [
+    "Views that",
+    "Des perspectives qui",
+    "Vedute che"
+  ],
+  "کنار هم جان می‌گیرند.": [
+    "come to life together.",
+    "prennent vie ensemble.",
+    "prendono vita insieme."
+  ],
+  "توقف حرکت گالری": [
+    "Pause the gallery",
+    "Mettre la galerie en pause",
+    "Metti in pausa la galleria"
+  ],
+  "توقف حرکت تصاویر": ["Pause hero motion", "Mettre l’animation des images en pause", "Metti in pausa le immagini"],
+  "ادامه حرکت تصاویر": ["Resume hero motion", "Reprendre l’animation des images", "Riprendi l’animazione delle immagini"],
+  "ادامه حرکت گالری": [
+    "Resume the gallery",
+    "Relancer la galerie",
+    "Riprendi la galleria"
+  ],
+  "مجله استودیو": [
+    "Studio journal",
+    "Journal du studio",
+    "Rivista dello studio"
+  ],
+  "درباره طراحی داخلی، معماری پایدار و فضاهایی که هر روز در آن‌ها زندگی می‌کنیم.": [
+    "On interior design, sustainable architecture and the spaces we inhabit every day.",
+    "Sur le design d’intérieur, l’architecture durable et les espaces que nous habitons chaque jour.",
+    "Su design d’interni, architettura sostenibile e spazi che abitiamo ogni giorno."
+  ],
+  "همه مقاله‌ها": [
+    "All articles",
+    "Tous les articles",
+    "Tutti gli articoli"
+  ],
+  "خواندن مقاله": [
+    "Read article",
+    "Lire l’article",
+    "Leggi l’articolo"
+  ],
+  "در این مطلب": [
+    "In this article",
+    "Dans cet article",
+    "In questo articolo"
+  ],
+  "فهرست مطالب": [
+    "Contents",
+    "Sommaire",
+    "Indice"
+  ],
+  "مطالعه بیشتر": [
+    "Further reading",
+    "Pour aller plus loin",
+    "Approfondimenti"
+  ],
+  "مطالعه طراحی مرتبط": [
+    "Related design study",
+    "Étude de projet associée",
+    "Studio progettuale correlato"
+  ],
+  "مقاله مرتبط": [
+    "Related article",
+    "Article associé",
+    "Articolo correlato"
+  ],
+  "بازگشت به مجله": [
+    "Back to the journal",
+    "Retour au journal",
+    "Torna alla rivista"
+  ],
+  "کپی پیوند مقاله": [
+    "Copy article link",
+    "Copier le lien de l’article",
+    "Copia il link dell’articolo"
+  ],
+  "پیوند کپی شد.": [
+    "Link copied.",
+    "Lien copié.",
+    "Link copiato."
+  ],
+  "کپی انجام نشد. پیوند را از نوار نشانی بردارید.": [
+    "Could not copy. Use the link in the address bar.",
+    "La copie a échoué. Utilisez le lien de la barre d’adresse.",
+    "Copia non riuscita. Usa il link nella barra degli indirizzi."
+  ],
+  "درباره پروژه‌تان صحبت کنیم.": [
+    "Let’s talk about your project.",
+    "Parlons de votre projet.",
+    "Parliamo del tuo progetto."
+  ],
+  "همین الان وقتشه که تماس بگیری": [
+    "Now’s the time to get in touch",
+    "C’est le moment de nous contacter",
+    "È il momento di contattarci"
+  ],
+  "درباره پروژه‌تان": [
+    "About your project",
+    "De votre projet",
+    "Del tuo progetto"
+  ],
+  "صحبت کنیم.": [
+    "Let’s talk.",
+    "Parlons ensemble.",
+    "Parliamone."
+  ],
+  "کمی از فضا و آنچه برایتان مهم است بگویید.": [
+    "Tell us a little about the space and what matters to you.",
+    "Parlez-nous de votre espace et de ce qui compte pour vous.",
+    "Raccontaci del tuo spazio e di ciò che è importante per te."
+  ],
+  "برای فضای خودتان ایده‌ای دارید؟": [
+    "Have an idea for your space?",
+    "Une idée pour votre espace ?",
+    "Hai un’idea per il tuo spazio?"
+  ],
+  "شرح کوتاهی بفرستید تا گفت‌وگو را شروع کنیم.": [
+    "Send a short brief to start the conversation.",
+    "Envoyez une brève description pour lancer la discussion.",
+    "Invia una breve descrizione per iniziare a parlarne."
+  ],
+  "نوع فضا و آنچه برایتان مهم است را در چند خط بنویسید.": [
+    "Describe the space and what matters to you in a few lines.",
+    "Décrivez en quelques lignes votre espace et ce qui compte pour vous.",
+    "Descrivi in poche righe il tuo spazio e ciò che ti sta a cuore."
+  ],
+  "نام و نام خانوادگی": [
+    "Full name",
+    "Nom et prénom",
+    "Nome e cognome"
+  ],
+  "شماره همراه یا ایمیل": [
+    "Mobile number or email",
+    "Téléphone mobile ou e-mail",
+    "Cellulare o e-mail"
+  ],
+  "خدمت مورد نیاز": [
+    "Service needed",
+    "Service souhaité",
+    "Servizio richiesto"
+  ],
+  "خدمتی انتخاب نشده": [
+    "No service selected",
+    "Aucun service sélectionné",
+    "Nessun servizio selezionato"
+  ],
+  "از پروژتون برامون بگید، چه فضایی دارید و چه تغییری میخواید ایجاد کنید؟": [
+    "Tell us about your project. What kind of space do you have, and what would you like to change?",
+    "Parlez-nous de votre projet. De quel type d’espace disposez-vous et qu’aimeriez-vous changer ?",
+    "Raccontaci del tuo progetto. Che tipo di spazio hai e cosa vorresti cambiare?"
+  ],
+  "برای آزمایش فرم از اطلاعات نمونه استفاده کنید. درخواست در همین پیش‌نمایش ثبت می‌شود.": [
+    "Use sample details to test this form. Submissions are saved in this preview.",
+    "Utilisez des données fictives pour tester ce formulaire. Les demandes sont enregistrées dans cet aperçu.",
+    "Usa dati di esempio per provare il modulo. Le richieste vengono salvate in questa anteprima."
+  ],
+  "درخواست در همین پیش‌نمایش ثبت می‌شود.": [
+    "Submissions are saved in this preview.",
+    "Les demandes sont enregistrées dans cet aperçu.",
+    "Le richieste vengono salvate in questa anteprima."
+  ],
+  "استفاده از اطلاعات نمونه": [
+    "Use sample details",
+    "Utiliser des données fictives",
+    "Usa i dati di esempio"
+  ],
+  "ارسال آزمایشی": [
+    "Test submission",
+    "Envoi de test",
+    "Invio di prova"
+  ],
+  "ارسال درخواست": [
+    "Send request",
+    "Envoyer la demande",
+    "Invia la richiesta"
+  ],
+  "ثبت درخواست": [
+    "Submit a request",
+    "Envoyer une demande",
+    "Invia una richiesta"
+  ],
+  "ثبت درخواست دیگر": [
+    "Send another request",
+    "Envoyer une autre demande",
+    "Invia un’altra richiesta"
+  ],
+  "آزمایش درخواست دیگر": [
+    "Try another request",
+    "Tester une autre demande",
+    "Prova un’altra richiesta"
+  ],
+  "درخواست ثبت شد.": [
+    "Request received.",
+    "Demande reçue.",
+    "Richiesta ricevuta."
+  ],
+  "درخواست ثبت شد": [
+    "Request received",
+    "Demande reçue",
+    "Richiesta ricevuta"
+  ],
+  "درخواست شما در پیش‌نمایش ذخیره شد.": [
+    "Your request was saved in the preview.",
+    "Votre demande a été enregistrée dans l’aperçu.",
+    "La tua richiesta è stata salvata nell’anteprima."
+  ],
+  "لطفاً موارد مشخص‌شده را اصلاح کنید.": [
+    "Please correct the highlighted fields.",
+    "Veuillez corriger les champs signalés.",
+    "Correggi i campi evidenziati."
+  ],
+  "ارسال درخواست انجام نشد. لطفاً دوباره تلاش کنید.": [
+    "Could not send the request. Please try again.",
+    "La demande n’a pas pu être envoyée. Veuillez réessayer.",
+    "Impossibile inviare la richiesta. Riprova."
+  ],
+  "نام را بین ۲ تا ۱۰۰ نویسه وارد کنید.": [
+    "Enter a name of 2 to 100 characters.",
+    "Saisissez un nom de 2 à 100 caractères.",
+    "Inserisci un nome da 2 a 100 caratteri."
+  ],
+  "یک شماره همراه ایران یا نشانی ایمیل معتبر وارد کنید.": [
+    "Enter an Iranian mobile number or a valid email address.",
+    "Saisissez un numéro de mobile iranien ou une adresse e-mail valide.",
+    "Inserisci un numero di cellulare iraniano o un indirizzo e-mail valido."
+  ],
+  "یکی از خدمات را انتخاب کنید.": [
+    "Choose one of the services.",
+    "Choisissez un service.",
+    "Scegli un servizio."
+  ],
+  "خلاصه پروژه را بین ۱۰ تا ۱۰۰۰ نویسه بنویسید.": [
+    "Enter a project brief of 10 to 1,000 characters.",
+    "Rédigez une description de 10 à 1 000 caractères.",
+    "Inserisci una descrizione da 10 a 1.000 caratteri."
+  ],
+  "بستن پنجره مشاوره": [
+    "Close consultation window",
+    "Fermer la fenêtre de consultation",
+    "Chiudi la finestra di consulenza"
+  ],
+  "شماره تماس:": [
+    "Phone",
+    "Téléphone",
+    "Telefono"
+  ],
+  "کد پیگیری": [
+    "Reference number",
+    "Numéro de référence",
+    "Numero di riferimento"
+  ],
+  "کد پیگیری آزمایشی": [
+    "Test reference number",
+    "Numéro de référence de test",
+    "Numero di riferimento di prova"
+  ],
+  "بازگشت به صفحه نخست": [
+    "Back to home",
+    "Retour à l’accueil",
+    "Torna alla home"
+  ],
+  "سجاد زارع": [
+    "Sajjad Zare",
+    "Sajjad Zare",
+    "Sajjad Zare"
+  ],
+  "سجاد زارع (گروه معماری خط)": [
+    "Sajjad Zare (Khat Architecture Studio)",
+    "Sajjad Zare (Studio d’architecture Khat)",
+    "Sajjad Zare (Studio di architettura Khat)"
+  ],
+  "سارا نمونه": [
+    "Sara Example",
+    "Sara Exemple",
+    "Sara Esempio"
+  ],
+  "برای بازطراحی نشیمن یک خانه در تهران، درباره استفاده بهتر از نور روز مشاوره می‌خواهم.": [
+    "I’d like advice on bringing more daylight into the living room of a home in Tehran.",
+    "J’aimerais des conseils pour mieux exploiter la lumière naturelle dans le séjour d’une maison à Téhéran.",
+    "Vorrei un consiglio su come usare meglio la luce naturale nel soggiorno di una casa a Teheran."
+  ],
+  "مسیر همکاری": [
+    "How we work",
+    "Notre démarche",
+    "Come lavoriamo"
+  ],
+  "از گفت‌وگو تا طرح.": [
+    "From conversation to design.",
+    "De l’échange au projet.",
+    "Dal dialogo al progetto."
+  ],
+  "شناخت فضا": [
+    "Understand the space",
+    "Comprendre le lieu",
+    "Comprendere lo spazio"
+  ],
+  "از شیوه استفاده، نیازها و کیفیت‌هایی شروع می‌کنیم که می‌خواهید حفظ شوند.": [
+    "We start with how you use the space, what you need and what you want to keep.",
+    "Nous commençons par vos usages, vos besoins et ce que vous souhaitez préserver.",
+    "Partiamo da come usi lo spazio, da ciò che ti serve e da ciò che vuoi conservare."
+  ],
+  "دیدن گزینه‌ها": [
+    "Explore the options",
+    "Explorer les options",
+    "Esplorare le opzioni"
+  ],
+  "چیدمان، نور و مصالح را با دیاگرام و نمونه مقایسه می‌کنیم.": [
+    "We compare layouts, lighting and materials with diagrams and samples.",
+    "Nous comparons les agencements, la lumière et les matériaux à l’aide de schémas et d’échantillons.",
+    "Confrontiamo disposizioni, luce e materiali con schemi e campioni."
+  ],
+  "توسعه طرح": [
+    "Develop the design",
+    "Développer le projet",
+    "Sviluppare il progetto"
+  ],
+  "ایده منتخب را از مقیاس فضا تا جزئیات پرورش می‌دهیم.": [
+    "We develop the chosen idea from the overall space down to its details.",
+    "Nous développons l’idée retenue, de l’organisation générale aux détails.",
+    "Sviluppiamo l’idea scelta dallo spazio complessivo fino ai dettagli."
+  ],
+  "درخواست مشاوره خدمات": [
+    "Consultation by service",
+    "Consultation par service",
+    "Consulenza per servizio"
+  ],
+  "انتخاب مصالح": [
+    "Choose materials",
+    "Choisir les matériaux",
+    "Scegli i materiali"
+  ],
+  "نور و مصالح": [
+    "Light and materials",
+    "Lumière et matériaux",
+    "Luce e materiali"
+  ],
+  "نور روی هر سطح": [
+    "Light on each surface",
+    "La lumière sur chaque surface",
+    "La luce su ogni superficie"
+  ],
+  "جور دیگری می‌نشیند.": [
+    "falls differently.",
+    "se pose différemment.",
+    "cade in modo diverso."
+  ],
+  "نشیمن و حیاط": [
+    "Living room and courtyard",
+    "Séjour et cour",
+    "Soggiorno e cortile"
+  ],
+  "تصمیم‌های طراحی": [
+    "Design decisions",
+    "Choix de conception",
+    "Scelte progettuali"
+  ],
+  "رنگ، نور و مرزهای نرم": [
+    "Colour, light and gentle boundaries",
+    "Couleur, lumière et limites douces",
+    "Colore, luce e confini leggeri"
+  ],
+  "لاجورد در مسیر ورود": [
+    "Lapis at the entrance",
+    "Le lapis à l’entrée",
+    "Il blu lapislazzuli all’ingresso"
+  ],
+  "چوب به‌عنوان جداکننده": [
+    "Wood as a divider",
+    "Le bois comme séparation",
+    "Il legno come elemento divisorio"
+  ],
+  "نور در ساعت‌های مختلف": [
+    "Light throughout the day",
+    "La lumière au fil de la journée",
+    "La luce durante la giornata"
+  ],
+  "نمونه مصالح مطالعاتی": [
+    "Material study samples",
+    "Échantillons de matériaux",
+    "Campioni di materiali"
+  ],
+  "دیاگرام فضایی": [
+    "Spatial diagram",
+    "Schéma spatial",
+    "Schema degli spazi"
+  ],
+  "دیدن دیاگرام فضایی": [
+    "View the spatial diagram",
+    "Voir le schéma spatial",
+    "Vedi lo schema degli spazi"
+  ],
+  "حرکت از ورودی تا حیاط": [
+    "From the entrance to the courtyard",
+    "De l’entrée à la cour",
+    "Dall’ingresso al cortile"
+  ],
+  "دیاگرام مفهومی ارتباط فضاها · بدون مقیاس": [
+    "Concept diagram of connected spaces · not to scale",
+    "Schéma conceptuel des espaces · sans échelle",
+    "Schema concettuale degli spazi · non in scala"
+  ],
+  "دیاگرام مفهومی ارتباط نشیمن، خلوت و حیاط در خانه آبی": [
+    "Concept diagram connecting the living room, private retreat and courtyard in the Blue House",
+    "Schéma du lien entre séjour, espace intime et cour dans la Maison bleue",
+    "Schema del rapporto tra soggiorno, spazio riservato e cortile nella Casa Blu"
+  ],
+  "ورود": [
+    "Entry",
+    "Entrée",
+    "Ingresso"
+  ],
+  "اتاق": [
+    "Room",
+    "Pièce",
+    "Stanza"
+  ],
+  "نشیمن": [
+    "Living",
+    "Séjour",
+    "Soggiorno"
+  ],
+  "خلوت": [
+    "Retreat",
+    "Retrait",
+    "Ritiro"
+  ],
+  "حیاط": [
+    "Courtyard",
+    "Cour",
+    "Cortile"
+  ],
+  "آشپزخانه": [
+    "Kitchen",
+    "Cuisine",
+    "Cucina"
+  ],
+  "معماری پایدار": [
+    "Sustainable architecture",
+    "Architecture durable",
+    "Architettura sostenibile"
+  ],
+  "طراحی معماری": [
+    "Architectural design",
+    "Conception architecturale",
+    "Progettazione architettonica"
+  ],
+  "بازآفرینی فضا": [
+    "Spatial renewal",
+    "Réaménagement",
+    "Riqualificazione degli spazi"
+  ],
+  "مطالعه و مشاوره": [
+    "Study and consultation",
+    "Étude et conseil",
+    "Studio e consulenza"
+  ],
+  "مسکونی": [
+    "Residential",
+    "Résidentiel",
+    "Residenziale"
+  ],
+  "ویلا": [
+    "Villa",
+    "Villa",
+    "Villa"
+  ],
+  "فضای کار": [
+    "Workplace",
+    "Espace de travail",
+    "Spazio di lavoro"
+  ],
+  "مطالعه": [
+    "Study",
+    "Étude",
+    "Studio"
+  ],
+  "تهرانپارس": [
+    "Tehranpars",
+    "Tehranpars",
+    "Tehranpars"
+  ],
+  "دارآباد": [
+    "Darabad",
+    "Darabad",
+    "Darabad"
+  ],
+  "پردیس": [
+    "Pardis",
+    "Pardis",
+    "Pardis"
+  ],
+  "پروژه تهرانپارس": [
+    "Tehranpars project",
+    "Projet Tehranpars",
+    "Progetto Tehranpars"
+  ],
+  "پروژه دارآباد": [
+    "Darabad project",
+    "Projet Darabad",
+    "Progetto Darabad"
+  ],
+  "پروژه پردیس": [
+    "Pardis project",
+    "Projet Pardis",
+    "Progetto Pardis"
+  ],
+  "تهران، تهرانپارس": [
+    "Tehranpars, Tehran",
+    "Tehranpars, Téhéran",
+    "Tehranpars, Teheran"
+  ],
+  "تهران، دارآباد": [
+    "Darabad, Tehran",
+    "Darabad, Téhéran",
+    "Darabad, Teheran"
+  ],
+  "تهران، فاز ۲ پردیس": [
+    "Pardis, Phase 2, Tehran",
+    "Pardis, phase 2, Téhéran",
+    "Pardis, fase 2, Teheran"
+  ],
+  "پاییز ۱۴۰۳": [
+    "Autumn 1403 (Solar Hijri)",
+    "Automne 1403 (calendrier solaire iranien)",
+    "Autunno 1403 (calendario solare iraniano)"
+  ],
+  "بهار ۱۴۰۵": [
+    "Spring 1405 (Solar Hijri)",
+    "Printemps 1405 (calendrier solaire iranien)",
+    "Primavera 1405 (calendario solare iraniano)"
+  ],
+  "بهار ۱۴۰۰": [
+    "Spring 1400 (Solar Hijri)",
+    "Printemps 1400 (calendrier solaire iranien)",
+    "Primavera 1400 (calendario solare iraniano)"
+  ],
+  "۹۰۰ مترمربع": [
+    "900 m²",
+    "900 m²",
+    "900 m²"
+  ],
+  "۵۵۰ مترمربع": [
+    "550 m²",
+    "550 m²",
+    "550 m²"
+  ],
+  "۱۲۴۰ مترمربع": [
+    "1,240 m²",
+    "1 240 m²",
+    "1.240 m²"
+  ],
+  "تهران": [
+    "Tehran",
+    "Téhéran",
+    "Teheran"
+  ],
+  "کاشان": [
+    "Kashan",
+    "Kashan",
+    "Kashan"
+  ],
+  "اصفهان": [
+    "Isfahan",
+    "Ispahan",
+    "Isfahan"
+  ],
+  "دامنه‌های البرز": [
+    "Alborz foothills",
+    "Contreforts de l’Alborz",
+    "Pendici dell’Alborz"
+  ],
+  "خانه آبی": [
+    "The Blue House",
+    "La Maison bleue",
+    "La Casa Blu"
+  ],
+  "حیاط انار": [
+    "Pomegranate Courtyard",
+    "La Cour des grenadiers",
+    "Il Cortile del melograno"
+  ],
+  "ویلای مه": [
+    "Mist Villa",
+    "Villa de la brume",
+    "Villa della nebbia"
+  ],
+  "خانه آستان": [
+    "Threshold House",
+    "Maison du seuil",
+    "Casa della soglia"
+  ],
+  "دفتر روشن": [
+    "Light-filled Workplace",
+    "Bureau lumineux",
+    "Studio luminoso"
+  ],
+  "گفت‌وگوی بافت‌ها": [
+    "A Dialogue of Textures",
+    "Dialogue des textures",
+    "Dialogo fra le texture"
+  ],
+  "حیاط زیتونی": [
+    "Olive Courtyard",
+    "Cour des oliviers",
+    "Cortile degli ulivi"
+  ],
+  "قوس خاکی": [
+    "Clay Arch",
+    "Arche de terre",
+    "Arco in terra"
+  ],
+  "حدود ۱۰ دقیقه": [
+    "About 10 min",
+    "Environ 10 min",
+    "Circa 10 min"
+  ],
+  "حدود ۱۲ دقیقه": [
+    "About 12 min",
+    "Environ 12 min",
+    "Circa 12 min"
+  ],
+  "تأثیر طراحی داخلی بر زندگی انسان": [
+    "How interior design shapes everyday life",
+    "Comment le design d’intérieur façonne notre quotidien",
+    "Come il design d’interni influenza la vita quotidiana"
+  ],
+  "اهمیت فضای سبز و ساختمان‌های سبز در زندگی روزمره": [
+    "Why green spaces and buildings matter in daily life",
+    "La place des espaces verts et des bâtiments durables dans la vie quotidienne",
+    "L’importanza degli spazi verdi e degli edifici sostenibili nella vita quotidiana"
+  ],
+  "مقدمه": [
+    "Introduction",
+    "Introduction",
+    "Introduzione"
+  ],
+  "نتیجه‌گیری": [
+    "Conclusion",
+    "Conclusion",
+    "Conclusione"
+  ],
+  "آجر روشن، قاب‌های تیره و گلدان‌های کنار پنجره، به نمای مسکونی تهرانپارس ریتم می‌دهند.": [
+    "Light brick, dark frames and window planters set the rhythm of this residential façade in Tehranpars.",
+    "La brique claire, les cadres sombres et les jardinières rythment cette façade résidentielle à Tehranpars.",
+    "Mattoni chiari, cornici scure e fioriere alle finestre scandiscono la facciata residenziale di Tehranpars."
+  ],
+  "آجر پلاک سفید، سنگ بازالت، شیشه، فلاور باکس و فلشینگ": [
+    "White facing brick, basalt, glass, planters and flashing",
+    "Brique de parement blanche, basalte, verre, jardinières et solins",
+    "Mattoni bianchi da rivestimento, basalto, vetro, fioriere e scossaline"
+  ],
+  "در این پروژه، طراحی نما با رویکردی مدرن و با تأکید بر ترکیب بافت‌های طبیعی، خطوط عمودی و قاب‌بندی‌های هندسی شکل گرفته است. استفاده از آجر پلاک با رنگ کرم و طوسی روشن در کنار فریم‌ها و نوارهای تیره، ترکیبی متعادل و هماهنگ ایجاد کرده که ضمن حفظ سادگی، به نما شخصیت و هویت بصری خاصی می‌بخشد.": [
+    "The modern façade combines natural textures, vertical lines and geometric framing. Cream and light-grey facing brick balance the dark frames and bands, giving the building a distinct identity while keeping the composition simple.",
+    "La façade contemporaine associe textures naturelles, lignes verticales et encadrements géométriques. Les briques de parement crème et gris clair équilibrent les cadres et les bandes sombres et donnent une identité au bâtiment tout en préservant la simplicité de la composition.",
+    "La facciata contemporanea combina texture naturali, linee verticali e cornici geometriche. I mattoni da rivestimento color crema e grigio chiaro bilanciano le cornici e le fasce scure, dando identità all’edificio e mantenendo semplice la composizione."
+  ],
+  "تأکید بر خطوط عمودی و امتداد آن‌ها در ارتفاع ساختمان، باعث تقویت کشیدگی بصری و خوانایی طبقات شده است. همچنین عقب‌نشستگی برخی سطوح، قاب‌بندی پنجره‌ها و ایجاد فضاهای سبز در مجاورت بازشوها، به نما عمق و پویایی بیشتری بخشیده‌اند.": [
+    "The continuous vertical lines emphasise the building’s height and make the floors easier to read. Recessed surfaces, framed windows and planting beside openings add depth to the façade.",
+    "Les lignes verticales continues soulignent la hauteur du bâtiment et rendent les étages plus lisibles. Les surfaces en retrait, les fenêtres encadrées et les plantations près des ouvertures donnent de la profondeur à la façade.",
+    "Le linee verticali continue sottolineano l’altezza dell’edificio e rendono più leggibili i piani. Le superfici arretrate, le finestre incorniciate e le piante accanto alle aperture conferiscono profondità alla facciata."
+  ],
+  "آجر پلاک کرم و طوسی روشن: با بافت طبیعی و ابعاد کشیده، برای ایجاد ریتم منظم و القای حس گرما و اصالت در نمای ساختمان.": [
+    "Long cream and light-grey facing bricks give the façade a regular rhythm and a warm, natural texture.",
+    "Les briques de parement allongées, crème et gris clair, apportent à la façade un rythme régulier et une texture chaleureuse.",
+    "I mattoni da rivestimento allungati, color crema e grigio chiaro, danno alla facciata un ritmo regolare e una texture calda e naturale."
+  ],
+  "فریم‌ها و پوشش فلزی تیره: برای تأکید بر خطوط افقی و عمودی، ایجاد تضاد رنگی و تفکیک بصری اجزای نما.": [
+    "Dark frames and metal cladding accent the horizontal and vertical lines, add contrast and distinguish the façade elements.",
+    "Les cadres et le revêtement métallique sombres soulignent les lignes horizontales et verticales, créent du contraste et distinguent les éléments de façade.",
+    "Le cornici e il rivestimento metallico scuri sottolineano le linee orizzontali e verticali, creano contrasto e distinguono gli elementi della facciata."
+  ],
+  "شیشه دوجداره: برای تأمین نور طبیعی، ایجاد دید مناسب به فضای بیرون و بهبود عملکرد حرارتی ساختمان.": [
+    "Double glazing admits daylight, preserves views outside and improves thermal performance.",
+    "Le double vitrage laisse entrer la lumière du jour, préserve les vues vers l’extérieur et améliore les performances thermiques.",
+    "Il doppio vetro lascia entrare la luce naturale, mantiene la vista verso l’esterno e migliora le prestazioni termiche."
+  ],
+  "پوشش سنگی یا بتنی در طبقه همکف: برای ایجاد زمینه‌ای یکپارچه و مقاوم در بخش پایینی ساختمان و هماهنگی با طبقات فوقانی.": [
+    "Stone or concrete cladding on the ground floor creates a durable, continuous base that relates to the upper floors.",
+    "Un revêtement en pierre ou en béton au rez-de-chaussée forme un socle continu et durable en accord avec les étages supérieurs.",
+    "Il rivestimento in pietra o calcestruzzo al piano terra crea un basamento continuo e resistente, in rapporto con i piani superiori."
+  ],
+  "باکس‌های فلزی فضای سبز: برای استقرار گیاهان در مجاورت پنجره‌ها و ایجاد پیوند میان معماری و طبیعت.": [
+    "Metal planters place greenery beside the windows and connect the building to nature.",
+    "Les jardinières métalliques placent la végétation près des fenêtres et relient le bâtiment à la nature.",
+    "Le fioriere metalliche portano il verde accanto alle finestre e collegano l’edificio alla natura."
+  ],
+  "یکی از ویژگی‌های این طراحی، استفاده از فضای سبز در امتداد پنجره‌ها و بالکن‌هاست که علاوه بر افزایش کیفیت بصری نما، ارتباط ساکنان با طبیعت را تقویت می‌کند. بازشوهای وسیع نیز امکان بهره‌گیری از نور طبیعی را فراهم می‌کنند. در کنار این موارد، استفاده از شیشه‌های دوجداره، عایق‌کاری مناسب پوسته خارجی و انتخاب گیاهان کم‌آب‌بر می‌تواند به بهبود عملکرد زیست‌محیطی ساختمان کمک کند.": [
+    "Planting along windows and balconies adds depth to the façade and brings residents closer to nature. Large openings let in daylight. Double glazing, appropriate insulation and low-water plants can help improve environmental performance.",
+    "Des plantations le long des fenêtres et des balcons animent la façade et rapprochent les habitants de la nature. Les grandes ouvertures laissent entrer la lumière du jour. Le double vitrage, une isolation adaptée et des plantes peu gourmandes en eau peuvent améliorer les performances environnementales.",
+    "Le piante lungo finestre e balconi arricchiscono la facciata e avvicinano gli abitanti alla natura. Le grandi aperture lasciano entrare la luce del giorno. Il doppio vetro, un isolamento adeguato e le piante a basso consumo idrico possono migliorare le prestazioni ambientali."
+  ],
+  "ایده اصلی طراحی: ایجاد تعادل میان بافت گرم آجر، نظم هندسی خطوط، تضاد متریال‌های روشن و تیره و حضور عناصر طبیعی؛ برای شکل‌دهی به نمایی مدرن، آرام و ماندگار.": [
+    "The concept balances the warm texture of brick, geometric order, light and dark materials, and planting to create a calm, enduring modern façade.",
+    "Le projet équilibre la chaleur de la brique, la rigueur géométrique, le contraste des matériaux clairs et foncés et la végétation pour créer une façade contemporaine sobre et durable.",
+    "Il progetto bilancia la texture calda del mattone, l’ordine geometrico, il contrasto fra materiali chiari e scuri e la vegetazione per creare una facciata contemporanea sobria e durevole."
+  ],
+  "قاب روشن و بازشوهای بلند، ترکیب آجر، گرانیت و شیشه را در نمای دارآباد خوانا می‌کنند.": [
+    "A light frame and tall openings highlight the brick, granite and glass of the Darabad façade.",
+    "Un cadre clair et de grandes ouvertures verticales mettent en valeur la brique, le granit et le verre de la façade à Darabad.",
+    "Una cornice chiara e aperture alte valorizzano i mattoni, il granito e il vetro della facciata di Darabad."
+  ],
+  "آجر پلاک سفید، سنگ گرانیت، شیشه و فلشینگ": [
+    "White facing brick, granite, glass and flashing",
+    "Brique de parement blanche, granit, verre et solins",
+    "Mattoni bianchi da rivestimento, granito, vetro e scossaline"
+  ],
+  "در طراحی این نما، سادگی در فرم، ترکیب متریال‌های متنوع و ایجاد تناسب میان اجزای معماری مورد توجه قرار گرفته است. استفاده از سنگ روشن، آجر و سطوح شیشه‌ای در کنار خطوط منظم و احجام شاخص، جلوه‌ای مدرن و ماندگار به ساختمان بخشیده است.": [
+    "The design focuses on simple forms, contrasting materials and well-proportioned elements. Light stone, brick and glass work with orderly lines and clearly defined volumes to give the building a modern, enduring appearance.",
+    "Le projet privilégie des formes simples, des matériaux contrastés et des éléments bien proportionnés. La pierre claire, la brique et le verre s’associent à des lignes régulières et à des volumes affirmés pour donner au bâtiment une expression contemporaine et durable.",
+    "Il progetto privilegia forme semplici, materiali diversi ed elementi ben proporzionati. Pietra chiara, mattoni e vetro si uniscono a linee ordinate e volumi ben definiti per conferire all’edificio un aspetto contemporaneo e durevole."
+  ],
+  "در کنار زیبایی بصری، توجه به نور طبیعی، کنترل تابش خورشید و انتخاب متریال‌های بادوام و کم‌نیاز به نگهداری، از جمله اصولی است که می‌تواند به افزایش کیفیت محیطی و نزدیک‌شدن ساختمان به معیارهای معماری پایدار کمک کند.": [
+    "Daylight, control of direct sun and durable, low-maintenance materials can improve environmental quality and help the building meet sustainable design goals.",
+    "La lumière naturelle, la maîtrise de l’ensoleillement direct et le choix de matériaux durables et faciles à entretenir peuvent améliorer la qualité environnementale et rapprocher le bâtiment des objectifs de conception durable.",
+    "La luce naturale, il controllo dell’irraggiamento diretto e materiali durevoli e facili da mantenere possono migliorare la qualità ambientale e avvicinare l’edificio agli obiettivi di progettazione sostenibile."
+  ],
+  "هدف طراحی: ایجاد نمایی زیبا، کاربردی و هماهنگ با نیازهای معماری معاصر.": [
+    "The aim is a façade that works well and meets the needs of contemporary architecture.",
+    "L’objectif est une façade fonctionnelle et adaptée aux besoins de l’architecture contemporaine.",
+    "L’obiettivo è una facciata funzionale, coerente con le esigenze dell’architettura contemporanea."
+  ],
+  "پیش‌آمدگی قاب‌ها، سایه‌های روز و بالکن‌های شیشه‌ای، به نمای آجری پردیس عمق می‌دهند.": [
+    "Projecting frames, changing shadows and glazed balconies give depth to the brick façade in Pardis.",
+    "Les cadres saillants, les ombres changeantes et les balcons vitrés donnent de la profondeur à la façade en brique de Pardis.",
+    "Cornici sporgenti, ombre mutevoli e balconi vetrati danno profondità alla facciata in mattoni di Pardis."
+  ],
+  "آجر پلاک سفید، کرم و فلشینگ": [
+    "White and cream facing brick with flashing",
+    "Brique de parement blanche et crème, avec solins",
+    "Mattoni da rivestimento bianchi e color crema, con scossaline"
+  ],
+  "در این پروژه، طراحی نما با رویکردی مدرن و با تأکید بر ترکیب متریال‌های متنوع، ایجاد ریتم بصری و ارتباط با طبیعت شکل گرفته است. استفاده از آجر پلاک سفید با خطوط عمودی منظم در کنار سطوح تیره، تضاد رنگی جذابی ایجاد کرده و به ساختمان هویتی شاخص و معاصر بخشیده است.": [
+    "The modern façade combines materials, a clear visual rhythm and a connection to nature. White facing brick arranged in regular vertical lines contrasts with dark surfaces and gives the building a distinct contemporary identity.",
+    "La façade contemporaine associe des matériaux variés, un rythme visuel clair et un lien avec la nature. La brique de parement blanche disposée en lignes verticales régulières contraste avec les surfaces sombres et donne au bâtiment une identité affirmée.",
+    "La facciata contemporanea combina materiali diversi, un ritmo visivo chiaro e un rapporto con la natura. I mattoni bianchi disposti in linee verticali regolari contrastano con le superfici scure e danno all’edificio un’identità riconoscibile."
+  ],
+  "قاب‌بندی‌های برجسته و عقب‌نشستگی سطوح نما، علاوه بر ایجاد عمق و پویایی بصری، امکان شکل‌گیری سایه‌های طبیعی در طول روز را فراهم می‌کنند. همچنین پنجره‌های وسیع و بالکن‌های شیشه‌ای با افزایش ارتباط بصری فضای داخلی و محیط بیرون، به تأمین نور طبیعی و ایجاد فضایی روشن‌تر کمک می‌کنند.": [
+    "Projecting frames and recessed surfaces give the façade depth and cast changing shadows throughout the day. Wide windows and glazed balconies strengthen views outdoors and bring more daylight inside.",
+    "Les cadres saillants et les surfaces en retrait donnent du relief à la façade et créent des ombres qui évoluent au fil de la journée. Les grandes fenêtres et les balcons vitrés ouvrent les vues vers l’extérieur et font entrer davantage de lumière naturelle.",
+    "Le cornici sporgenti e le superfici arretrate danno profondità alla facciata e producono ombre che cambiano durante il giorno. Le grandi finestre e i balconi vetrati ampliano la vista verso l’esterno e portano più luce naturale all’interno."
+  ],
+  "آجر پلاک سفید: با خطوط عمودی منظم، برای ایجاد ریتم، تأکید بر ارتفاع و افزایش خوانایی اجزای نما.": [
+    "White facing brick in a regular vertical pattern creates rhythm, emphasises height and makes the façade easier to read.",
+    "La brique blanche disposée en lignes verticales régulières crée un rythme, souligne la hauteur et rend la façade plus lisible.",
+    "I mattoni bianchi disposti in linee verticali regolari creano ritmo, sottolineano l’altezza e rendono la facciata più leggibile."
+  ],
+  "پوشش تیره خاکستری: برای ایجاد تضاد با سطوح سفید و تأکید بر عمق و قاب‌بندی‌های معماری.": [
+    "Dark grey cladding contrasts with the white surfaces and highlights the depth and framing of the façade.",
+    "Le revêtement gris foncé contraste avec les surfaces blanches et souligne la profondeur et les encadrements de la façade.",
+    "Il rivestimento grigio scuro contrasta con le superfici bianche e sottolinea la profondità e le cornici della facciata."
+  ],
+  "شیشه دوجداره: برای تأمین نور طبیعی، حفظ ارتباط بصری با محیط بیرون و بهبود عملکرد حرارتی ساختمان.": [
+    "Double glazing brings in daylight, keeps views to the outside and improves thermal performance.",
+    "Le double vitrage laisse entrer la lumière naturelle, maintient la vue vers l’extérieur et améliore les performances thermiques.",
+    "Il doppio vetro lascia entrare la luce naturale, mantiene il rapporto visivo con l’esterno e migliora le prestazioni termiche."
+  ],
+  "پروفیل‌های فلزی: با رنگ تیره و پرداخت مات، برای هماهنگی در جزئیات پنجره‌ها، نرده‌ها و ورودی ساختمان.": [
+    "Dark, matte metal profiles unify the window, railing and entrance details.",
+    "Des profilés métalliques sombres et mats harmonisent les détails des fenêtres, des garde-corps et de l’entrée.",
+    "I profili metallici scuri e opachi armonizzano i dettagli di finestre, parapetti e ingresso."
+  ],
+  "در این طراحی، حضور فضای سبز به‌عنوان بخشی از هویت معماری ساختمان مورد توجه قرار گرفته است. استفاده از گیاهان در بام و بالکن‌ها، علاوه بر ایجاد کیفیت بصری مطلوب، ارتباط ساکنان با طبیعت را تقویت می‌کند. همچنین بهره‌گیری از بازشوهای وسیع برای استفاده از نور روز، پیش‌بینی شیشه‌های دوجداره و توجه به عایق‌کاری حرارتی پوسته ساختمان، از راهکارهایی هستند که می‌توانند به کاهش مصرف انرژی و ارتقای آسایش حرارتی کمک کنند.": [
+    "Greenery on the roof and balconies is part of the building’s identity and connects residents with nature. Large openings, double glazing and insulation can help reduce energy use and improve thermal comfort.",
+    "La végétation du toit et des balcons fait partie de l’identité du bâtiment et rapproche les habitants de la nature. De grandes ouvertures, le double vitrage et l’isolation peuvent réduire la consommation d’énergie et améliorer le confort thermique.",
+    "Il verde sul tetto e sui balconi fa parte dell’identità dell’edificio e avvicina gli abitanti alla natura. Aperture ampie, doppi vetri e isolamento possono ridurre i consumi energetici e migliorare il comfort termico."
+  ],
+  "ایده اصلی طراحی: ایجاد تعادل میان سادگی و تنوع متریال، تأکید بر خطوط و تناسبات هندسی و شکل‌دهی به نمایی مدرن که در کنار زیبایی بصری، به کیفیت زندگی ساکنان و ارتباط آن‌ها با طبیعت توجه داشته باشد.": [
+    "The concept balances simple geometry and a variety of materials to create a modern façade that supports residents’ everyday comfort and connection to nature.",
+    "Le projet équilibre simplicité géométrique et diversité des matériaux pour créer une façade contemporaine attentive au confort quotidien des habitants et à leur lien avec la nature.",
+    "Il progetto bilancia la semplicità geometrica e la varietà dei materiali per creare una facciata contemporanea attenta al comfort quotidiano degli abitanti e al loro rapporto con la natura."
+  ],
+  "آرامش و سلامت روان": [
+    "Wellbeing and mental health",
+    "Bien-être et santé mentale",
+    "Benessere e salute mentale"
+  ],
+  "تأثیر طراحی داخلی بر سلامت روان و احساسات انسانی": [
+    "How interior design shapes mental health and emotions",
+    "L’influence de l’aménagement intérieur sur la santé mentale et les émotions",
+    "Come il design d’interni influisce sulla salute mentale e sulle emozioni"
+  ],
+  "تمرکز و فضای کار": [
+    "Focus and workspaces",
+    "Concentration et espaces de travail",
+    "Concentrazione e spazi di lavoro"
+  ],
+  "تأثیر طراحی داخلی بر تمرکز و عملکرد ذهنی": [
+    "Interior design and mental focus",
+    "Design d’intérieur et concentration",
+    "Design d’interni e concentrazione"
+  ],
+  "نور طبیعی و نورپردازی": [
+    "Daylight and lighting",
+    "Lumière naturelle et éclairage",
+    "Luce naturale e illuminazione"
+  ],
+  "نقش نور طبیعی و نورپردازی در کیفیت زندگی": [
+    "The role of daylight and lighting in quality of life",
+    "Le rôle de la lumière naturelle et de l’éclairage dans la qualité de vie",
+    "Il ruolo della luce naturale e dell’illuminazione nella qualità della vita"
+  ],
+  "رنگ و مصالح": [
+    "Colour and materials",
+    "Couleurs et matériaux",
+    "Colori e materiali"
+  ],
+  "تأثیر رنگ‌ها و متریال بر احساسات و ادراک محیط": [
+    "How colours and materials shape our perception of space",
+    "Comment couleurs et matériaux façonnent notre perception de l’espace",
+    "Come colori e materiali influenzano la percezione dello spazio"
+  ],
+  "چیدمان و رفتار": [
+    "Layout and behaviour",
+    "Agencement et comportements",
+    "Disposizione e comportamento"
+  ],
+  "تأثیر چیدمان و سازمان‌دهی فضا بر رفتار انسان": [
+    "How layout and spatial organisation influence behaviour",
+    "Comment l’agencement et l’organisation des espaces influencent les comportements",
+    "Come la disposizione e l’organizzazione degli spazi influenzano il comportamento"
+  ],
+  "طبیعت در فضای داخلی": [
+    "Nature indoors",
+    "La nature à l’intérieur",
+    "La natura negli interni"
+  ],
+  "نقش طبیعت و گیاهان در طراحی داخلی": [
+    "Nature and plants in interior design",
+    "Nature et plantes dans l’aménagement intérieur",
+    "Natura e piante nel design d’interni"
+  ],
+  "صدا، تهویه و آسایش حرارتی": [
+    "Sound, ventilation and thermal comfort",
+    "Acoustique, ventilation et confort thermique",
+    "Acustica, ventilazione e comfort termico"
+  ],
+  "تأثیر آکوستیک، تهویه و آسایش حرارتی بر سلامت انسان": [
+    "How acoustics, ventilation and thermal comfort affect health",
+    "L’effet de l’acoustique, de la ventilation et du confort thermique sur la santé",
+    "L’effetto di acustica, ventilazione e comfort termico sulla salute"
+  ],
+  "حریم خصوصی و امنیت": [
+    "Privacy and safety",
+    "Intimité et sécurité",
+    "Privacy e sicurezza"
+  ],
+  "اهمیت حریم خصوصی و احساس امنیت در خانه": [
+    "The importance of privacy and a sense of safety at home",
+    "L’importance de l’intimité et du sentiment de sécurité chez soi",
+    "L’importanza della privacy e del senso di sicurezza in casa"
+  ],
+  "راهکارهای طراحی برای زندگی": [
+    "Design for everyday life",
+    "Concevoir pour le quotidien",
+    "Progettare per il quotidiano"
+  ],
+  "طراحی داخلی چگونه می‌تواند کیفیت زندگی را بهبود دهد؟": [
+    "How can interior design improve quality of life?",
+    "Comment le design d’intérieur peut-il améliorer la qualité de vie ?",
+    "Come può il design d’interni migliorare la qualità della vita?"
+  ],
+  "نتیجه‌گیری: خانه‌ای زیبا یا خانه‌ای متناسب با زندگی؟": [
+    "A beautiful home or a home that fits the way we live?",
+    "Une belle maison ou une maison adaptée à nos façons de vivre ?",
+    "Una casa bella o una casa adatta al nostro modo di vivere?"
+  ],
+  "فضای سبز و سلامت": [
+    "Green spaces and health",
+    "Espaces verts et santé",
+    "Spazi verdi e salute"
+  ],
+  "تأثیر فضای سبز بر سلامت روان و جسم انسان": [
+    "How green spaces affect mental and physical health",
+    "Les effets des espaces verts sur la santé mentale et physique",
+    "Gli effetti degli spazi verdi sulla salute mentale e fisica"
+  ],
+  "کیفیت هوا": [
+    "Air quality",
+    "Qualité de l’air",
+    "Qualità dell’aria"
+  ],
+  "نقش فضای سبز در کاهش آلودگی هوا و بهبود کیفیت محیط": [
+    "Can green spaces help improve air quality?",
+    "Les espaces verts peuvent-ils améliorer la qualité de l’air ?",
+    "Gli spazi verdi possono migliorare la qualità dell’aria?"
+  ],
+  "گرمای شهری": [
+    "Urban heat",
+    "Chaleur urbaine",
+    "Calore urbano"
+  ],
+  "تأثیر فضای سبز بر کاهش دمای شهرها و مقابله با گرمای شهری": [
+    "How green spaces can help cool cities",
+    "Comment les espaces verts peuvent rafraîchir les villes",
+    "Come gli spazi verdi possono rinfrescare le città"
+  ],
+  "زندگی روزمره و تعامل اجتماعی": [
+    "Everyday life and social interaction",
+    "Vie quotidienne et liens sociaux",
+    "Vita quotidiana e relazioni sociali"
+  ],
+  "اهمیت فضای سبز در زندگی روزمره و تعاملات اجتماعی": [
+    "Why green spaces matter for everyday life and social interaction",
+    "L’importance des espaces verts pour la vie quotidienne et les liens sociaux",
+    "L’importanza degli spazi verdi nella vita quotidiana e nelle relazioni sociali"
+  ],
+  "ساختمان سبز چیست؟": [
+    "What is a green building?",
+    "Qu’est-ce qu’un bâtiment durable ?",
+    "Cos’è un edificio sostenibile?"
+  ],
+  "ساختمان سبز چیست و چه تفاوتی با ساختمان معمولی دارد؟": [
+    "What makes a green building different from a conventional one?",
+    "Qu’est-ce qui distingue un bâtiment durable d’un bâtiment classique ?",
+    "Cosa distingue un edificio sostenibile da uno convenzionale?"
+  ],
+  "ویژگی‌های ساختمان سبز": [
+    "Green building features",
+    "Caractéristiques du bâtiment durable",
+    "Caratteristiche degli edifici sostenibili"
+  ],
+  "مهم‌ترین ویژگی‌های ساختمان‌های سبز": [
+    "Key features of green buildings",
+    "Principales caractéristiques des bâtiments durables",
+    "Aspetti principali degli edifici sostenibili"
+  ],
+  "بام، دیوار و حیاط سبز": [
+    "Green roofs, walls and courtyards",
+    "Toits, murs et cours végétalisés",
+    "Tetti, pareti e cortili verdi"
+  ],
+  "نقش بام سبز، دیوار سبز و حیاط سبز در معماری": [
+    "Green roofs, walls and courtyards in architecture",
+    "Les toits, murs et cours végétalisés en architecture",
+    "Tetti, pareti e cortili verdi in architettura"
+  ],
+  "طراحی بیوفیلیک": [
+    "Biophilic design",
+    "Conception biophilique",
+    "Design biofilico"
+  ],
+  "طراحی بیوفیلیک؛ چگونه طبیعت را وارد ساختمان کنیم؟": [
+    "Biophilic design and ways to bring nature indoors",
+    "La conception biophilique pour faire entrer la nature dans le bâtiment",
+    "Design biofilico e modi per portare la natura negli edifici"
+  ],
+  "هزینه و بهره‌برداری": [
+    "Costs and operation",
+    "Coûts et exploitation",
+    "Costi e gestione"
+  ],
+  "آیا ساختمان سبز فقط یک هزینه اضافی است؟": [
+    "Do green buildings cost more?",
+    "Les bâtiments durables coûtent-ils plus cher ?",
+    "Gli edifici sostenibili costano di più?"
+  ],
+  "راهکارهای عملی": [
+    "Practical steps",
+    "Conseils pratiques",
+    "Soluzioni pratiche"
+  ],
+  "راهکارهای عملی برای سبزتر کردن خانه‌ها و ساختمان‌های موجود": [
+    "Practical ways to make existing homes and buildings greener",
+    "Des solutions pratiques pour végétaliser les logements et bâtiments existants",
+    "Soluzioni pratiche per rendere più verdi case ed edifici esistenti"
+  ],
+  "نتیجه‌گیری: آینده معماری بدون طبیعت قابل تصور نیست": [
+    "Nature and the future of architecture",
+    "La nature et l’avenir de l’architecture",
+    "La natura e il futuro dell’architettura"
+  ],
+  "نور، چیدمان و حریم خصوصی چگونه آسایش، تمرکز و تجربه روزمره ما را در خانه شکل می‌دهند؟": [
+    "How do daylight, layout and privacy shape comfort, focus and everyday life at home?",
+    "Comment la lumière naturelle, l’agencement et l’intimité influencent-ils le confort, la concentration et le quotidien chez soi ?",
+    "Come incidono luce naturale, disposizione e privacy sul comfort, sulla concentrazione e sulla vita quotidiana in casa?"
+  ],
+  "از فضای سبز محله تا حیاط، بالکن و بام سبز، چه راه‌هایی طبیعت را به زندگی روزمره نزدیک‌تر می‌کنند؟": [
+    "From neighbourhood green space to courtyards, balconies and green roofs, how can we bring nature closer to daily life?",
+    "Des espaces verts de quartier aux cours, balcons et toits végétalisés, comment rapprocher la nature de notre quotidien ?",
+    "Dagli spazi verdi di quartiere a cortili, balconi e tetti verdi, come possiamo avvicinare la natura alla vita quotidiana?"
+  ],
+  "چرا ارتباط انسان با طبیعت اهمیت دارد؟": [
+    "Why does our connection to nature matter?",
+    "Pourquoi notre lien avec la nature est-il important ?",
+    "Perché è importante il nostro legame con la natura?"
+  ],
+  "امروز بیشتر ما اغلب ساعات روز را در خانه، محل کار، مراکز تجاری و سایر ساختمان‌ها می‌گذرانیم و دسترسی‌مان به فضای سبز در زندگی شهری محدودتر شده است. این تغییر سبک زندگی، اهمیت طراحی محیط‌های طبیعی و توجه به کیفیت فضاهای ساخته‌شده را بیش از گذشته نشان می‌دهد.": [
+    "Most of us now spend much of the day in homes, workplaces, shopping centres and other buildings. Opportunities to spend time in green space have become more limited in urban life. That makes the design of natural settings and the quality of built spaces increasingly important.",
+    "Nous passons aujourd’hui une grande partie de la journée à la maison, au travail, dans des centres commerciaux ou dans d’autres bâtiments. En ville, les possibilités de profiter des espaces verts se sont réduites. Cette évolution renforce l’importance de l’aménagement des milieux naturels et de la qualité des espaces bâtis.",
+    "Oggi trascorriamo gran parte della giornata a casa, al lavoro, nei centri commerciali o in altri edifici. In città, le occasioni di vivere gli spazi verdi si sono ridotte. Per questo è sempre più importante progettare gli ambienti naturali e curare la qualità degli spazi costruiti."
+  ],
+  "۰۹۱۲ ۰۹۸ ۶۸۸۷": [
+    "+98 912 098 6887",
+    "+98 912 098 6887",
+    "+98 912 098 6887"
+  ],
+  "ترجمه ماشینی برای پیش‌نمایش.": [
+    "Machine-translated preview.",
+    "Traduction automatique pour cet aperçu.",
+    "Traduzione automatica per l’anteprima."
+  ],
+  "متن اصلی فارسی": [
+    "Read the Persian original",
+    "Lire le texte original en persan",
+    "Leggi l’originale in persiano"
+  ],
+  "استودیو اطلاعات تماس و خلاصه پروژه را برای پیگیری درخواست شما ذخیره می‌کند.": [
+    "The studio saves your contact details and project brief so it can follow up on your request.",
+    "Le studio conserve vos coordonnées et le descriptif du projet pour donner suite à votre demande.",
+    "Lo studio conserva i tuoi recapiti e la descrizione del progetto per dare seguito alla richiesta."
+  ],
+  "درخواست شما ثبت شد.": [
+    "Your request has been received.",
+    "Votre demande a été reçue.",
+    "La tua richiesta è stata ricevuta."
+  ],
+  "ترجمه ماشینی.": [
+    "Machine translation.",
+    "Traduction automatique.",
+    "Traduzione automatica."
+  ],
+  "حریم خصوصی": [
+    "Privacy",
+    "Confidentialité",
+    "Privacy"
+  ],
+  "برای پیگیری درخواست یا پرسش درباره اطلاعاتتان با استودیو تماس بگیرید.": [
+    "Contact the studio to follow up on your request or ask about your information.",
+    "Contactez le studio pour suivre votre demande ou poser une question sur vos données.",
+    "Contatta lo studio per seguire la tua richiesta o chiedere informazioni sui tuoi dati."
+  ],
+  "گفت‌وگو با آتلیه": [
+    "Chat with the studio",
+    "Échanger avec le studio",
+    "Parla con lo studio"
+  ],
+  "پشتیبانی آتلیه خط": [
+    "Khat Studio support",
+    "Assistance de Khat Studio",
+    "Assistenza Khat Studio"
+  ],
+  "راهنمای پروژه و ارتباط با تیم آتلیه": [
+    "Project guidance and studio enquiries",
+    "Conseils pour votre projet et contact",
+    "Consigli sul progetto e contatti con lo studio"
+  ],
+  "برای مشاوره با": [
+    "For a consultation, call",
+    "Pour une consultation, appelez le",
+    "Per una consulenza, chiama il"
+  ],
+  "بستن گفت‌وگو": [
+    "Close chat",
+    "Fermer la conversation",
+    "Chiudi la chat"
+  ],
+  "راهنمای آتلیه": [
+    "Studio guide",
+    "Guide du studio",
+    "Guida dello studio"
+  ],
+  "سلام! برای چه موضوعی می‌توانیم کمکتان کنیم؟": [
+    "Hello! What can we help you with?",
+    "Bonjour ! Comment pouvons-nous vous aider ?",
+    "Ciao! Come possiamo aiutarti?"
+  ],
+  "پیامتان به صندوق پشتیبانی رسید. برای دیدن پاسخ می‌توانید با همین مرورگر برگردید.": [
+    "Your message reached the studio. Return in this browser to check for a reply.",
+    "Le studio a reçu votre message. Revenez avec ce navigateur pour consulter la réponse.",
+    "Lo studio ha ricevuto il tuo messaggio. Torna con questo browser per leggere la risposta."
+  ],
+  "پیام‌های گفت‌وگو": [
+    "Chat messages",
+    "Messages de la conversation",
+    "Messaggi della chat"
+  ],
+  "این گفت‌وگو بسته شده است. با فرستادن پیام می‌توانید آن را دوباره باز کنید.": [
+    "This conversation is closed. Send a message to reopen it.",
+    "Cette conversation est fermée. Envoyez un message pour la rouvrir.",
+    "La conversazione è chiusa. Invia un messaggio per riaprirla."
+  ],
+  "موضوع گفت‌وگو": [
+    "Chat topic",
+    "Sujet de la conversation",
+    "Argomento della chat"
+  ],
+  "مشاوره پروژه": [
+    "Project consultation",
+    "Conseil sur un projet",
+    "Consulenza sul progetto"
+  ],
+  "خدمات طراحی": [
+    "Design services",
+    "Services de conception",
+    "Servizi di progettazione"
+  ],
+  "پرسش دیگر": [
+    "Something else",
+    "Autre question",
+    "Altra domanda"
+  ],
+  "برای شروع، شهر، نوع فضا و هدف پروژه را در چند خط بگویید.": [
+    "To get started, tell us the city, type of space and what you want the project to achieve.",
+    "Pour commencer, indiquez la ville, le type d’espace et l’objectif de votre projet.",
+    "Per iniziare, indica la città, il tipo di spazio e l’obiettivo del progetto."
+  ],
+  "آتلیه در طراحی معماری، طراحی داخلی و بازآفرینی فضا همراه شماست. بگویید برای چه فضایی راهنمایی می‌خواهید.": [
+    "We work on architecture, interiors and the redesign of existing spaces. Tell us about the space you need help with.",
+    "Nous intervenons en architecture, en design intérieur et dans la transformation d’espaces existants. Parlez-nous de votre espace.",
+    "Ci occupiamo di architettura, interni e riqualificazione di spazi esistenti. Raccontaci di quale spazio si tratta."
+  ],
+  "پرسشتان را بنویسید تا تیم آتلیه بتواند پاسخ دهد.": [
+    "Write your question so the studio team can reply.",
+    "Écrivez votre question pour que l’équipe du studio puisse vous répondre.",
+    "Scrivi la tua domanda per ricevere una risposta dal team dello studio."
+  ],
+  "پیام شما": [
+    "Your message",
+    "Votre message",
+    "Il tuo messaggio"
+  ],
+  "تیم آتلیه از اطلاعات تماس شما برای پیگیری گفت‌وگو استفاده می‌کند.": [
+    "The studio uses your contact details to follow up on the conversation.",
+    "Le studio utilise vos coordonnées pour donner suite à la conversation.",
+    "Lo studio usa i tuoi recapiti per dare seguito alla conversazione."
+  ],
+  "شروع گفت‌وگو": [
+    "Start chat",
+    "Démarrer la conversation",
+    "Avvia la chat"
+  ],
+  "در حال دریافت گفت‌وگو…": [
+    "Loading conversation…",
+    "Chargement de la conversation…",
+    "Caricamento della conversazione…"
+  ],
+  "پیامی بنویسید…": [
+    "Write a message…",
+    "Écrivez un message…",
+    "Scrivi un messaggio…"
+  ],
+  "ارسال پیام": [
+    "Send message",
+    "Envoyer le message",
+    "Invia messaggio"
+  ],
+  "ارتباط برقرار نشد. دوباره تلاش کنید.": [
+    "We couldn’t connect. Please try again.",
+    "Connexion impossible. Réessayez.",
+    "Connessione non riuscita. Riprova."
+  ],
+  "نام و شماره همراه یا ایمیل معتبر وارد کنید.": [
+    "Enter your name and a valid mobile number or email address.",
+    "Saisissez votre nom et un numéro de mobile ou une adresse e-mail valide.",
+    "Inserisci il tuo nome e un numero di cellulare o un indirizzo email valido."
+  ],
+  "تعداد پیام‌ها زیاد است. کمی صبر کنید و دوباره تلاش کنید.": [
+    "Too many messages. Wait a moment and try again.",
+    "Trop de messages. Patientez un instant avant de réessayer.",
+    "Troppi messaggi. Attendi un momento e riprova."
+  ],
+  "تلاش دوباره": [
+    "Try again",
+    "Réessayer",
+    "Riprova"
+  ],
+  "شما": [
+    "You",
+    "Vous",
+    "Tu"
+  ],
+  "تیم آتلیه": [
+    "Studio team",
+    "Équipe du studio",
+    "Team dello studio"
+  ],
+  "در گفت‌وگوی پشتیبانی، نام، راه تماس و پیام‌ها را نگه می‌داریم تا تیم استودیو بتواند پاسخ دهد.": [
+    "When you use the support chat, we keep your name, contact details and messages so the studio team can respond.",
+    "Pour vous répondre par le chat, le studio conserve votre nom, vos coordonnées et vos messages.",
+    "Per rispondere in chat, lo studio conserva il tuo nome, i tuoi recapiti e i tuoi messaggi."
+  ],
+  "خدمات": [
+    "Services",
+    "Services",
+    "Servizi"
+  ],
+  "خدمات آتلیه": [
+    "Studio services",
+    "Services du studio",
+    "Servizi dello studio"
+  ],
+  "انتخاب خدمت": [
+    "Choose a service",
+    "Choisir un service",
+    "Scegli un servizio"
+  ],
+  "ارائه خدمات تخصصی در تمامی مراحل طراحی و اجرا": [
+    "Specialist services at every stage of design and construction",
+    "Des services spécialisés à chaque étape de la conception et de la réalisation",
+    "Servizi specialistici in ogni fase della progettazione e della realizzazione"
+  ],
+  "گفت‌وگو درباره این خدمت": [
+    "Discuss this service",
+    "Parler de ce service",
+    "Parla di questo servizio"
+  ],
+  "بازسازی و نوسازی": [
+    "Renovation and refurbishment",
+    "Rénovation et réaménagement",
+    "Ristrutturazione e riqualificazione"
+  ],
+  "بازخوانی بنای موجود، حفظ جزئیات ارزشمند و بازطراحی فضا برای نیازهای امروز.": [
+    "We assess the existing building, preserve details worth keeping, and adapt the space to how you live today.",
+    "Nous étudions le bâtiment existant, préservons les détails qui méritent de l’être et adaptons l’espace aux usages actuels.",
+    "Studiamo l’edificio esistente, conserviamo i dettagli di pregio e adattiamo lo spazio alle esigenze di oggi."
+  ],
+  "رواق آجری و آب‌نمای حیاط انار": [
+    "Brick arcade and reflecting pool in Pomegranate Court",
+    "Arcade en brique et bassin de la cour du Grenadier",
+    "Portico in mattoni e vasca della Corte del Melograno"
+  ],
+  "طراحی نما": [
+    "Facade design",
+    "Conception de façades",
+    "Progettazione delle facciate"
+  ],
+  "طراحی نمای ساختمان با توجه به ریتم بازشوها، دوام مصالح و ارتباط بنا با خیابان.": [
+    "We design facades around the rhythm of openings, material durability, and the building’s relationship to the street.",
+    "Nous concevons les façades en tenant compte du rythme des ouvertures, de la durabilité des matériaux et du rapport à la rue.",
+    "Progettiamo facciate considerando il ritmo delle aperture, la durabilità dei materiali e il rapporto tra edificio e strada."
+  ],
+  "چیدمان، نور، مصالح و مبلمان را با شیوه استفاده از فضا هماهنگ می‌کنیم.": [
+    "We bring layout, lighting, materials, and furnishings into line with how the space is used.",
+    "Nous accordons l’agencement, la lumière, les matériaux et le mobilier à la manière dont l’espace est utilisé.",
+    "Coordiniamo distribuzione, luce, materiali e arredi con il modo in cui viene vissuto lo spazio."
+  ],
+  "نشیمن روشن با جداره مشبک چوبی و مبلمان لاجوردی": [
+    "Sunlit living room with a timber screen and blue seating",
+    "Séjour lumineux avec claustra en bois et assises bleues",
+    "Soggiorno luminoso con schermo in legno e sedute blu"
+  ],
+  "طراحی پلان": [
+    "Floor plan design",
+    "Conception de plans",
+    "Progettazione delle planimetrie"
+  ],
+  "رابطه اتاق‌ها، مسیر حرکت و نورگیری را در چند گزینه پلان بررسی می‌کنیم.": [
+    "We compare plan options for room relationships, circulation, and access to daylight.",
+    "Nous comparons des variantes de plan selon les liens entre les pièces, la circulation et l’apport de lumière naturelle.",
+    "Confrontiamo le varianti distributive valutando i rapporti tra ambienti, i percorsi e la luce naturale."
+  ],
+  "میز طراحی با نقشه‌ها و ماکت‌های معماری": [
+    "Design table with drawings and architectural models",
+    "Table de conception avec plans et maquettes d’architecture",
+    "Tavolo di progettazione con disegni e plastici architettonici"
+  ],
+  "طراحی ویلا": [
+    "Villa design",
+    "Conception de villas",
+    "Progettazione di ville"
+  ],
+  "طراحی ویلا بر اساس شیب زمین، جهت نور و منظره، با پیوند میان فضای داخل و محوطه.": [
+    "We design villas around the terrain, daylight, and views, connecting interiors to the landscape.",
+    "Nous concevons les villas selon le relief, la lumière et les vues pour relier les intérieurs au paysage.",
+    "Progettiamo ville in relazione al terreno, alla luce e alle viste, collegando gli interni al paesaggio."
+  ],
+  "ویلای مه با پنجره‌های سرتاسری و حیاط رو به کوه": [
+    "A House in the Mist with full-height windows and a mountain-facing garden",
+    "Villa dans la brume avec baies toute hauteur et jardin ouvert sur les montagnes",
+    "Villa nella nebbia con vetrate a tutta altezza e giardino rivolto verso le montagne"
+  ],
+  "عکس‌ها، نقشه‌های موجود و پرسش‌های پروژه را مرور می‌کنیم تا اولویت‌ها و قدم بعدی روشن شود.": [
+    "We review photos, existing plans, and your questions to clarify priorities and the next step.",
+    "Nous examinons les photos, les plans existants et vos questions pour préciser vos priorités et la prochaine étape.",
+    "Esaminiamo foto, planimetrie esistenti e domande per definire le priorità e il passo successivo."
+  ],
+  "نمونه‌های کاشی، سنگ و چوب روی میز استودیو": [
+    "Tile, stone, and timber samples on the studio table",
+    "Échantillons de carreaux, de pierre et de bois sur la table du studio",
+    "Campioni di piastrelle, pietra e legno sul tavolo dello studio"
+  ],
+  "طراحی فضای سبز": [
+    "Landscape design",
+    "Aménagement paysager",
+    "Progettazione del verde"
+  ],
+  "طراحی حیاط، تراس و محوطه با توجه به اقلیم، سایه، گیاهان و مسیرهای حرکت.": [
+    "We design courtyards, terraces, and grounds around the climate, shade, planting, and circulation.",
+    "Nous concevons cours, terrasses et jardins selon le climat, l’ombre, les plantations et les circulations.",
+    "Progettiamo cortili, terrazze e spazi esterni considerando clima, ombra, vegetazione e percorsi."
+  ],
+  "درخت زیتون در حیاطی با اندود روشن و آب‌نما": [
+    "Olive tree and reflecting pool in a light-walled courtyard",
+    "Olivier et bassin dans une cour aux murs clairs",
+    "Ulivo e vasca in una corte dalle pareti chiare"
+  ],
+  "جزئیات": [
+    "Details",
+    "Détails",
+    "Dettagli"
+  ],
+  "بستن": [
+    "Close",
+    "Fermer",
+    "Chiudi"
+  ],
+  "داخلی": [
+    "Interiors",
+    "Intérieurs",
+    "Interni"
+  ],
+  "نما": [
+    "Façades",
+    "Façades",
+    "Facciate"
+  ],
+  "فضای سبز": [
+    "Landscape",
+    "Paysage",
+    "Paesaggio"
+  ],
+  "ویلایی": [
+    "Villas",
+    "Villas",
+    "Ville"
+  ],
+  "پلان": [
+    "Floor plans",
+    "Plans",
+    "Planimetrie"
+  ],
+  "دیدن مطالعه مفهومی": [
+    "View concept study",
+    "Voir l’étude conceptuelle",
+    "Vedi lo studio concettuale"
+  ],
+  "دیدن نمونه‌کارها": [
+    "View the portfolio",
+    "Voir le portfolio",
+    "Vedi il portfolio"
+  ],
+  "آجر روشن و قاب‌های تیره": [
+    "Light brick and dark frames",
+    "Brique claire et cadres sombres",
+    "Mattoni chiari e telai scuri"
+  ],
+  "قاب روشن و پنجره‌های بلند": [
+    "Light framing and tall windows",
+    "Cadres clairs et hautes fenêtres",
+    "Cornici chiare e finestre alte"
+  ],
+  "قاب‌های پیش‌آمده و بالکن‌های شیشه‌ای": [
+    "Projecting frames and glazed balconies",
+    "Cadres saillants et balcons vitrés",
+    "Cornici aggettanti e balconi vetrati"
+  ],
+  "تماس تلفنی": [
+    "Call the studio",
+    "Appeler le studio",
+    "Chiama lo studio"
+  ],
+  "راهنماهای استودیو خط درباره طراحی داخلی، بازسازی، طراحی نما و ویلا، پلان و فضای سبز.": [
+    "Guides from Khat Studio on interiors, renovation, façades, villas, floor plans and landscape design.",
+    "Les guides du studio Khat sur les intérieurs, la rénovation, les façades, les villas, les plans et le paysage.",
+    "Le guide dello studio Khat su interni, ristrutturazione, facciate, ville, planimetrie e paesaggio."
+  ],
+  "دسته‌بندی مجله": [
+    "Journal categories",
+    "Catégories du journal",
+    "Categorie del magazine"
+  ],
+  "بازسازی": [
+    "Renovation",
+    "Rénovation",
+    "Ristrutturazione"
+  ],
+  "طراحی پلان و ویلا": [
+    "Floor plans and villas",
+    "Plans et villas",
+    "Planimetrie e ville"
+  ],
+  "راهنمای پروژه": [
+    "Project planning",
+    "Préparation du projet",
+    "Preparazione del progetto"
+  ],
+  "بعد از ثبت درخواست چه می‌شود؟": [
+    "What happens next?",
+    "Que se passe-t-il ensuite ?",
+    "Cosa succede dopo?"
+  ],
+  "گام بعدی": [
+    "What happens next",
+    "La suite",
+    "Prossimo passo"
+  ],
+  "پاسخ‌دهنده": [
+    "Reply from",
+    "Votre interlocuteur",
+    "Chi ti contatterà"
+  ],
+  "زمان پاسخ‌گویی": [
+    "Reply time",
+    "Délai de réponse",
+    "Tempi di risposta"
+  ],
+  "آمادگی برای گفت‌وگوی اول": [
+    "Before we talk",
+    "Avant notre échange",
+    "Prima del colloquio"
+  ],
+  "دیدن چک‌لیست": [
+    "View the checklist",
+    "Voir la liste",
+    "Vedi la lista"
+  ],
+  "از فضایی که در نظر دارید و تغییری که می‌خواهید شروع کنید.": [
+    "Start with the space you have in mind and what you’d like to change.",
+    "Parlez-nous du lieu et des changements que vous souhaitez.",
+    "Parlaci dello spazio che hai in mente e di ciò che vorresti cambiare."
+  ],
+  "شهر یا محله، نوع فضا و تغییری که در نظر دارید": [
+    "City or neighbourhood, type of space, and what you’d like to change",
+    "Ville ou quartier, type de lieu et changements souhaités",
+    "Città o quartiere, tipo di spazio e cambiamenti che hai in mente"
+  ]
+}

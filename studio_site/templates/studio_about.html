@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% from 'media.html' import photo %}
+{% block title %}{{ 'درباره ما'|tr }} | {{ brand }}{% endblock %}
+{% block content %}
+<div class="page-width studio-inner-page studio-about">
+  <section class="about-cover">
+    <header class="studio-page-heading">
+      <p class="section-label">{{ 'درباره ما'|tr }}</p>
+      <h1>{{ 'معماری از زندگی شروع می‌شود.'|tr }}</h1>
+      <p>{{ 'در آتلیه معماری خط، طراحی را با شناخت آدم‌ها و شیوه زندگی‌شان شروع می‌کنیم. از خانه و ویلا تا فضای کار، به نور، مصالح و جزئیاتی توجه می‌کنیم که هر روز تجربه می‌شوند.'|tr }}</p>
+      <a class="button button-blue" href="{{ url_for('preview_portfolio') }}">{{ 'پروژه‌های استودیو'|tr }} <span class="outbound-arrow" aria-hidden="true">↗</span></a>
+    </header>
+    <figure>{{ photo('studio', 'میز کار معماری با ماکت، نقشه و نمونه مصالح', true, '(max-width: 760px) 100vw, 53vw') }}</figure>
+  </section>
+  <section class="about-approach" aria-labelledby="approach-title">
+    <figure>{{ photo('courtyard', 'سایه و آجر در یک حیاط معاصر ایرانی', false, '(max-width: 760px) 100vw, 39vw') }}</figure>
+    <div class="about-approach-copy">
+      <h2 id="approach-title">{{ 'چطور طراحی می‌کنیم؟'|tr }}</h2>
+      <dl>
+        <div><dt>{{ 'از گفت‌وگو شروع می‌کنیم'|tr }}</dt><dd>{{ 'پیش از ترسیم، درباره نیازها، عادت‌ها و آنچه در فضای فعلی کار می‌کند یا نمی‌کند صحبت می‌کنیم.'|tr }}</dd></div>
+        <div><dt>{{ 'به زمینه توجه می‌کنیم'|tr }}</dt><dd>{{ 'نور و سایه، جنس مصالح و نسبت فضاها به هم، تصمیم‌های طراحی را شکل می‌دهند. حیاط و ایوان ایرانی هم راه‌هایی برای فکر کردن به زندگی امروز پیش رویمان می‌گذارند.'|tr }}</dd></div>
+        <div><dt>{{ 'ایده‌ها را قابل‌مقایسه می‌کنیم'|tr }}</dt><dd>{{ 'از نقشه، تصویر و نمونه مصالح کمک می‌گیریم تا گزینه‌ها روشن باشند و بتوانیم درباره مسیر پروژه با هم تصمیم بگیریم.'|tr }}</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="about-next" aria-labelledby="about-next-title">
+    <h2 id="about-next-title">{{ 'درباره پروژه‌تان صحبت کنیم.'|tr }}</h2>
+    <a class="button button-light" href="{{ url_for('preview_contact') }}">{{ 'تماس با استودیو'|tr }} <span class="outbound-arrow" aria-hidden="true">↗</span></a>
+  </section>
+</div>
+{% endblock %}

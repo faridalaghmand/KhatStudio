@@ -1,0 +1,38 @@
+{% set line_id = architecture_id|default('consultation-line') %}
+<svg class="consultation-architecture" viewBox="180 0 1140 385" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="{{ line_id }}" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#dceaff"/>
+      <stop offset="1" stop-color="#8facf1" stop-opacity=".42"/>
+    </linearGradient>
+  </defs>
+  <g class="consultation-traces" stroke="url(#{{ line_id }})" stroke-width="4">
+    <g class="consultation-guides">
+      <path pathLength="1" d="M60 330l690-260 690 260"/>
+      <path pathLength="1" d="M85 350l665-250 665 250"/>
+      <path pathLength="1" d="M120 363l630-239 630 239"/>
+      <path pathLength="1" d="M157 375l593-226 593 226"/>
+      <path pathLength="1" d="M187 385l563-213 563 213"/>
+      <path pathLength="1" d="M60 330l690 45 690-45M610 300l140-55 140 55-140 55zM750 70v305M730 50h40M750 30v40"/>
+    </g>
+    <g class="consultation-walls">
+      <path pathLength="1" d="M260 255V110l300-80 150 45v245M260 110l150 65 300-100"/>
+      <path pathLength="1" d="M560 30v215M410 175v145l-150-65M410 320l300-75"/>
+      <path pathLength="1" d="M850 270V80l140-55 265 60v185l-140 55M850 80l265 60 140-55"/>
+      <path pathLength="1" d="M1115 140v185L990 215l-140 55M990 25v190l265 55"/>
+    </g>
+    <g class="consultation-arches">
+      <path pathLength="1" d="M300 272V180a35 35 0 0 1 70 0v122"/>
+      <path pathLength="1" d="M435 300v-90a35 35 0 0 1 70 0v90"/>
+      <path pathLength="1" d="M535 280v-90a35 35 0 0 1 70 0v90"/>
+      <path pathLength="1" d="M635 260v-90a20 20 0 0 1 40 0v80"/>
+      <path pathLength="1" d="M880 276V148a34 34 0 0 1 68 0v142"/>
+      <path pathLength="1" d="M970 290V170a34 34 0 0 1 68 0v135"/>
+      <path pathLength="1" d="M1060 312V190a16 16 0 0 1 32 0v130"/>
+    </g>
+  </g>
+  <g class="consultation-sweeps" stroke="#dceaff" stroke-width="5.6" stroke-linecap="round">
+    <path pathLength="1" d="M85 350l665-250 665 250"/>
+    <path pathLength="1" d="M1380 363l-630-239-630 239"/>
+  </g>
+</svg>

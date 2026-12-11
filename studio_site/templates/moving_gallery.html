@@ -1,0 +1,44 @@
+<section class="moving-gallery section" id="moving-gallery" aria-labelledby="gallery-title">
+  <header class="page-width gallery-heading">
+    <div>
+      <p class="section-label">{{ "فضا، در جریان است"|tr }}</p>
+      <h2 id="gallery-title">{{ "چشم‌اندازهایی که"|tr }}<br><span>{{ "کنار هم جان می‌گیرند."|tr }}</span></h2>
+    </div>
+    <button class="gallery-motion" type="button" aria-controls="gallery-streams"
+            data-pause-label="{{ 'توقف حرکت گالری'|tr }}" data-play-label="{{ 'ادامه حرکت گالری'|tr }}" hidden>
+      <span class="gallery-motion-icon" aria-hidden="true"></span>
+      <span data-gallery-motion-label>{{ "توقف حرکت گالری"|tr }}</span>
+    </button>
+  </header>
+  <div id="gallery-streams" class="gallery-streams">
+    {% for row in range(3) %}
+    <div class="gallery-stream">
+      <div class="gallery-track">
+        {% for copy in range(2) %}
+        <div class="gallery-group"{% if copy %} aria-hidden="true"{% endif %}>
+          {% for offset in range(gallery|length) %}
+          {% set study = gallery[(offset + row * 3) % (gallery|length)] %}
+          {% set caption %}
+            <strong>{{ study.title|tr }}</strong><small>{{ study.materials|tr }}</small>
+          {% endset %}
+          {% if study.slug %}
+          {% set source = url_for('static', filename=study.gallery_asset)
+                          if study.gallery_asset else url_for('studio_asset', filename='images/' ~ study.image ~ '-640.webp') %}
+          <a class="gallery-card" href="{{ url_for('preview_portfolio_project', slug=study.slug) }}"{% if copy %} tabindex="-1"{% endif %}>
+            <img src="{{ source }}" alt="" loading="lazy" decoding="async" width="640" height="360">
+            <span class="gallery-card-copy" dir="{{ direction }}">{{ caption }}</span>
+          </a>
+          {% else %}
+          <figure class="gallery-card">
+            <img src="{{ url_for('static', filename='gallery/' ~ study.image) }}" alt="" loading="lazy" decoding="async" width="640" height="410">
+            <figcaption class="gallery-card-copy" dir="{{ direction }}">{{ caption }}</figcaption>
+          </figure>
+          {% endif %}
+          {% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>

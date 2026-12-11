@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block title %}{{ 'پرسش‌های رایج'|tr }} | {{ brand }}{% endblock %}
+{% block content %}
+<div class="page-width studio-inner-page studio-faq-page">
+  <div class="faq-copy">
+    <header class="faq-heading">
+      <h1>{{ 'پرسش‌های رایج'|tr }}</h1>
+    </header>
+    {% for group, entries in groups.items() %}
+    <section class="faq-group" id="{{ group }}" aria-labelledby="{{ group }}-title">
+      <h2 id="{{ group }}-title">{{ titles[group]|tr }}</h2>
+      {% for question, answer, language in entries %}
+      <details class="faq-item" name="faq-{{ group }}" lang="{{ language }}" dir="{{ 'rtl' if language == 'fa' else 'ltr' }}">
+        <summary><span>{{ question }}</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+        <p class="faq-answer">{{ answer }}</p>
+      </details>
+      {% endfor %}
+    </section>
+    {% else %}
+    <p class="faq-empty">{{ 'پرسشی برای نمایش وجود ندارد.'|tr }}</p>
+    {% endfor %}
+    <p class="faq-contact">
+      {{ 'پرسش دیگری دارید؟'|tr }}
+      <a href="{{ url_for('preview_contact') }}">{{ 'تماس با استودیو'|tr }}</a>
+    </p>
+  </div>
+  <figure class="faq-illustration">
+    <img src="{{ url_for('static', filename='gallery/faq-courtyard.webp') }}" width="1145" height="1374" loading="lazy" decoding="async"
+         alt="{{ 'طرح معماری حیاطی با آب‌نمای آبی به شکل علامت سؤال'|tr }}">
+  </figure>
+</div>
+{% endblock %}

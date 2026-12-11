@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+{% from 'media.html' import photo %}
+{% block title %}{{ project.title|tr }} | {{ brand }}{% endblock %}
+{% block content %}
+{% set is_blue_house = project.slug == featured.slug %}
+<div class="case-top">
+  <div class="page-width">
+    <nav class="breadcrumbs" aria-label="{{ "مسیر صفحه"|tr }}"><a href="{{ url_for('preview_home', _anchor='studio-projects') }}">{{ "پروژه‌های منتخب"|tr }}</a><span aria-hidden="true">/</span><span aria-current="page">{{ project.title|tr }}</span></nav>
+    <div class="case-hero">
+      <div class="case-intro">
+        <p class="section-label">{{ project.category|tr }} / {{ "مطالعه مفهومی"|tr }}</p>
+        <h1>{{ project.title|tr }}</h1>
+        {% if is_blue_house %}
+        <p class="case-deck">{{ "خانه‌ای برای مکث در میانه شهر"|tr }}</p>
+        <p>{{ "در این مطالعه، نور و لاجورد مسیر ورود تا نشیمن و حیاط را شکل می‌دهند."|tr }}</p>
+        <a class="text-action" href="#project-plan">{{ "دیدن دیاگرام فضایی"|tr }} <span aria-hidden="true">↓</span></a>
+        {% else %}
+        <p class="case-deck">{{ project.intro|tr }}</p>
+        <a class="text-action" href="#story-title">{{ "خواندن ایده طراحی"|tr }} <span aria-hidden="true">↓</span></a>
+        {% endif %}
+      </div>
+      <figure class="case-photo">{{ photo(project.image, ('نمای مطالعه مفهومی'|tr) ~ ' ' ~ (project.title|tr), true, '(max-width: 720px) 100vw, 64vw') }}
+        <figcaption>{{ ('نشیمن و حیاط' if is_blue_house else project.title)|tr }} · {{ "تصویر مطالعه مفهومی"|tr }}</figcaption>
+      </figure>
+    </div>
+    <dl class="case-facts">
+      <div><dt>{{ "موقعیت پیشنهادی"|tr }}</dt><dd>{{ project.location|tr }}</dd></div>
+      <div><dt>{{ "کاربری"|tr }}</dt><dd>{{ project.category|tr }}</dd></div>
+      <div><dt>{{ "مساحت فرضی"|tr }}</dt><dd>{% if project.area != '—' %}{{ project.area|tr }} {{ 'مترمربع'|tr }}{% else %}—{% endif %}</dd></div>
+      <div><dt>{{ "زمان مطالعه"|tr }}</dt><dd>{{ project.year|tr }}</dd></div>
+    </dl>
+  </div>
+</div>
+
+<section class="page-width section story-section" aria-labelledby="story-title">
+  <div class="story-heading"><p class="section-label">{{ "پرسش پروژه"|tr }}</p><h2 id="story-title">{{ ('چطور با هم باشیم و خلوت هم داشته باشیم؟' if is_blue_house else 'ایده و روایت پروژه')|tr }}</h2></div>
+  <div class="story-copy"><p>{{ project.story|tr }}</p><p>{{ project.idea|tr }}</p>{% if not is_blue_house %}<p class="study-materials"><b>{{ "مصالح پیشنهادی"|tr }}</b> {{ project.materials|tr }}</p>{% endif %}</div>
+</section>
+
+{% if is_blue_house %}
+<section class="case-material">
+  <div class="page-width material-layout">
+    <figure class="material-figure">{{ photo('material', 'نمونه کاشی لاجوردی، سنگ روشن و چوب گردو') }}
+     <figcaption>{{ "نمونه مصالح مطالعاتی"|tr }}</figcaption>
+    </figure>
+    <div class="material-content">
+      <p class="section-label">{{ "تصمیم‌های طراحی"|tr }}</p><h2>{{ "رنگ، نور و مرزهای نرم"|tr }}</h2>
+      <dl>
+        <div><dt>{{ "لاجورد در مسیر ورود"|tr }}</dt><dd>{{ "یک سطح رنگی جهت حرکت را مشخص می‌کند و در کنار سنگ روشن خوانا می‌ماند."|tr }}</dd></div>
+        <div><dt>{{ "چوب به‌عنوان جداکننده"|tr }}</dt><dd>{{ "جداره و مبلمان چوبی برای نشیمن و فضای کار مرز می‌سازند و ارتباط بصری میان آن‌ها را حفظ می‌کنند."|tr }}</dd></div>
+        <div><dt>{{ "نور در ساعت‌های مختلف"|tr }}</dt><dd>{{ "بازشو و جداره مشبک تغییر نور را روی کف و سطوح روشن آشکار می‌کنند."|tr }}</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="page-width section plan-layout" id="project-plan" aria-labelledby="plan-title">
+  <div><p class="section-label">{{ "دیاگرام فضایی"|tr }}</p><h2 id="plan-title">{{ "حرکت از ورودی تا حیاط"|tr }}</h2><p>{{ "خط لاجوردی ارتباط حرکت با نشیمن و فضای باز را نشان می‌دهد. اتاق‌ها در پیرامون حیاط، از مسیر اصلی فاصله دارند."|tr }}</p></div>
+  {% include 'plan.html' %}
+</section>
+{% endif %}
+
+<section class="end-block">
+  <div class="page-width end-inner">
+    <div><h2>{{ "برای فضای خودتان ایده‌ای دارید؟"|tr }}</h2><p>{{ "شرح کوتاهی بفرستید تا گفت‌وگو را شروع کنیم."|tr }}</p></div>
+    <a class="button button-blue" href="{{ url_for('preview_contact', service='interiors' if is_blue_house else 'architecture') }}">{{ "درخواست مشاوره"|tr }} <span aria-hidden="true">↖</span></a>
+  </div>
+</section>
+{% endblock %}

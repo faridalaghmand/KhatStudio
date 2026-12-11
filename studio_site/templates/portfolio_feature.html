@@ -1,0 +1,60 @@
+{% from 'journal_media.html' import journal_photo %}
+{% set portfolio_url = url_for('preview_portfolio') %}
+{% set destinations = {
+  'interiors': (url_for('preview_portfolio_project', slug='house-of-blue'), 'خانه آبی'),
+  'landscape': (url_for('preview_portfolio_project', slug='pomegranate-courtyard'), 'حیاط انار'),
+  'villa': (url_for('preview_portfolio_project', slug='mist-villa'), 'ویلای مه'),
+  'floor-plan': (url_for('preview_portfolio_project', slug='house-of-blue', _anchor='project-plan'), 'حرکت از ورودی تا حیاط')
+} %}
+{% set arrow = '↖' if direction == 'rtl' else '↗' %}
+{% set photo_project = studio_projects_by_slug.tehranpars %}
+<section class="portfolio-feature section" id="studio-projects" aria-labelledby="portfolio-feature-title">
+  <div class="page-width">
+    <header class="portfolio-heading">
+      <h2 id="portfolio-feature-title">{{ "پروژه‌های استودیو"|tr }}</h2>
+      <a class="text-action" href="{{ portfolio_url }}">{{ "همه پروژه‌ها"|tr }} <span aria-hidden="true">{{ arrow }}</span></a>
+    </header>
+    <div class="project-showcase-grid">
+      <div class="project-showcase-feature">
+        <div class="project-showcase-copy">
+          <h3 id="project-showcase-facade">{{ project_category_names.facade|tr }}</h3>
+          <p>{{ 'طراحی نماهای مسکونی در تهرانپارس، دارآباد و پردیس.'|tr }}</p>
+          <a class="project-showcase-feature-action" href="{{ portfolio_url }}">{{ 'دیدن نمونه‌کارها'|tr }} <span aria-hidden="true">{{ arrow }}</span></a>
+        </div>
+        <button class="project-showcase-media" type="button" aria-pressed="false"
+                aria-label="{{ 'نمایش عکس پروژه'|tr }} · {{ photo_project.name|tr }}">
+          <span class="project-showcase-flip" aria-hidden="true">
+            <span class="project-showcase-rotator">
+              <span class="project-showcase-face project-showcase-drawing">
+                <canvas width="840" height="540"></canvas>
+              </span>
+              <span class="project-showcase-face project-showcase-photo">
+                {{ journal_photo(photo_project.cover, '(max-width: 510px) 90vw, (max-width: 980px) 48vw, 24vw') }}
+              </span>
+            </span>
+          </span>
+          <span class="project-showcase-media-footer" aria-hidden="true">
+            <span class="project-showcase-media-state project-showcase-media-state--drawing">
+              {{ 'ترسیم نما'|tr }}<span>{{ 'دیدن عکس'|tr }} <b>↻</b></span>
+            </span>
+            <span class="project-showcase-media-state project-showcase-media-state--photo">
+              {{ photo_project.name|tr }}<span>{{ 'دیدن ترسیم'|tr }} <b>↻</b></span>
+            </span>
+          </span>
+        </button>
+      </div>
+      <div class="project-showcase-categories">
+        {% for slug, title in project_category_names.items() if slug in destinations %}
+        {% set destination, project_title = destinations[slug] %}
+        <a class="project-showcase-category" href="{{ destination }}" aria-labelledby="project-showcase-{{ slug }}"
+           aria-describedby="project-showcase-{{ slug }}-destination">
+          <h3 id="project-showcase-{{ slug }}">{{ title|tr }}</h3>
+          <span class="project-showcase-category-arrow" aria-hidden="true">{{ arrow }}</span>
+          <p id="project-showcase-{{ slug }}-destination">{{ project_title|tr }}</p>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+<script type="module" src="{{ url_for('static', filename='home-projects.js') }}"></script>

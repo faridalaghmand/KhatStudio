@@ -1,0 +1,44 @@
+{% extends 'admin/base.html' %}
+{% block title %}{{ chat.name }} | گفت‌وگوهای پشتیبانی{% endblock %}
+{% block content %}
+<div class="page-heading-admin support-admin">
+  <div>
+    <a href="{{ url_for('admin.support_inbox', status='closed' if chat.closed else 'open') }}">← گفت‌وگوهای پشتیبانی</a>
+    <h1 dir="auto">{{ chat.name }}</h1>
+    <p>{{ topics[chat.topic] }} · <bdi>{{ chat.contact }}</bdi></p>
+  </div>
+  <form method="post" action="{{ url_for('admin.support_status', conversation_id=chat.id) }}">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <button class="secondary" type="submit" name="status" data-staff-toggle value="{{ 'open' if chat.closed else 'closed' }}">{{ 'باز کردن گفت‌وگو' if chat.closed else 'بستن گفت‌وگو' }}</button>
+  </form>
+</div>
+<section class="panel support-admin" data-staff-thread
+         data-feed="{{ url_for('admin.support_messages', conversation_id=chat.id) }}">
+  <div class="panel-heading">
+    <h2>پیام‌ها</h2>
+    <p data-staff-state>{{ 'گفت‌وگو بسته است' if chat.closed else 'گفت‌وگو باز است' }}</p>
+  </div>
+  <div class="support-staff-log" data-staff-log role="log" aria-label="پیام‌های گفت‌وگو">
+    {% for message in messages %}
+    <article class="support-staff-message support-staff-{{ message.author }}" data-message-id="{{ message.id }}">
+      <p><strong>{{ 'تیم استودیو' if message.author == 'studio' else 'بازدیدکننده' }}</strong>
+        <time datetime="{{ message.created }}">{{ local_time(message.created)|fa }}</time></p>
+      <div dir="auto">{{ message.body }}</div>
+    </article>
+    {% endfor %}
+  </div>
+  {% if more %}
+  <a data-staff-more href="{{ url_for('admin.support_thread', conversation_id=chat.id, after=messages[-1].id) }}">پیام‌های بعدی</a>
+  {% endif %}
+  <p class="support-staff-sync" data-staff-sync role="status" hidden></p>
+  <form class="support-staff-reply" id="support-reply" method="post"
+        action="{{ url_for('admin.support_reply', conversation_id=chat.id) }}"{% if chat.closed %} hidden{% endif %}>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <input type="hidden" name="nonce" value="{{ reply_nonce }}">
+    <label for="staff-message">پاسخ استودیو</label>
+    <textarea id="staff-message" class="textarea" name="message" maxlength="1000" rows="3" dir="auto" required></textarea>
+    <button class="primary" type="submit">ارسال پاسخ</button>
+  </form>
+</section>
+<script type="module" src="{{ request.script_root }}/studio-static/support-admin.js"></script>
+{% endblock %}

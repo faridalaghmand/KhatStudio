@@ -1,0 +1,24 @@
+<dialog class="consultation-dialog" id="consultation" aria-labelledby="consultation-title" data-enquiry-panel>
+  <div class="consultation-layout">
+    <section class="consultation-info" aria-labelledby="consultation-title">
+      <h2 id="consultation-title" tabindex="-1" autofocus>{{ "مشاوره"|tr }}</h2>
+      {% include 'consultation_architecture.html' %}
+      <div class="consultation-phone">
+        <p>{{ "شماره تماس:"|tr }}</p>
+        <a dir="ltr" href="tel:{{ studio_contact.tel }}">{{ studio_contact.number|tr }}</a>
+        <p class="consultation-name">{{ studio_contact.name|tr }}</p>
+      </div>
+    </section>
+    <div class="consultation-form">
+      <h3 data-consultation-form-title>{{ "ثبت درخواست"|tr }}</h3>
+      {% with values={}, errors={}, field_prefix='consultation-', in_dialog=true %}
+      {% set csrf, submission = new_enquiry() %}
+      {% include 'enquiry_form.html' %}
+      {% endwith %}
+      {% include 'enquiry_receipt.html' %}
+    </div>
+    <form class="consultation-close" method="dialog">
+      <button type="submit" aria-label="{{ "بستن پنجره مشاوره"|tr }}">×</button>
+    </form>
+  </div>
+</dialog>

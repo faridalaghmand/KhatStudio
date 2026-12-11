@@ -1,0 +1,37 @@
+{% extends 'admin/base.html' %}
+{% block title %}پیگیری درخواست مشاوره | {{ site.brand }}{% endblock %}
+{% block content %}
+<div class="page-heading-admin">
+  <div>
+    <h1>پیگیری درخواست مشاوره</h1>
+    <p class="muted">این متن پس از ثبت درخواست مشاوره یا ارسال فرم تماس نمایش داده می‌شود.</p>
+  </div>
+  <a class="secondary" href="{{ url_for('admin.consultations') }}">درخواست‌های مشاوره</a>
+</div>
+<form class="panel editor-form" method="post">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+  <p class="field-note">اگر فیلدی خالی باشد، متن پیش‌فرض همان زبان نمایش داده می‌شود. زمان پاسخ‌گویی فقط در زبان‌هایی نمایش داده می‌شود که برایشان زمان ثبت کنید.</p>
+  {% for code, language in languages.items() %}
+  <details class="section-field"{% if loop.first or errors %} open{% endif %}>
+    <summary><strong lang="{{ code }}">{{ language }}</strong></summary>
+    <div class="field-grid">
+      {% for field, label, limit in fields %}
+      {% set field_id = code ~ '_' ~ field %}
+      {% set value = values.get(code, {}).get(field, '') %}
+      {% set placeholder = examples[code] if field == 'reply_window' else defaults[code][field] %}
+      <label class="{{ 'span-all' if limit > 120 else '' }}" for="{{ field_id }}">
+        {{ label }}
+        {% if limit > 120 %}
+          <textarea id="{{ field_id }}" name="{{ field_id }}" rows="3" maxlength="{{ limit }}" lang="{{ code }}" dir="{{ 'rtl' if code == 'fa' else 'ltr' }}" placeholder="{{ placeholder }}"{% if errors.get(field_id) %} aria-invalid="true" aria-describedby="{{ field_id }}-error"{% endif %}>{{ value }}</textarea>
+        {% else %}
+          <input id="{{ field_id }}" name="{{ field_id }}" maxlength="{{ limit }}" lang="{{ code }}" dir="{{ 'rtl' if code == 'fa' else 'ltr' }}" placeholder="{{ placeholder }}" value="{{ value }}"{% if errors.get(field_id) %} aria-invalid="true" aria-describedby="{{ field_id }}-error"{% endif %}>
+        {% endif %}
+        {% if errors.get(field_id) %}<small id="{{ field_id }}-error">{{ errors[field_id]|fa }}</small>{% endif %}
+      </label>
+      {% endfor %}
+    </div>
+  </details>
+  {% endfor %}
+  <div class="save-bar"><button class="primary" type="submit">ذخیره متن پیگیری</button></div>
+</form>
+{% endblock %}
